@@ -39,9 +39,9 @@
 37,FRA-38,SWE,AUT,,France 1938,Round of 16,,Sweden,Austria,Cancelled,,,False,False,False,,,,,Stade Gerland,Lyon,0,1938-06-05,
 38,FRA-38,CUB,ROM,DRAW,France 1938,Round of 16,,Cuba,Romania,3-3(a.e.t.),3,3,True,False,False,,,Draw,Giuseppe Scarpi,Stade du T.O.E.C.,Toulouse,7000,1938-06-05,17:00
 39,FRA-38,FRA,BEL,FRA,France 1938,Round of 16,,France,Belgium,3-1,3,1,False,False,False,,,France,Hans Wüthrich,Stade Olympique de Colombes,Colombes,30454,1938-06-05,17:00
-40,FRA-38,ITA,NOR,ITA,France 1938,Round of 16,,Italy,Norway,2-1(a.e.t.),2,1,True,False,False,,,Italy,Alois Beranek[a],Stade Vélodrome,Marseille,19000,1938-06-05,17:00
+40,FRA-38,ITA,NOR,ITA,France 1938,Round of 16,,Italy,Norway,2-1(a.e.t.),2,1,True,False,False,,,Italy,Alois Beranek[A],Stade Vélodrome,Marseille,19000,1938-06-05,17:00
 41,FRA-38,BRA,POL,BRA,France 1938,Round of 16,,Brazil,Poland,6-5(a.e.t.),6,5,True,False,False,,,Brazil,Ivan Eklind,Stade de la Meinau,Strasbourg,13452,1938-06-05,17:00
-42,FRA-38,CZE,NET,CZE,France 1938,Round of 16,,Czechoslovakia,Netherlands,3-0(a.e.t.),3,0,True,False,False,,,Czechoslovakia,Lucien Leclerq,Stade municipal,Le Havre,11000,1938-06-05,17:00
+42,FRA-38,CZE,NET,CZE,France 1938,Round of 16,,Czechoslovakia,Netherlands,3-0(a.e.t.),3,0,True,False,False,,,Czechoslovakia,Lucien Leclercq,Stade Municipal,Le Havre,11000,1938-06-05,17:00
 43,FRA-38,SWI,GER,SWI,France 1938,R16 Replay,,Switzerland,Germany,4-2,4,2,False,False,False,,,Switzerland,Ivan Eklind,Parc des Princes,Paris,20025,1938-06-09,18:00
 44,FRA-38,CUB,ROM,CUB,France 1938,R16 Replay,,Cuba,Romania,2-1,2,1,False,False,False,,,Cuba,Alfred Birlem,Stade du T.O.E.C.,Toulouse,8000,1938-06-09,18:00
 45,FRA-38,HUN,SWI,HUN,France 1938,Quarter-finals,,Hungary,Switzerland,2-0,2,0,False,False,False,,,Hungary,Rinaldo Barlassina,Stade Victor Boucquey,Lille,15000,1938-06-12,17:00
@@ -49,7 +49,7 @@
 47,FRA-38,ITA,FRA,ITA,France 1938,Quarter-finals,,Italy,France,3-1,3,1,False,False,False,,,Italy,Louis Baert,Stade Olympique de Colombes,Colombes,58455,1938-06-12,17:00
 48,FRA-38,BRA,CZE,DRAW,France 1938,Quarter-finals,,Brazil,Czechoslovakia,1-1(a.e.t.),1,1,True,False,False,,,Draw,Pál von Hertzka,Parc Lescure,Bordeaux,22021,1938-06-12,17:00
 49,FRA-38,BRA,CZE,BRA,France 1938,QF Replay,,Brazil,Czechoslovakia,2-1,2,1,False,False,False,,,Brazil,Georges Capdeville,Parc Lescure,Bordeaux,18141,1938-06-14,18:00
-50,FRA-38,HUN,SWE,HUN,France 1938,Semi-finals,,Hungary,Sweden,5-1,5,1,False,False,False,,,Hungary,Lucien Leclerq,Parc des Princes,Paris,20000,1938-06-16,18:00
+50,FRA-38,HUN,SWE,HUN,France 1938,Semi-finals,,Hungary,Sweden,5-1,5,1,False,False,False,,,Hungary,Lucien Leclercq,Parc des Princes,Paris,20000,1938-06-16,18:00
 51,FRA-38,ITA,BRA,ITA,France 1938,Semi-finals,,Italy,Brazil,2-1,2,1,False,False,False,,,Italy,Hans Wüthrich,Stade Vélodrome,Marseille,33000,1938-06-16,18:00
 52,FRA-38,BRA,SWE,BRA,France 1938,Third Place Match,,Brazil,Sweden,4-2,4,2,False,False,False,,,Brazil,John Langenus,Parc Lescure,Bordeaux,12000,1938-06-19,17:00
 53,FRA-38,ITA,HUN,ITA,France 1938,Final,,Italy,Hungary,4-2,4,2,False,False,False,,,Italy,Georges Capdeville,Stade Olympique de Colombes,Paris,45000,1938-06-19,17:00
@@ -60,13 +60,13 @@
 58,BRA-50,BRA,YUG,BRA,Brazil 1950,Group Stage,1,Brazil,Yugoslavia,2-0,2,0,False,False,False,,,Brazil,Benjamin Griffiths,Estádio do Maracanã,Rio de Janeiro,142429,1950-07-01,15:00
 59,BRA-50,SWI,MEX,SWI,Brazil 1950,Group Stage,1,Switzerland,Mexico,2-1,2,1,False,False,False,,,Switzerland,Ivan Eklind,Estádio dos Eucaliptos,Porto Alegre,3580,1950-07-02,15:40
 60,BRA-50,ENG,CHI,ENG,Brazil 1950,Group Stage,2,England,Chile,2-0,2,0,False,False,False,,,England,Karel van der Meer,Estádio do Maracanã,Rio de Janeiro,29703,1950-06-25,15:00
-61,BRA-50,SPA,USA,SPA,Brazil 1950,Group Stage,2,Spain,United States,3-1,3,1,False,False,False,,,Spain,Mário Vianna,Estádio Durival de Britto,Curitiba,9511,1950-06-25,15:00
+61,BRA-50,SPA,USA,SPA,Brazil 1950,Group Stage,2,Spain,United States,3-1,3,1,False,False,False,,,Spain,Mário Vianna,Estádio Vila Capanema,Curitiba,9511,1950-06-25,15:00
 62,BRA-50,SPA,CHI,SPA,Brazil 1950,Group Stage,2,Spain,Chile,2-0,2,0,False,False,False,,,Spain,Alberto Malcher,Estádio do Maracanã,Rio de Janeiro,19790,1950-06-29,15:00
 63,BRA-50,USA,ENG,USA,Brazil 1950,Group Stage,2,United States,England,1-0,1,0,False,False,False,,,United States,Generoso Dattilo,Estádio Independência,Belo Horizonte,10151,1950-06-29,15:00
 64,BRA-50,SPA,ENG,SPA,Brazil 1950,Group Stage,2,Spain,England,1-0,1,0,False,False,False,,,Spain,Giovanni Galeati,Estádio do Maracanã,Rio de Janeiro,74462,1950-07-02,15:00
 65,BRA-50,CHI,USA,CHI,Brazil 1950,Group Stage,2,Chile,United States,5-2,5,2,False,False,False,,,Chile,Mário Gardelli,Estádio Ilha do Retiro,Recife,8501,1950-07-02,15:00
 66,BRA-50,SWE,ITA,SWE,Brazil 1950,Group Stage,3,Sweden,Italy,3-2,3,2,False,False,False,,,Sweden,Jean Lutz,Estádio do Pacaembu,São Paulo,36502,1950-06-25,15:00
-67,BRA-50,SWE,PAR,DRAW,Brazil 1950,Group Stage,3,Sweden,Paraguay,2-2,2,2,False,False,False,,,Draw,George Mitchell,Estádio Durival Britto,Curitiba,7903,1950-06-29,15:30
+67,BRA-50,SWE,PAR,DRAW,Brazil 1950,Group Stage,3,Sweden,Paraguay,2-2,2,2,False,False,False,,,Draw,George Mitchell,Estádio Vila Capanema,Curitiba,7903,1950-06-29,15:30
 68,BRA-50,ITA,PAR,ITA,Brazil 1950,Group Stage,3,Italy,Paraguay,2-0,2,0,False,False,False,,,Italy,Arthur Ellis,Estádio do Pacaembu,São Paulo,25811,1950-07-02,15:00
 69,BRA-50,URU,BOL,URU,Brazil 1950,Group Stage,4,Uruguay,Bolivia,8-0,8,0,False,False,False,,,Uruguay,George Reader,Estádio Independência,Belo Horizonte,5284,1950-07-02,15:00
 70,BRA-50,URU,SPA,DRAW,Brazil 1950,Final Stage,Final,Uruguay,Spain,2-2,2,2,False,False,False,,,Draw,Benjamin Griffiths,Estádio do Pacaembu,São Paulo,44802,1950-07-09,15:00
@@ -75,32 +75,32 @@
 73,BRA-50,URU,SWE,URU,Brazil 1950,Final Stage,Final,Uruguay,Sweden,3-2,3,2,False,False,False,,,Uruguay,Giovanni Galeati,Estádio do Pacaembu,São Paulo,7987,1950-07-13,15:00
 74,BRA-50,SWE,SPA,SWE,Brazil 1950,Final Stage,Final,Sweden,Spain,3-1,3,1,False,False,False,,,Sweden,Karel van der Meer,Estádio do Pacaembu,São Paulo,11227,1950-07-16,15:00
 75,BRA-50,URU,BRA,URU,Brazil 1950,Final Stage,Final,Uruguay,Brazil,2-1,2,1,False,False,False,,,Uruguay,George Reader,Estádio do Maracanã,Rio de Janeiro,173850,1950-07-16,15:00
-76,SWI-54,BRA,MEX,BRA,Switzerland 1954,Group Stage,1,Brazil,Mexico,5-0,5,0,False,False,False,,,Brazil,Raymon Wyssling,Charmilles Stadium,Geneva,13470,1954-06-16,18:00
+76,SWI-54,BRA,MEX,BRA,Switzerland 1954,Group Stage,1,Brazil,Mexico,5-0,5,0,False,False,False,,,Brazil,Raymon Wyssling,Stade des Charmilles,Geneva,13470,1954-06-16,18:00
 77,SWI-54,YUG,FRA,YUG,Switzerland 1954,Group Stage,1,Yugoslavia,France,1-0,1,0,False,False,False,,,Yugoslavia,Benjamin Griffiths,Stade Olympique de la Pontaise,Lausanne,16000,1954-06-16,18:00
 78,SWI-54,BRA,YUG,DRAW,Switzerland 1954,Group Stage,1,Brazil,Yugoslavia,1-1(a.e.t.),1,1,True,False,False,,,Draw,Charlie Faultless,Stade Olympique de la Pontaise,Lausanne,24637,1954-06-19,17:00
-79,SWI-54,FRA,MEX,FRA,Switzerland 1954,Group Stage,1,France,Mexico,3-2,3,2,False,False,False,,,France,Manuel Asensi,Charmilles Stadium,Geneva,19000,1954-06-19,17:10
-80,SWI-54,WES,TUR,WES,Switzerland 1954,Group Stage,2,West Germany,Turkey,4-1,4,1,False,False,False,,,West Germany,Jose da Costa Vieira,Wankdorf Stadium,Bern,28000,1954-06-17,18:00
-81,SWI-54,HUN,SKO,HUN,Switzerland 1954,Group Stage,2,Hungary,South Korea,9-0,9,0,False,False,False,,,Hungary,Raymond Vincenti,Hardturm Stadium,Zürich,13000,1954-06-17,18:00
+79,SWI-54,FRA,MEX,FRA,Switzerland 1954,Group Stage,1,France,Mexico,3-2,3,2,False,False,False,,,France,Manuel Asensi,Stade des Charmilles,Geneva,19000,1954-06-19,17:10
+80,SWI-54,WES,TUR,WES,Switzerland 1954,Group Stage,2,West Germany,Turkey,4-1,4,1,False,False,False,,,West Germany,Jose da Costa Vieira,Wankdorfstadion,Bern,28000,1954-06-17,18:00
+81,SWI-54,HUN,SKO,HUN,Switzerland 1954,Group Stage,2,Hungary,South Korea,9-0,9,0,False,False,False,,,Hungary,Raymond Vincenti,Hardturm,Zurich,13000,1954-06-17,18:00
 82,SWI-54,HUN,WES,HUN,Switzerland 1954,Group Stage,2,Hungary,West Germany,8-3,8,3,False,False,False,,,Hungary,William Ling,St. Jakob Stadium,Basel,56000,1954-06-20,16:50
-83,SWI-54,TUR,SKO,TUR,Switzerland 1954,Group Stage,2,Turkey,South Korea,7-0,7,0,False,False,False,,,Turkey,Esteban Marino,Charmilles Stadium,Geneva,4000,1954-06-20,17:00
-84,SWI-54,WES,TUR,WES,Switzerland 1954,Group Stage,2 Play-off,West Germany,Turkey,7-2,7,2,False,False,False,,,West Germany,Raymond Vincenti,Hardturm Stadium,Zürich,17000,1954-06-23,18:00
-85,SWI-54,URU,CZE,URU,Switzerland 1954,Group Stage,3,Uruguay,Czechoslovakia,2-0,2,0,False,False,False,,,Uruguay,Arthur Ellis,Wankdorf Stadium,Bern,20500,1954-06-16,18:00
-86,SWI-54,AUT,SCO,AUT,Switzerland 1954,Group Stage,3,Austria,Scotland,1-0,1,0,False,False,False,,,Austria,Laurent Franken,Hardturm Stadium,Zürich,25000,1954-06-16,18:00
+83,SWI-54,TUR,SKO,TUR,Switzerland 1954,Group Stage,2,Turkey,South Korea,7-0,7,0,False,False,False,,,Turkey,Esteban Marino,Stade des Charmilles,Geneva,4000,1954-06-20,17:00
+84,SWI-54,WES,TUR,WES,Switzerland 1954,Group Stage,2 Play-off,West Germany,Turkey,7-2,7,2,False,False,False,,,West Germany,Raymond Vincenti,Hardturm,Zurich,17000,1954-06-23,18:00
+85,SWI-54,URU,CZE,URU,Switzerland 1954,Group Stage,3,Uruguay,Czechoslovakia,2-0,2,0,False,False,False,,,Uruguay,Arthur Ellis,Wankdorfstadion,Bern,20500,1954-06-16,18:00
+86,SWI-54,AUT,SCO,AUT,Switzerland 1954,Group Stage,3,Austria,Scotland,1-0,1,0,False,False,False,,,Austria,Laurent Franken,Hardturm,Zurich,25000,1954-06-16,18:00
 87,SWI-54,URU,SCO,URU,Switzerland 1954,Group Stage,3,Uruguay,Scotland,7-0,7,0,False,False,False,,,Uruguay,Vincenzo Orlandini,St. Jakob Stadium,Basel,34000,1954-06-19,16:50
-88,SWI-54,AUT,CZE,AUT,Switzerland 1954,Group Stage,3,Austria,Czechoslovakia,5-0,5,0,False,False,False,,,Austria,Vasa Stefanovic,Hardturm Stadium,Zürich,26000,1954-06-19,17:00
+88,SWI-54,AUT,CZE,AUT,Switzerland 1954,Group Stage,3,Austria,Czechoslovakia,5-0,5,0,False,False,False,,,Austria,Vasa Stefanovic,Hardturm,Zurich,26000,1954-06-19,17:00
 89,SWI-54,SWI,ITA,SWI,Switzerland 1954,Group Stage,4,Switzerland,Italy,2-1,2,1,False,False,False,,,Switzerland,Mário Vianna,Stade Olympique de la Pontaise,Lausanne,43000,1954-06-17,17:50
 90,SWI-54,ENG,BEL,DRAW,Switzerland 1954,Group Stage,4,England,Belgium,4-4(a.e.t.),4,4,True,False,False,,,Draw,Emil Schmetzer,St. Jakob Stadium,Basel,14000,1954-06-17,18:10
-91,SWI-54,ITA,BEL,ITA,Switzerland 1954,Group Stage,4,Italy,Belgium,4-1,4,1,False,False,False,,,Italy,Carl Erich Steiner,Cornaredo Stadium,Lugano,24000,1954-06-20,17:00
-92,SWI-54,ENG,SWI,ENG,Switzerland 1954,Group Stage,4,England,Switzerland,2-0,2,0,False,False,False,,,England,Istvan Zsolt,Wankdorf Stadium,Bern,43500,1954-06-20,17:10
+91,SWI-54,ITA,BEL,ITA,Switzerland 1954,Group Stage,4,Italy,Belgium,4-1,4,1,False,False,False,,,Italy,Carl Erich Steiner,Stadio di Cornaredo,Lugano,24000,1954-06-20,17:00
+92,SWI-54,ENG,SWI,ENG,Switzerland 1954,Group Stage,4,England,Switzerland,2-0,2,0,False,False,False,,,England,Istvan Zsolt,Wankdorfstadion,Bern,43500,1954-06-20,17:10
 93,SWI-54,SWI,ITA,SWI,Switzerland 1954,Group Stage,4 Play-off,Switzerland,Italy,4-1,4,1,False,False,False,,,Switzerland,Benjamin Griffiths,St. Jakob Stadium,Basel,30000,1954-06-23,18:00
 94,SWI-54,AUT,SWI,AUT,Switzerland 1954,Quarter-finals,,Austria,Switzerland,7-5,7,5,False,False,False,,,Austria,Charlie Faultless,Stade Olympique de la Pontaise,Lausanne,35000,1954-06-26,17:00
 95,SWI-54,URU,ENG,URU,Switzerland 1954,Quarter-finals,,Uruguay,England,4-2,4,2,False,False,False,,,Uruguay,Carl Erich Steiner,St. Jakob Stadium,Basel,28000,1954-06-26,17:00
-96,SWI-54,WES,YUG,WES,Switzerland 1954,Quarter-finals,,West Germany,Yugoslavia,2-0,2,0,False,False,False,,,West Germany,Istvan Zsolt,Charmilles Stadium,Geneva,17000,1954-06-27,17:00
+96,SWI-54,WES,YUG,WES,Switzerland 1954,Quarter-finals,,West Germany,Yugoslavia,2-0,2,0,False,False,False,,,West Germany,Istvan Zsolt,Stade des Charmilles,Geneva,17000,1954-06-27,17:00
 97,SWI-54,HUN,BRA,HUN,Switzerland 1954,Quarter-finals,,Hungary,Brazil,4-2,4,2,False,False,False,,,Hungary,Arthur Ellis,Wankdorf Stadium,Bern,40000,1954-06-27,17:00
 98,SWI-54,WES,AUT,WES,Switzerland 1954,Semi-finals,,West Germany,Austria,6-1,6,1,False,False,False,,,West Germany,Vincenzo Orlandini,St. Jakob Stadium,Basel,58000,1954-06-30,18:00
 99,SWI-54,HUN,URU,HUN,Switzerland 1954,Semi-finals,,Hungary,Uruguay,4-2(a.e.t.),4,2,True,False,False,,,Hungary,Benjamin Griffiths,Stade Olympique de la Pontaise,Lausanne,45000,1954-06-30,18:00
-100,SWI-54,AUT,URU,AUT,Switzerland 1954,Third Place Match,,Austria,Uruguay,3-1,3,1,False,False,False,,,Austria,Raymon Wyssling,Hardturm Stadium,Zürich,32000,1954-07-03,17:00
-101,SWI-54,WES,HUN,WES,Switzerland 1954,Final,,West Germany,Hungary,3-2,3,2,False,False,False,,,West Germany,William Ling,Wankdorf Stadium,Bern,62500,1954-07-04,17:00
+100,SWI-54,AUT,URU,AUT,Switzerland 1954,Third Place Match,,Austria,Uruguay,3-1,3,1,False,False,False,,,Austria,Raymon Wyssling,Hardturm,Zurich,32000,1954-07-03,17:00
+101,SWI-54,WES,HUN,WES,Switzerland 1954,Final,,West Germany,Hungary,3-2,3,2,False,False,False,,,West Germany,William Ling,Wankdorfstadion,Bern,62500,1954-07-04,17:00
 102,SWE-58,ARG,WES,WES,Sweden 1958,Group Stage,1,Argentina,West Germany,1-3,1,3,False,False,False,,,West Germany,Reginald Leafe,Malmö Stadion,Malmö,31156,1958-06-08,19:00
 103,SWE-58,NIR,CZE,NIR,Sweden 1958,Group Stage,1,Northern Ireland,Czechoslovakia,1-0,1,0,False,False,False,,,Northern Ireland,Fritz Seipelt,Örjans Vall,Halmstad,10647,1958-06-08,19:00
 104,SWE-58,WES,CZE,DRAW,Sweden 1958,Group Stage,1,West Germany,Czechoslovakia,2-2,2,2,False,False,False,,,Draw,Arthur Edward Ellis,Olympiastadion,Helsingborg,25000,1958-06-11,19:00
@@ -199,7 +199,7 @@
 197,ENG-66,WES,SOV,WES,England 1966,Semi-finals,,West Germany,Soviet Union,2-1,2,1,False,False,False,,,West Germany,Concetto Lo Bello,Goodison Park,Liverpool,38273,1966-07-25,19:30
 198,ENG-66,ENG,POR,ENG,England 1966,Semi-finals,,England,Portugal,2-1,2,1,False,False,False,,,England,Pierre Schwinte,Wembley Stadium,London,94493,1966-07-26,19:30
 199,ENG-66,POR,SOV,POR,England 1966,Third Place Match,,Portugal,Soviet Union,2-1,2,1,False,False,False,,,Portugal,Ken Dagnall,Wembley Stadium,London,87696,1966-07-28,19:30
-200,ENG-66,ENG,WES,ENG,England 1966,Final,,England,West Germany,4-2(a.e.t.),4,2,True,False,False,,,England,Gottfried Dienst,Wembley Stadium,London,96924,1966-07-30,15:00
+200,ENG-66,ENG,WES,ENG,England 1966,Final,,England,West Germany,4-2(a.e.t.),4,2,True,False,False,,,England,Gottfried Dienst,Wembley Stadium,,96924,1966-07-30,15:00
 201,MEX-70,MEX,SOV,DRAW,Mexico 1970,Group Stage,1,Mexico,Soviet Union,0-0,0,0,False,False,False,,,Draw,Kurt Tschenscher,Estadio Azteca,Mexico City,107160,1970-05-31,12:00
 202,MEX-70,BEL,SAL,BEL,Mexico 1970,Group Stage,1,Belgium,El Salvador,3-0,3,0,False,False,False,,,Belgium,Andrei Rădulescu,Estadio Azteca,Mexico City,92205,1970-06-03,16:00
 203,MEX-70,SOV,BEL,SOV,Mexico 1970,Group Stage,1,Soviet Union,Belgium,4-1,4,1,False,False,False,,,Soviet Union,Rudolf Scheurer,Estadio Azteca,Mexico City,95261,1970-06-06,16:00
@@ -237,7 +237,7 @@
 235,WES-74,AUS,WES,WES,West Germany 1974,Group Stage 1,1,Australia,West Germany,0-3,0,3,False,False,False,,,West Germany,Mahmoud Mustafa Kamel,Volksparkstadion,Hamburg,53300,1974-06-18,16:00
 236,WES-74,CHI,EAS,DRAW,West Germany 1974,Group Stage 1,1,Chile,East Germany,1-1,1,1,False,False,False,,,Draw,Aurelio Angonese,Olympiastadion,West Berlin,28300,1974-06-18,19:30
 237,WES-74,AUS,CHI,DRAW,West Germany 1974,Group Stage 1,1,Australia,Chile,0-0,0,0,False,False,False,,,Draw,Jafar Namdar,Olympiastadion,West Berlin,17400,1974-06-22,16:00
-238,WES-74,EAS,WES,EAS,West Germany 1974,Group Stage 1,1,East Germany,West Germany,1-0,1,0,False,False,False,,,East Germany,Ramón Barreto Ruíz,Volksparkstadion,Hamburg,60200,1974-06-22,19:30
+238,WES-74,EAS,WES,EAS,West Germany 1974,Group Stage 1,1,East Germany,West Germany,1-0,1,0,False,False,False,,,East Germany,Ramón Barreto,Volksparkstadion,Hamburg,60200,1974-06-22,19:30
 239,WES-74,BRA,YUG,DRAW,West Germany 1974,Group Stage 1,2,Brazil,Yugoslavia,0-0,0,0,False,False,False,,,Draw,Rudolf Scheurer,Waldstadion,Frankfurt,62000,1974-06-13,17:00
 240,WES-74,ZAI,SCO,SCO,West Germany 1974,Group Stage 1,2,Zaire,Scotland,0-2,0,2,False,False,False,,,Scotland,Gerhard Schulenburg,Westfalenstadion,Dortmund,27000,1974-06-14,19:30
 241,WES-74,YUG,ZAI,YUG,West Germany 1974,Group Stage 1,2,Yugoslavia,Zaire,9-0,9,0,False,False,False,,,Yugoslavia,Omar Delgado Gómez,Parkstadion,Gelsenkirchen,31700,1974-06-18,19:30
@@ -297,14 +297,14 @@
 295,ARG-78,AUT,NET,NET,Argentina 1978,Group Stage 2,A,Austria,Netherlands,1-5,1,5,False,False,False,,,Netherlands,John Gordon,Estadio Chateau Carreras,Córdoba,25050,1978-06-14,13:45
 296,ARG-78,ITA,WES,DRAW,Argentina 1978,Group Stage 2,A,Italy,West Germany,0-0,0,0,False,False,False,,,Draw,Dušan Maksimović,Estadio Monumental,Buenos Aires,67547,1978-06-14,13:45
 297,ARG-78,NET,WES,DRAW,Argentina 1978,Group Stage 2,A,Netherlands,West Germany,2-2,2,2,False,False,False,,,Draw,Ramón Barreto,Estadio Chateau Carreras,Córdoba,40750,1978-06-18,16:45
-298,ARG-78,ITA,AUT,ITA,Argentina 1978,Group Stage 2,A,Italy,Austria,1-0,1,0,False,False,False,,,Italy,Francis Rion,Estadio Monumental,,66695,1978-06-18,16:45
+298,ARG-78,ITA,AUT,ITA,Argentina 1978,Group Stage 2,A,Italy,Austria,1-0,1,0,False,False,False,,,Italy,Francis Rion,Estadio Monumental,Buenos Aires,66695,1978-06-18,16:45
 299,ARG-78,AUT,WES,AUT,Argentina 1978,Group Stage 2,A,Austria,West Germany,3-2,3,2,False,False,False,,,Austria,Abraham Klein,Estadio Olímpico Chateau Carreras,Córdoba,38318,1978-06-21,13:45
-300,ARG-78,ITA,NET,NET,Argentina 1978,Group Stage 2,A,Italy,Netherlands,1-2,1,2,False,False,False,,,Netherlands,Ángel Franco Martínez,Estadio Monumental,,67433,1978-06-21,13:45
-301,ARG-78,BRA,PER,BRA,Argentina 1978,Group Stage 2,B,Brazil,Peru,3-0,3,0,False,False,False,,,Brazil,Nicolae Rainea,Estadio Malvinas Argentinas,Mendoza,31278,1978-06-14,16:45
+300,ARG-78,ITA,NET,NET,Argentina 1978,Group Stage 2,A,Italy,Netherlands,1-2,1,2,False,False,False,,,Netherlands,Ángel Franco Martínez,Estadio Monumental,Buenos Aires,67433,1978-06-21,13:45
+301,ARG-78,BRA,PER,BRA,Argentina 1978,Group Stage 2,B,Brazil,Peru,3-0,3,0,False,False,False,,,Brazil,Nicolae Rainea,Estadio Ciudad de Mendoza,Mendoza,31278,1978-06-14,16:45
 302,ARG-78,ARG,POL,ARG,Argentina 1978,Group Stage 2,B,Argentina,Poland,2-0,2,0,False,False,False,,,Argentina,Ulf Eriksson,Estadio Gigante de Arroyito,Rosario,37091,1978-06-14,19:15
 303,ARG-78,PER,POL,POL,Argentina 1978,Group Stage 2,B,Peru,Poland,0-1,0,1,False,False,False,,,Poland,Pat Partridge,Estadio Ciudad de Mendoza,Mendoza,35288,1978-06-18,13:45
 304,ARG-78,ARG,BRA,DRAW,Argentina 1978,Group Stage 2,B,Argentina,Brazil,0-0,0,0,False,False,False,,,Draw,Károly Palotai,Estadio Gigante de Arroyito,Rosario,37326,1978-06-18,19:15
-305,ARG-78,BRA,POL,BRA,Argentina 1978,Group Stage 2,B,Brazil,Poland,3-1,3,1,False,False,False,,,Brazil,Juan Silvagno Cavanna,Estadio Malvinas Argentinas,Mendoza,39586,1978-06-21,16:45
+305,ARG-78,BRA,POL,BRA,Argentina 1978,Group Stage 2,B,Brazil,Poland,3-1,3,1,False,False,False,,,Brazil,Juan Silvagno Cavanna,Estadio Ciudad de Mendoza,Mendoza,39586,1978-06-21,16:45
 306,ARG-78,ARG,PER,ARG,Argentina 1978,Group Stage 2,B,Argentina,Peru,6-0,6,0,False,False,False,,,Argentina,Robert Wurtz,Estadio Gigante de Arroyito,Rosario,37315,1978-06-21,19:15
 307,ARG-78,BRA,ITA,BRA,Argentina 1978,Third Place Match,,Brazil,Italy,2-1,2,1,False,False,False,,,Brazil,Abraham Klein,River Plate Stadium,Buenos Aires,69659,1978-06-24,15:00
 308,ARG-78,ARG,NET,ARG,Argentina 1978,Final,,Argentina,Netherlands,3-1(a.e.t.),3,1,True,False,False,,,Argentina,Sergio Gonella,River Plate Stadium,Buenos Aires,71483,1978-06-25,15:00
@@ -352,7 +352,7 @@
 350,SPA-82,SPA,ENG,DRAW,Spain 1982,Group Stage 2,B,Spain,England,0-0,0,0,False,False,False,,,Draw,Alexis Ponnet,Santiago Bernabéu,Madrid,75000,1982-07-05,21:00
 351,SPA-82,ITA,ARG,ITA,Spain 1982,Group Stage 2,C,Italy,Argentina,2-1,2,1,False,False,False,,,Italy,Nicolae Rainea,Sarrià Stadium,Barcelona,43000,1982-06-29,17:15
 352,SPA-82,ARG,BRA,BRA,Spain 1982,Group Stage 2,C,Argentina,Brazil,1-3,1,3,False,False,False,,,Brazil,Mario Rubio Vázquez,Sarrià Stadium,Barcelona,44000,1982-07-02,17:15
-353,SPA-82,ITA,BRA,ITA,Spain 1982,Group Stage 2,C,Italy,Brazil,3-2,3,2,False,False,False,,,Italy,Abraham Klein,Estadio Sarriá,Barcelona,44000,1982-07-05,17:15
+353,SPA-82,ITA,BRA,ITA,Spain 1982,Group Stage 2,C,Italy,Brazil,3-2,3,2,False,False,False,,,Italy,Abraham Klein,Sarrià Stadium,Barcelona,44000,1982-07-05,17:15
 354,SPA-82,AUT,FRA,FRA,Spain 1982,Group Stage 2,D,Austria,France,0-1,0,1,False,False,False,,,France,Károly Palotai,Vicente Calderón,Madrid,37000,1982-06-28,17:15
 355,SPA-82,AUT,NIR,DRAW,Spain 1982,Group Stage 2,D,Austria,Northern Ireland,2-2,2,2,False,False,False,,,Draw,Adolf Prokop,Vicente Calderón,Madrid,20000,1982-07-01,17:15
 356,SPA-82,FRA,NIR,FRA,Spain 1982,Group Stage 2,D,France,Northern Ireland,4-1,4,1,False,False,False,,,France,Alojzy Jarguz,Vicente Calderón,Madrid,37000,1982-07-04,17:15
@@ -372,13 +372,13 @@
 370,MEX-86,IRQ,BEL,BEL,Mexico 1986,Group Stage,B,Iraq,Belgium,1-2,1,2,False,False,False,,,Belgium,Jesús Díaz,Estadio Toluca 70–86,Toluca,20000,1986-06-08,12:00
 371,MEX-86,PAR,BEL,DRAW,Mexico 1986,Group Stage,B,Paraguay,Belgium,2-2,2,2,False,False,False,,,Draw,Bogdan Dotchev,Estadio Toluca 70–86,Toluca,16000,1986-06-11,12:00
 372,MEX-86,IRQ,MEX,MEX,Mexico 1986,Group Stage,B,Iraq,Mexico,0-1,0,1,False,False,False,,,Mexico,Zoran Petrović,Estadio Azteca,Mexico City,103763,1986-06-11,12:00
-373,MEX-86,CAN,FRA,FRA,Mexico 1986,Group Stage,C,Canada,France,0-1,0,1,False,False,False,,,France,Hernán Silva,Estadio Nou Camp,León,65500,1986-06-01,16:00
+373,MEX-86,CAN,FRA,FRA,Mexico 1986,Group Stage,C,Canada,France,0-1,0,1,False,False,False,,,France,Hernán Silva,Estadio Nou Camp,León,35748,1986-06-01,16:00
 374,MEX-86,SOV,HUN,SOV,Mexico 1986,Group Stage,C,Soviet Union,Hungary,6-0,6,0,False,False,False,,,Soviet Union,Luigi Agnolin,Estadio Sergio León Chavez,Irapuato,16500,1986-06-02,12:00
 375,MEX-86,FRA,SOV,DRAW,Mexico 1986,Group Stage,C,France,Soviet Union,1-1,1,1,False,False,False,,,Draw,Romualdo Arppi Filho,Estadio Nou Camp,León,36540,1986-06-05,12:00
 376,MEX-86,HUN,CAN,HUN,Mexico 1986,Group Stage,C,Hungary,Canada,2-0,2,0,False,False,False,,,Hungary,Jamal Al Sharif,Estadio Sergio León Chavez,Irapuato,13800,1986-06-06,12:00
 377,MEX-86,HUN,FRA,FRA,Mexico 1986,Group Stage,C,Hungary,France,0-3,0,3,False,False,False,,,France,Carlos Silva Valente,Estadio Nou Camp,León,31420,1986-06-09,12:00
 378,MEX-86,SOV,CAN,SOV,Mexico 1986,Group Stage,C,Soviet Union,Canada,2-0,2,0,False,False,False,,,Soviet Union,Idrissa Traoré,Estadio Sergio León Chavez,Irapuato,14200,1986-06-09,12:00
-379,MEX-86,SPA,BRA,BRA,Mexico 1986,Group Stage,D,Spain,Brazil,0-1,0,1,False,False,False,,,Brazil,Chris Bambridge,Estadio Jalisco,Guadalajara,35748,1986-06-01,12:00
+379,MEX-86,SPA,BRA,BRA,Mexico 1986,Group Stage,D,Spain,Brazil,0-1,0,1,False,False,False,,,Brazil,Chris Bambridge,Estadio Jalisco,Guadalajara,65500,1986-06-01,12:00
 380,MEX-86,ALG,NIR,DRAW,Mexico 1986,Group Stage,D,Algeria,Northern Ireland,1-1,1,1,False,False,False,,,Draw,Valeri Butenko,Estadio Tres de Marzo,Zapopan,22000,1986-06-03,12:00
 381,MEX-86,BRA,ALG,BRA,Mexico 1986,Group Stage,D,Brazil,Algeria,1-0,1,0,False,False,False,,,Brazil,Rómulo Méndez,Estadio Jalisco,Guadalajara,48000,1986-06-06,12:00
 382,MEX-86,NIR,SPA,SPA,Mexico 1986,Group Stage,D,Northern Ireland,Spain,1-2,1,2,False,False,False,,,Spain,Horst Brummeier,Estadio Tres de Marzo,Zapopan,28000,1986-06-07,12:00
@@ -464,215 +464,607 @@
 462,ITA-90,WES,ENG,WES,Italy 1990,Semi-finals,,West Germany,England,1-1(a.e.t.),1,1,True,False,True,4,3,West Germany,José Roberto Wright,Stadio delle Alpi,Turin,62628,1990-07-04,20:00
 463,ITA-90,ITA,ENG,ITA,Italy 1990,Third Place Match,,Italy,England,2-1,2,1,False,False,False,,,Italy,Joël Quiniou,Stadio San Nicola,Bari,51426,1990-07-07,20:00
 464,ITA-90,WES,ARG,WES,Italy 1990,Final,,West Germany,Argentina,1-0,1,0,False,False,False,,,West Germany,Edgardo Codesal,Stadio Olimpico,Rome,73603,1990-07-08,20:00
-465,USA-94,USA,SWI,DRAW,USA 1994,Group Stage,A,United States,Switzerland,1-1,1,1,False,False,False,,,Draw,Francisco Oscar Lamolina,Pontiac Silverdome,Pontiac,73425,1994-06-18,11:30
-466,USA-94,COL,ROM,ROM,USA 1994,Group Stage,A,Colombia,Romania,1-3,1,3,False,False,False,,,Romania,Jamal Al Sharif,Rose Bowl,Pasadena,91856,1994-06-18,4:30
-467,USA-94,ROM,SWI,SWI,USA 1994,Group Stage,A,Romania,Switzerland,1-4,1,4,False,False,False,,,Switzerland,Neji Jouini,Pontiac Silverdome,Pontiac,61428,1994-06-22,4:00
-468,USA-94,USA,COL,USA,USA 1994,Group Stage,A,United States,Colombia,2-1,2,1,False,False,False,,,United States,Fabio Baldas,Rose Bowl,Pasadena,93869,1994-06-22,4:30
-469,USA-94,SWI,COL,COL,USA 1994,Group Stage,A,Switzerland,Colombia,0-2,0,2,False,False,False,,,Colombia,Peter Mikkelsen,Stanford Stadium,Stanford,83401,1994-06-26,1:00
-470,USA-94,USA,ROM,ROM,USA 1994,Group Stage,A,United States,Romania,0-1,0,1,False,False,False,,,Romania,Mario van der Ende,Rose Bowl,Pasadena,93869,1994-06-26,1:00
-471,USA-94,CAM,SWE,DRAW,USA 1994,Group Stage,B,Cameroon,Sweden,2-2,2,2,False,False,False,,,Draw,Alberto Tejada Noriega,Rose Bowl,Pasadena,93194,1994-06-19,4:30
-472,USA-94,BRA,RUS,BRA,USA 1994,Group Stage,B,Brazil,Russia,2-0,2,0,False,False,False,,,Brazil,Lim Kee Chong,Stanford Stadium,Stanford,81061,1994-06-20,1:00
-473,USA-94,BRA,CAM,BRA,USA 1994,Group Stage,B,Brazil,Cameroon,3-0,3,0,False,False,False,,,Brazil,Arturo Brizio Carter,Stanford Stadium,Stanford,83401,1994-06-24,1:00
-474,USA-94,SWE,RUS,SWE,USA 1994,Group Stage,B,Sweden,Russia,3-1,3,1,False,False,False,,,Sweden,Joël Quiniou,Pontiac Silverdome,Pontiac,71528,1994-06-24,7:30
-475,USA-94,RUS,CAM,RUS,USA 1994,Group Stage,B,Russia,Cameroon,6-1,6,1,False,False,False,,,Russia,Jamal Al Sharif,Stanford Stadium,Stanford,74914,1994-06-28,1:00
-476,USA-94,BRA,SWE,DRAW,USA 1994,Group Stage,B,Brazil,Sweden,1-1,1,1,False,False,False,,,Draw,Sándor Puhl,Pontiac Silverdome,Pontiac,77217,1994-06-28,4:00
-477,USA-94,GER,BOL,GER,USA 1994,Group Stage,C,Germany,Bolivia,1-0,1,0,False,False,False,,,Germany,Arturo Brizio Carter,Soldier Field,Chicago,63117,1994-06-17,2:00
-478,USA-94,SPA,SKO,DRAW,USA 1994,Group Stage,C,Spain,South Korea,2-2,2,2,False,False,False,,,Draw,Peter Mikkelsen,Cotton Bowl,Dallas,56247,1994-06-17,6:30
-479,USA-94,GER,SPA,DRAW,USA 1994,Group Stage,C,Germany,Spain,1-1,1,1,False,False,False,,,Draw,Filippi Cavani,Soldier Field,Chicago,63113,1994-06-21,3:00
-480,USA-94,SKO,BOL,DRAW,USA 1994,Group Stage,C,South Korea,Bolivia,0-0,0,0,False,False,False,,,Draw,Leslie Mottram,Foxboro Stadium,Foxborough,54453,1994-06-23,7:30
-481,USA-94,BOL,SPA,SPA,USA 1994,Group Stage,C,Bolivia,Spain,1-3,1,3,False,False,False,,,Spain,Rodrigo Badilla,Soldier Field,Chicago,63089,1994-06-27,3:00
-482,USA-94,GER,SKO,GER,USA 1994,Group Stage,C,Germany,South Korea,3-2,3,2,False,False,False,,,Germany,Joël Quiniou,Cotton Bowl,Dallas,63998,1994-06-27,3:00
-483,USA-94,ARG,GRE,ARG,USA 1994,Group Stage,D,Argentina,Greece,4-0,4,0,False,False,False,,,Argentina,Arturo Angeles,Foxboro Stadium,Foxborough,54456,1994-06-21,12:30
-484,USA-94,NIG,BUL,NIG,USA 1994,Group Stage,D,Nigeria,Bulgaria,3-0,3,0,False,False,False,,,Nigeria,Rodrigo Badilla,Cotton Bowl,Dallas,44132,1994-06-21,6:30
-485,USA-94,ARG,NIG,ARG,USA 1994,Group Stage,D,Argentina,Nigeria,2-1,2,1,False,False,False,,,Argentina,Bo Karlsson,Foxboro Stadium,Foxborough,54453,1994-06-25,4:00
-486,USA-94,BUL,GRE,BUL,USA 1994,Group Stage,D,Bulgaria,Greece,4-0,4,0,False,False,False,,,Bulgaria,Ali Bujsaim,Soldier Field,Chicago,63160,1994-06-26,11:30
-487,USA-94,ARG,BUL,BUL,USA 1994,Group Stage,D,Argentina,Bulgaria,0-2,0,2,False,False,False,,,Bulgaria,Neji Jouini,Cotton Bowl,Dallas,63998,1994-06-30,6:30
-488,USA-94,GRE,NIG,NIG,USA 1994,Group Stage,D,Greece,Nigeria,0-2,0,2,False,False,False,,,Nigeria,Leslie Mottram,Foxboro Stadium,Foxborough,53001,1994-06-30,7:30
-489,USA-94,ITA,REP,REP,USA 1994,Group Stage,E,Italy,Republic of Ireland,0-1,0,1,False,False,False,,,Republic of Ireland,Mario van der Ende,Giants Stadium,East Rutherford,75338,1994-06-18,4:00
-490,USA-94,NOR,MEX,NOR,USA 1994,Group Stage,E,Norway,Mexico,1-0,1,0,False,False,False,,,Norway,Sándor Puhl,RFK Stadium,"Washington, D.C.",52395,1994-06-19,4:00
-491,USA-94,ITA,NOR,ITA,USA 1994,Group Stage,E,Italy,Norway,1-0,1,0,False,False,False,,,Italy,Hellmut Krug,Giants Stadium,East Rutherford,74624,1994-06-23,4:00
-492,USA-94,MEX,REP,MEX,USA 1994,Group Stage,E,Mexico,Republic of Ireland,2-1,2,1,False,False,False,,,Mexico,Kurt Röthlisberger,Citrus Bowl,Orlando,60790,1994-06-24,12:30
-493,USA-94,ITA,MEX,DRAW,USA 1994,Group Stage,E,Italy,Mexico,1-1,1,1,False,False,False,,,Draw,Francisco Oscar Lamolina,RFK Stadium,"Washington, D.C.",52535,1994-06-28,12:30
-494,USA-94,REP,NOR,DRAW,USA 1994,Group Stage,E,Republic of Ireland,Norway,0-0,0,0,False,False,False,,,Draw,José Torres Cadena,Giants Stadium,East Rutherford,72404,1994-06-28,12:30
-495,USA-94,BEL,MOR,BEL,USA 1994,Group Stage,F,Belgium,Morocco,1-0,1,0,False,False,False,,,Belgium,José Torres Cadena,Citrus Bowl,Orlando,61219,1994-06-19,12:30
-496,USA-94,NET,SAU,NET,USA 1994,Group Stage,F,Netherlands,Saudi Arabia,2-1,2,1,False,False,False,,,Netherlands,Manuel Díaz Vega,RFK Stadium,"Washington, D.C.",50535,1994-06-20,7:30
-497,USA-94,BEL,NET,BEL,USA 1994,Group Stage,F,Belgium,Netherlands,1-0,1,0,False,False,False,,,Belgium,Renato Marsiglia,Citrus Bowl,Orlando,62387,1994-06-25,12:30
-498,USA-94,SAU,MOR,SAU,USA 1994,Group Stage,F,Saudi Arabia,Morocco,2-1,2,1,False,False,False,,,Saudi Arabia,Philip Don,Giants Stadium,East Rutherford,76322,1994-06-25,12:30
-499,USA-94,BEL,SAU,SAU,USA 1994,Group Stage,F,Belgium,Saudi Arabia,0-1,0,1,False,False,False,,,Saudi Arabia,Hellmut Krug,RFK Stadium,"Washington, D.C.",52959,1994-06-29,12:30
-500,USA-94,MOR,NET,NET,USA 1994,Group Stage,F,Morocco,Netherlands,1-2,1,2,False,False,False,,,Netherlands,Alberto Tejada Noriega,Citrus Bowl,Orlando,60578,1994-06-29,12:30
+465,USA-94,USA,SWI,DRAW,USA 1994,Group Stage,A,United States,Switzerland,1-1,1,1,False,False,False,,,Draw,Francisco Oscar Lamolina,Pontiac Silverdome,Pontiac,73425,1-06-18,11:30
+466,USA-94,COL,ROM,ROM,USA 1994,Group Stage,A,Colombia,Romania,1-3,1,3,False,False,False,,,Romania,Jamal Al Sharif,Rose Bowl,Pasadena,91856,1-06-18,4:30p
+467,USA-94,ROM,SWI,SWI,USA 1994,Group Stage,A,Romania,Switzerland,1-4,1,4,False,False,False,,,Switzerland,Neji Jouini,Pontiac Silverdome,Pontiac,61428,1-06-22,4:00p
+468,USA-94,USA,COL,USA,USA 1994,Group Stage,A,United States,Colombia,2-1,2,1,False,False,False,,,United States,Fabio Baldas,Rose Bowl,Pasadena,93869,1-06-22,4:30p
+469,USA-94,SWI,COL,COL,USA 1994,Group Stage,A,Switzerland,Colombia,0-2,0,2,False,False,False,,,Colombia,Peter Mikkelsen,Stanford Stadium,Stanford,83401,1-06-26,1:00p
+470,USA-94,USA,ROM,ROM,USA 1994,Group Stage,A,United States,Romania,0-1,0,1,False,False,False,,,Romania,Mario van der Ende,Rose Bowl,Pasadena,93869,1-06-26,1:00p
+471,USA-94,CAM,SWE,DRAW,USA 1994,Group Stage,B,Cameroon,Sweden,2-2,2,2,False,False,False,,,Draw,Alberto Tejada Noriega,Rose Bowl,Pasadena,93194,1-06-19,4:30p
+472,USA-94,BRA,RUS,BRA,USA 1994,Group Stage,B,Brazil,Russia,2-0,2,0,False,False,False,,,Brazil,Lim Kee Chong,Stanford Stadium,Stanford,81061,1-06-20,1:00p
+473,USA-94,BRA,CAM,BRA,USA 1994,Group Stage,B,Brazil,Cameroon,3-0,3,0,False,False,False,,,Brazil,Arturo Brizio Carter,Stanford Stadium,Stanford,83401,1-06-24,1:00p
+474,USA-94,SWE,RUS,SWE,USA 1994,Group Stage,B,Sweden,Russia,3-1,3,1,False,False,False,,,Sweden,Joël Quiniou,Pontiac Silverdome,Pontiac,71528,1-06-24,7:30p
+475,USA-94,RUS,CAM,RUS,USA 1994,Group Stage,B,Russia,Cameroon,6-1,6,1,False,False,False,,,Russia,Jamal Al Sharif,Stanford Stadium,Stanford,74914,1-06-28,1:00p
+476,USA-94,BRA,SWE,DRAW,USA 1994,Group Stage,B,Brazil,Sweden,1-1,1,1,False,False,False,,,Draw,Sándor Puhl,Pontiac Silverdome,Pontiac,77217,1-06-28,4:00p
+477,USA-94,GER,BOL,GER,USA 1994,Group Stage,C,Germany,Bolivia,1-0,1,0,False,False,False,,,Germany,Arturo Brizio Carter,Soldier Field,Chicago,63117,1-06-17,2:00p
+478,USA-94,SPA,SKO,DRAW,USA 1994,Group Stage,C,Spain,South Korea,2-2,2,2,False,False,False,,,Draw,Peter Mikkelsen,Cotton Bowl,Dallas,56247,1-06-17,6:30p
+479,USA-94,GER,SPA,DRAW,USA 1994,Group Stage,C,Germany,Spain,1-1,1,1,False,False,False,,,Draw,Filippi Cavani,Soldier Field,Chicago,63113,1-06-21,3:00p
+480,USA-94,SKO,BOL,DRAW,USA 1994,Group Stage,C,South Korea,Bolivia,0-0,0,0,False,False,False,,,Draw,Leslie Mottram,Foxboro Stadium,Foxborough,54453,1-06-23,7:30p
+481,USA-94,BOL,SPA,SPA,USA 1994,Group Stage,C,Bolivia,Spain,1-3,1,3,False,False,False,,,Spain,Rodrigo Badilla,Soldier Field,Chicago,63089,1-06-27,3:00p
+482,USA-94,GER,SKO,GER,USA 1994,Group Stage,C,Germany,South Korea,3-2,3,2,False,False,False,,,Germany,Joël Quiniou,Cotton Bowl,Dallas,63998,1-06-27,3:00p
+483,USA-94,ARG,GRE,ARG,USA 1994,Group Stage,D,Argentina,Greece,4-0,4,0,False,False,False,,,Argentina,Arturo Angeles,Foxboro Stadium,Foxborough,54456,1-06-21,12:30
+484,USA-94,NIG,BUL,NIG,USA 1994,Group Stage,D,Nigeria,Bulgaria,3-0,3,0,False,False,False,,,Nigeria,Rodrigo Badilla,Cotton Bowl,Dallas,44132,1-06-21,6:30p
+485,USA-94,ARG,NIG,ARG,USA 1994,Group Stage,D,Argentina,Nigeria,2-1,2,1,False,False,False,,,Argentina,Bo Karlsson,Foxboro Stadium,Foxborough,54453,1-06-25,4:00p
+486,USA-94,BUL,GRE,BUL,USA 1994,Group Stage,D,Bulgaria,Greece,4-0,4,0,False,False,False,,,Bulgaria,Ali Bujsaim,Soldier Field,Chicago,63160,1-06-26,11:30
+487,USA-94,ARG,BUL,BUL,USA 1994,Group Stage,D,Argentina,Bulgaria,0-2,0,2,False,False,False,,,Bulgaria,Neji Jouini,Cotton Bowl,Dallas,63998,1-06-30,6:30p
+488,USA-94,GRE,NIG,NIG,USA 1994,Group Stage,D,Greece,Nigeria,0-2,0,2,False,False,False,,,Nigeria,Leslie Mottram,Foxboro Stadium,Foxborough,53001,1-06-30,7:30p
+489,USA-94,ITA,REP,REP,USA 1994,Group Stage,E,Italy,Republic of Ireland,0-1,0,1,False,False,False,,,Republic of Ireland,Mario van der Ende,Giants Stadium,East Rutherford,75338,1-06-18,4:00p
+490,USA-94,NOR,MEX,NOR,USA 1994,Group Stage,E,Norway,Mexico,1-0,1,0,False,False,False,,,Norway,Sándor Puhl,RFK Stadium,"Washington, D.C.",52395,1-06-19,4:00p
+491,USA-94,ITA,NOR,ITA,USA 1994,Group Stage,E,Italy,Norway,1-0,1,0,False,False,False,,,Italy,Hellmut Krug,Giants Stadium,East Rutherford,74624,1-06-23,4:00p
+492,USA-94,MEX,REP,MEX,USA 1994,Group Stage,E,Mexico,Republic of Ireland,2-1,2,1,False,False,False,,,Mexico,Kurt Röthlisberger,Citrus Bowl,Orlando,60790,1-06-24,12:30
+493,USA-94,ITA,MEX,DRAW,USA 1994,Group Stage,E,Italy,Mexico,1-1,1,1,False,False,False,,,Draw,Francisco Oscar Lamolina,RFK Stadium,"Washington, D.C.",52535,1-06-28,12:30
+494,USA-94,REP,NOR,DRAW,USA 1994,Group Stage,E,Republic of Ireland,Norway,0-0,0,0,False,False,False,,,Draw,José Torres Cadena,Giants Stadium,East Rutherford,72404,1-06-28,12:30
+495,USA-94,BEL,MOR,BEL,USA 1994,Group Stage,F,Belgium,Morocco,1-0,1,0,False,False,False,,,Belgium,José Torres Cadena,Citrus Bowl,Orlando,61219,1-06-19,12:30
+496,USA-94,NET,SAU,NET,USA 1994,Group Stage,F,Netherlands,Saudi Arabia,2-1,2,1,False,False,False,,,Netherlands,Manuel Díaz Vega,RFK Stadium,"Washington, D.C.",50535,1-06-20,7:30p
+497,USA-94,BEL,NET,BEL,USA 1994,Group Stage,F,Belgium,Netherlands,1-0,1,0,False,False,False,,,Belgium,Renato Marsiglia,Citrus Bowl,Orlando,62387,1-06-25,12:30
+498,USA-94,SAU,MOR,SAU,USA 1994,Group Stage,F,Saudi Arabia,Morocco,2-1,2,1,False,False,False,,,Saudi Arabia,Philip Don,Giants Stadium,East Rutherford,76322,1-06-25,12:30
+499,USA-94,BEL,SAU,SAU,USA 1994,Group Stage,F,Belgium,Saudi Arabia,0-1,0,1,False,False,False,,,Saudi Arabia,Hellmut Krug,RFK Stadium,"Washington, D.C.",52959,1-06-29,12:30
+500,USA-94,MOR,NET,NET,USA 1994,Group Stage,F,Morocco,Netherlands,1-2,1,2,False,False,False,,,Netherlands,Alberto Tejada Noriega,Citrus Bowl,Orlando,60578,1-06-29,12:30
 501,USA-94,GER,BEL,GER,USA 1994,Round of 16,,Germany,Belgium,3-2,3,2,False,False,False,,,Germany,Kurt Röthlisberger,Soldier Field,Chicago,60246,1994-07-02,12:00
-502,USA-94,SPA,SWI,SPA,USA 1994,Round of 16,,Spain,Switzerland,3-0,3,0,False,False,False,,,Spain,Mario van der Ende,RFK Stadium,"Washington, D.C.",53121,1994-07-02,4:30
+502,USA-94,SPA,SWI,SPA,USA 1994,Round of 16,,Spain,Switzerland,3-0,3,0,False,False,False,,,Spain,Mario van der Ende,RFK Stadium,"Washington, D.C.",53121,1994-07-02,4:30p
 503,USA-94,SAU,SWE,SWE,USA 1994,Round of 16,,Saudi Arabia,Sweden,1-3,1,3,False,False,False,,,Sweden,Renato Marsiglia,Cotton Bowl,Dallas,60277,1994-07-03,12:00
-504,USA-94,ROM,ARG,ROM,USA 1994,Round of 16,,Romania,Argentina,3-2,3,2,False,False,False,,,Romania,Pierluigi Pairetto,Rose Bowl,Pasadena,90469,1994-07-03,1:30
+504,USA-94,ROM,ARG,ROM,USA 1994,Round of 16,,Romania,Argentina,3-2,3,2,False,False,False,,,Romania,Pierluigi Pairetto,Rose Bowl,Pasadena,90469,1994-07-03,1:30p
 505,USA-94,NET,REP,NET,USA 1994,Round of 16,,Netherlands,Republic of Ireland,2-0,2,0,False,False,False,,,Netherlands,Peter Mikkelsen,Citrus Bowl,Orlando,61355,1994-07-04,12:00
 506,USA-94,BRA,USA,BRA,USA 1994,Round of 16,,Brazil,United States,1-0,1,0,False,False,False,,,Brazil,Joël Quiniou,Stanford Stadium,Stanford,84147,1994-07-04,12:30
-507,USA-94,NIG,ITA,ITA,USA 1994,Round of 16,,Nigeria,Italy,1-2(a.e.t.),1,2,True,False,False,,,Italy,Arturo Brizio Carter,Foxboro Stadium,Foxborough,54367,1994-07-05,1:00
-508,USA-94,MEX,BUL,BUL,USA 1994,Round of 16,,Mexico,Bulgaria,1-1(a.e.t.),1,1,True,False,True,1,3,Bulgaria,Jamal Al Sharif,Giants Stadium,East Rutherford,71030,1994-07-05,4:30
+507,USA-94,NIG,ITA,ITA,USA 1994,Round of 16,,Nigeria,Italy,1-2(a.e.t.),1,2,True,False,False,,,Italy,Arturo Brizio Carter,Foxboro Stadium,Foxborough,54367,1994-07-05,1:00p
+508,USA-94,MEX,BUL,BUL,USA 1994,Round of 16,,Mexico,Bulgaria,1-1(a.e.t.),1,1,True,False,True,1,3,Bulgaria,Jamal Al Sharif,Giants Stadium,East Rutherford,71030,1994-07-05,4:30p
 509,USA-94,ITA,SPA,ITA,USA 1994,Quarter-finals,,Italy,Spain,2-1,2,1,False,False,False,,,Italy,Sándor Puhl,Foxboro Stadium,Foxborough,53400,1994-07-09,12:00
-510,USA-94,NET,BRA,BRA,USA 1994,Quarter-finals,,Netherlands,Brazil,2-3,2,3,False,False,False,,,Brazil,Rodrigo Badilla,Cotton Bowl,Dallas,63500,1994-07-09,2:30
-511,USA-94,BUL,GER,BUL,USA 1994,Quarter-finals,,Bulgaria,Germany,2-1,2,1,False,False,False,,,Bulgaria,José Torres Cadena,Giants Stadium,East Rutherford,72000,1994-07-10,12:00
-512,USA-94,ROM,SWE,SWE,USA 1994,Quarter-finals,,Romania,Sweden,2-2(a.e.t.),2,2,True,False,True,4,5,Sweden,Philip Don,Stanford Stadium,Stanford,83500,1994-07-10,12:30
-513,USA-94,BUL,ITA,ITA,USA 1994,Semi-finals,,Bulgaria,Italy,1-2,1,2,False,False,False,,,Italy,Joël Quiniou,Giants Stadium,East Rutherford,74110,1994-07-13,4:00
-514,USA-94,SWE,BRA,BRA,USA 1994,Semi-finals,,Sweden,Brazil,0-1,0,1,False,False,False,,,Brazil,José Torres Cadena,Rose Bowl,Pasadena,91856,1994-07-13,4:30
-515,USA-94,SWE,BUL,SWE,USA 1994,Third Place Match,,Sweden,Bulgaria,4-0,4,0,False,False,False,,,Sweden,Ali Bujsaim,Rose Bowl,Pasadena,91500,1994-07-16,12:30
-516,USA-94,BRA,ITA,BRA,USA 1994,Final,,Brazil,Italy,0-0(a.e.t.),0,0,True,False,True,3,2,Brazil,Sándor Puhl,Rose Bowl,Pasadena,94194,1994-07-17,12:30
-517,FRA-98,ITA,NOR,ITA,France 1998,Group Stage,A,Italy,Norway,1-0,1,0,False,False,False,,,Italy,Bernd Heynemann,Stade Vélodrome,Marseille,55000,1998-06-27,16:30
-518,FRA-98,BRA,CHI,BRA,France 1998,Group Stage,A,Brazil,Chile,4-1,4,1,False,False,False,,,Brazil,Marc Batta,Parc des Princes,,45500,1998-06-27,21:00
-519,FRA-98,FRA,PAR,FRA,France 1998,Group Stage,A,France,Paraguay,1-0(a.e.t./g.g.),1,0,True,True,False,,,France,Ali Bujsaim,Stade Félix-Bollaert,Lens,31800,1998-06-28,16:30
-520,FRA-98,NIG,DEN,DEN,France 1998,Group Stage,A,Nigeria,Denmark,1-4,1,4,False,False,False,,,Denmark,Urs Meier,Stade de France,Saint-Denis,77000,1998-06-28,21:00
-521,FRA-98,GER,MEX,GER,France 1998,Group Stage,A,Germany,Mexico,2-1,2,1,False,False,False,,,Germany,Vítor Melo Pereira,Stade de la Mosson,Montpellier,29800,1998-06-29,16:30
-522,FRA-98,NET,FRY,NET,France 1998,Group Stage,A,Netherlands,FR Yugoslavia,2-1,2,1,False,False,False,,,Netherlands,José María García-Aranda,Stade de Toulouse,Toulouse,33500,1998-06-29,21:00
-523,FRA-98,ROM,CRO,CRO,France 1998,Group Stage,B,Romania,Croatia,0-1,0,1,False,False,False,,,Croatia,Javier Castrilli,Parc Lescure,Bordeaux,31800,1998-06-30,16:30
-524,FRA-98,ARG,ENG,ARG,France 1998,Group Stage,B,Argentina,England,2-2(a.e.t.),2,2,True,False,True,4,3,Argentina,Kim Milton Nielsen,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-30,21:00
-525,FRA-98,ITA,FRA,FRA,France 1998,Group Stage,B,Italy,France,0-0(a.e.t.),0,0,True,False,True,3,4,France,Hugh Dallas,Stade de France,Saint-Denis,77000,1998-07-03,16:30
-526,FRA-98,BRA,DEN,BRA,France 1998,Group Stage,B,Brazil,Denmark,3-2,3,2,False,False,False,,,Brazil,Gamal Al-Ghandour,Stade de la Beaujoire,Nantes,35500,1998-07-03,21:00
-527,FRA-98,NET,ARG,NET,France 1998,Group Stage,B,Netherlands,Argentina,2-1,2,1,False,False,False,,,Netherlands,Arturo Brizio Carter,Stade Vélodrome,Marseille,55000,1998-07-04,16:30
-528,FRA-98,GER,CRO,CRO,France 1998,Group Stage,B,Germany,Croatia,0-3,0,3,False,False,False,,,Croatia,Rune Pedersen,Stade de Gerland,Lyon,39100,1998-07-04,21:00
-529,FRA-98,BRA,NET,BRA,France 1998,Group Stage,C,Brazil,Netherlands,1-1(a.e.t.),1,1,True,False,True,4,2,Brazil,Ali Bujsaim,Stade Vélodrome,Marseille,54000,1998-07-07,21:00
-530,FRA-98,FRA,CRO,FRA,France 1998,Group Stage,C,France,Croatia,2-1,2,1,False,False,False,,,France,José María García-Aranda,Stade de France,Saint-Denis,76000,1998-07-08,21:00
-531,FRA-98,NET,CRO,CRO,France 1998,Group Stage,C,Netherlands,Croatia,1-2,1,2,False,False,False,,,Croatia,Epifanio González,Parc des Princes,,45500,1998-07-11,21:00
-532,FRA-98,BRA,FRA,FRA,France 1998,Group Stage,C,Brazil,France,0-3,0,3,False,False,False,,,France,Said Belqola,Stade de France,Saint-Denis,80000,1998-07-12,21:00
-533,KOR-02,GER,PAR,GER,Korea/Japan 2002,Group Stage,A,Germany,Paraguay,1-0,1,0,False,False,False,,,Germany,Carlos Alberto Batres,Jeju World Cup Stadium,Seogwipo,25176,2002-06-15,15:30
-534,KOR-02,DEN,ENG,ENG,Korea/Japan 2002,Group Stage,A,Denmark,England,0-3,0,3,False,False,False,,,England,Markus Merk,Big Swan Stadium,Niigata,40582,2002-06-15,20:30
-535,KOR-02,SWE,SEN,SEN,Korea/Japan 2002,Group Stage,A,Sweden,Senegal,1-2(a.e.t./g.g.),1,2,True,True,False,,,Senegal,Ubaldo Aquino,Big Eye Stadium,Ōita,39747,2002-06-16,15:30
-536,KOR-02,SPA,REP,SPA,Korea/Japan 2002,Group Stage,A,Spain,Republic of Ireland,1-1(a.e.t.),1,1,True,False,True,3,2,Spain,Anders Frisk,Suwon World Cup Stadium,Suwon,38926,2002-06-16,20:30
-537,KOR-02,MEX,USA,USA,Korea/Japan 2002,Group Stage,A,Mexico,United States,0-2,0,2,False,False,False,,,United States,Vítor Melo Pereira,Jeonju World Cup Stadium,Jeonju,36380,2002-06-17,15:30
-538,KOR-02,BRA,BEL,BRA,Korea/Japan 2002,Group Stage,A,Brazil,Belgium,2-0,2,0,False,False,False,,,Brazil,Peter Prendergast,Kobe Wing Stadium,Kobe,40440,2002-06-17,20:30
-539,KOR-02,JAP,TUR,TUR,Korea/Japan 2002,Group Stage,B,Japan,Turkey,0-1,0,1,False,False,False,,,Turkey,Pierluigi Collina,Miyagi Stadium,Rifu,45666,2002-06-18,15:30
-540,KOR-02,SKO,ITA,SKO,Korea/Japan 2002,Group Stage,B,South Korea,Italy,2-1(a.e.t./g.g.),2,1,True,True,False,,,South Korea,Byron Moreno,Daejeon World Cup Stadium,Daejeon,38588,2002-06-18,20:30
-541,KOR-02,ENG,BRA,BRA,Korea/Japan 2002,Group Stage,B,England,Brazil,1-2,1,2,False,False,False,,,Brazil,Felipe Ramos,Stadium Ecopa,Fukuroi,47436,2002-06-21,15:30
-542,KOR-02,GER,USA,GER,Korea/Japan 2002,Group Stage,B,Germany,United States,1-0,1,0,False,False,False,,,Germany,Hugh Dallas,Munsu Cup Stadium,Ulsan,37337,2002-06-21,20:30
-543,KOR-02,SPA,SKO,SKO,Korea/Japan 2002,Group Stage,B,Spain,South Korea,0-0(a.e.t.),0,0,True,False,True,3,5,South Korea,Gamal Al-Ghandour,Gwangju World Cup Stadium,Gwangju,42114,2002-06-22,15:30
-544,KOR-02,SEN,TUR,TUR,Korea/Japan 2002,Group Stage,B,Senegal,Turkey,0-1(a.e.t./g.g.),0,1,True,True,False,,,Turkey,Óscar Ruiz,Nagai Stadium,Osaka,44233,2002-06-22,20:30
-545,KOR-02,GER,SKO,GER,Korea/Japan 2002,Group Stage,C,Germany,South Korea,1-0,1,0,False,False,False,,,Germany,Urs Meier,Seoul World Cup Stadium,Seoul,65256,2002-06-25,20:30
-546,KOR-02,BRA,TUR,BRA,Korea/Japan 2002,Group Stage,C,Brazil,Turkey,1-0,1,0,False,False,False,,,Brazil,Kim Milton Nielsen,Saitama Stadium,Saitama,61058,2002-06-26,20:30
-547,KOR-02,SKO,TUR,TUR,Korea/Japan 2002,Group Stage,C,South Korea,Turkey,2-3,2,3,False,False,False,,,Turkey,Saad Mane,Daegu World Cup Stadium,Daegu,63483,2002-06-29,20:00
-548,KOR-02,GER,BRA,BRA,Korea/Japan 2002,Group Stage,C,Germany,Brazil,0-2,0,2,False,False,False,,,Brazil,Pierluigi Collina,International Stadium,Yokohama,69029,2002-06-30,20:00
-549,GER-06,GER,SWE,GER,Germany 2006,Group Stage,A,Germany,Sweden,2-0,2,0,False,False,False,,,Germany,Carlos Eugênio Simon,Allianz Arena,Munich,66000,2006-06-24,17:00
-550,GER-06,ARG,MEX,ARG,Germany 2006,Group Stage,A,Argentina,Mexico,2-1(a.e.t.),2,1,True,False,False,,,Argentina,Massimo Busacca,Zentralstadion,Leipzig,43000,2006-06-24,21:00
-551,GER-06,ENG,ECU,ENG,Germany 2006,Group Stage,A,England,Ecuador,1-0,1,0,False,False,False,,,England,Frank De Bleeckere,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-25,17:00
-552,GER-06,POR,NET,POR,Germany 2006,Group Stage,A,Portugal,Netherlands,1-0,1,0,False,False,False,,,Portugal,Valentin Ivanov,Frankenstadion,Nuremberg,41000,2006-06-25,21:00
-553,GER-06,ITA,AUS,ITA,Germany 2006,Group Stage,A,Italy,Australia,1-0,1,0,False,False,False,,,Italy,Luis Medina Cantalejo,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-26,17:00
-554,GER-06,SWI,UKR,UKR,Germany 2006,Group Stage,A,Switzerland,Ukraine,0-0(a.e.t.),0,0,True,False,True,0,3,Ukraine,Benito Archundia,RheinEnergieStadion,Cologne,45000,2006-06-26,21:00
-555,GER-06,BRA,GHA,BRA,Germany 2006,Group Stage,B,Brazil,Ghana,3-0,3,0,False,False,False,,,Brazil,Ľuboš Micheľ,Westfalenstadion,Dortmund,65000,2006-06-27,17:00
-556,GER-06,SPA,FRA,FRA,Germany 2006,Group Stage,B,Spain,France,1-3,1,3,False,False,False,,,France,Roberto Rosetti,Niedersachsenstadion,Hanover,43000,2006-06-27,21:00
-557,GER-06,GER,ARG,GER,Germany 2006,Group Stage,B,Germany,Argentina,1-1(a.e.t.),1,1,True,False,True,4,2,Germany,Ľuboš Micheľ,Olympiastadion,Berlin,72000,2006-06-30,17:00
-558,GER-06,ITA,UKR,ITA,Germany 2006,Group Stage,B,Italy,Ukraine,3-0,3,0,False,False,False,,,Italy,Frank De Bleeckere,Volksparkstadion,Hamburg,50000,2006-06-30,21:00
-559,GER-06,ENG,POR,POR,Germany 2006,Group Stage,B,England,Portugal,0-0(a.e.t.),0,0,True,False,True,1,3,Portugal,Horacio Elizondo,Arena AufSchalke,Gelsenkirchen,52000,2006-07-01,17:00
-560,GER-06,BRA,FRA,FRA,Germany 2006,Group Stage,B,Brazil,France,0-1,0,1,False,False,False,,,France,Luis Medina Cantalejo,Waldstadion,Frankfurt,48000,2006-07-01,21:00
-561,GER-06,GER,ITA,ITA,Germany 2006,Group Stage,C,Germany,Italy,0-2(a.e.t.),0,2,True,False,False,,,Italy,Benito Archundia,Westfalenstadion,Dortmund,65000,2006-07-04,21:00
-562,GER-06,POR,FRA,FRA,Germany 2006,Group Stage,C,Portugal,France,0-1,0,1,False,False,False,,,France,Jorge Larrionda,Allianz Arena,Munich,66000,2006-07-05,21:00
-563,GER-06,GER,POR,GER,Germany 2006,Group Stage,C,Germany,Portugal,3-1,3,1,False,False,False,,,Germany,Toru Kamikawa,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-07-08,21:00
-564,GER-06,ITA,FRA,ITA,Germany 2006,Group Stage,C,Italy,France,1-1(a.e.t.),1,1,True,False,True,5,3,Italy,Horacio Elizondo,Olympiastadion,Berlin,69000,2006-07-09,20:00
-565,SOU-10,URU,SKO,URU,South Africa 2010,Group Stage,A,Uruguay,South Korea,2-1,2,1,False,False,False,,,Uruguay,Wolfgang Stark,Nelson Mandela Bay Stadium,Port Elizabeth,30597,2010-06-26,16:00
-566,SOU-10,USA,GHA,GHA,South Africa 2010,Group Stage,A,United States,Ghana,1-2(a.e.t.),1,2,True,False,False,,,Ghana,Viktor Kassai,Royal Bafokeng Stadium,Rustenburg,34976,2010-06-26,20:30
-567,SOU-10,GER,ENG,GER,South Africa 2010,Group Stage,A,Germany,England,4-1,4,1,False,False,False,,,Germany,Jorge Larrionda,Free State Stadium,Bloemfontein,40510,2010-06-27,16:00
-568,SOU-10,ARG,MEX,ARG,South Africa 2010,Group Stage,A,Argentina,Mexico,3-1,3,1,False,False,False,,,Argentina,Roberto Rosetti,Soccer City,Johannesburg,84377,2010-06-27,20:30
-569,SOU-10,NET,SLK,NET,South Africa 2010,Group Stage,A,Netherlands,Slovakia,2-1,2,1,False,False,False,,,Netherlands,Alberto Undiano Mallenco,Moses Mabhida Stadium,Durban,61962,2010-06-28,16:00
-570,SOU-10,BRA,CHI,BRA,South Africa 2010,Group Stage,A,Brazil,Chile,3-0,3,0,False,False,False,,,Brazil,Howard Webb,Ellis Park Stadium,Johannesburg,54096,2010-06-28,20:30
-571,SOU-10,PAR,JAP,PAR,South Africa 2010,Group Stage,B,Paraguay,Japan,0-0(a.e.t.),0,0,True,False,True,5,3,Paraguay,Frank De Bleeckere,Loftus Versfeld Stadium,Pretoria,36742,2010-06-29,16:00
-572,SOU-10,SPA,POR,SPA,South Africa 2010,Group Stage,B,Spain,Portugal,1-0,1,0,False,False,False,,,Spain,Héctor Baldassi,Cape Town Stadium,Cape Town,62955,2010-06-29,20:30
-573,SOU-10,NET,BRA,NET,South Africa 2010,Group Stage,B,Netherlands,Brazil,2-1,2,1,False,False,False,,,Netherlands,Yuichi Nishimura,Nelson Mandela Bay Stadium,Port Elizabeth,40186,2010-07-02,16:00
-574,SOU-10,URU,GHA,URU,South Africa 2010,Group Stage,B,Uruguay,Ghana,1-1(a.e.t.),1,1,True,False,True,4,2,Uruguay,Olegário Benquerença,Soccer City,Johannesburg,84017,2010-07-02,20:30
-575,SOU-10,ARG,GER,GER,South Africa 2010,Group Stage,B,Argentina,Germany,0-4,0,4,False,False,False,,,Germany,Ravshan Irmatov,Cape Town Stadium,Cape Town,64100,2010-07-03,16:00
-576,SOU-10,PAR,SPA,SPA,South Africa 2010,Group Stage,B,Paraguay,Spain,0-1,0,1,False,False,False,,,Spain,Carlos Batres,Ellis Park Stadium,Johannesburg,55359,2010-07-03,20:30
-577,SOU-10,URU,NET,NET,South Africa 2010,Group Stage,C,Uruguay,Netherlands,2-3,2,3,False,False,False,,,Netherlands,Ravshan Irmatov,Cape Town Stadium,Cape Town,62479,2010-07-06,20:30
-578,SOU-10,GER,SPA,SPA,South Africa 2010,Group Stage,C,Germany,Spain,0-1,0,1,False,False,False,,,Spain,Viktor Kassai,Moses Mabhida Stadium,Durban,60960,2010-07-07,20:30
-579,SOU-10,URU,GER,GER,South Africa 2010,Group Stage,C,Uruguay,Germany,2-3,2,3,False,False,False,,,Germany,Benito Archundia,Nelson Mandela Bay Stadium,Port Elizabeth,36254,2010-07-10,20:30
-580,SOU-10,NET,SPA,SPA,South Africa 2010,Group Stage,C,Netherlands,Spain,0-1(a.e.t.),0,1,True,False,False,,,Spain,Howard Webb,Soccer City,Johannesburg,84490,2010-07-11,20:30
-581,BRA-14,BRA,CHI,BRA,Brazil 2014,Group Stage,A,Brazil,Chile,1-1(a.e.t.),1,1,True,False,True,3,2,Brazil,Howard Webb,Estádio Mineirão,Belo Horizonte,57714,2014-06-28,13:00
-582,BRA-14,COL,URU,COL,Brazil 2014,Group Stage,A,Colombia,Uruguay,2-0,2,0,False,False,False,,,Colombia,Björn Kuipers,Estádio do Maracanã,Rio de Janeiro,73804,2014-06-28,17:00
-583,BRA-14,NET,MEX,NET,Brazil 2014,Group Stage,A,Netherlands,Mexico,2-1,2,1,False,False,False,,,Netherlands,Pedro Proença,Estádio Castelão,Fortaleza,58817,2014-06-29,13:00
-584,BRA-14,COS,GRE,COS,Brazil 2014,Group Stage,A,Costa Rica,Greece,1-1(a.e.t.),1,1,True,False,True,5,3,Costa Rica,Ben Williams,Itaipava Arena Pernambuco,Recife,41242,2014-06-29,17:00
-585,BRA-14,FRA,NIG,FRA,Brazil 2014,Group Stage,A,France,Nigeria,2-0,2,0,False,False,False,,,France,Mark Geiger,Estádio Nacional Mané Garrincha,Brasília,67882,2014-06-30,13:00
-586,BRA-14,GER,ALG,GER,Brazil 2014,Group Stage,A,Germany,Algeria,2-1(a.e.t.),2,1,True,False,False,,,Germany,Sandro Ricci,Estádio Beira-Rio,Porto Alegre,43063,2014-06-30,17:00
-587,BRA-14,ARG,SWI,ARG,Brazil 2014,Group Stage,B,Argentina,Switzerland,1-0(a.e.t.),1,0,True,False,False,,,Argentina,Jonas Eriksson,Arena Corinthians,São Paulo,63255,2014-07-01,13:00
-588,BRA-14,BEL,USA,BEL,Brazil 2014,Group Stage,B,Belgium,United States,2-1(a.e.t.),2,1,True,False,False,,,Belgium,Djamel Haimoudi,Itaipava Arena Fonte Nova,Salvador,51227,2014-07-01,17:00
-589,BRA-14,FRA,GER,GER,Brazil 2014,Group Stage,B,France,Germany,0-1,0,1,False,False,False,,,Germany,Néstor Pitana,Estádio do Maracanã,Rio de Janeiro,74240,2014-07-04,13:00
-590,BRA-14,BRA,COL,BRA,Brazil 2014,Group Stage,B,Brazil,Colombia,2-1,2,1,False,False,False,,,Brazil,Carlos Velasco Carballo,Estádio Castelão,Fortaleza,60342,2014-07-04,17:00
-591,BRA-14,ARG,BEL,ARG,Brazil 2014,Group Stage,B,Argentina,Belgium,1-0,1,0,False,False,False,,,Argentina,Nicola Rizzoli,Estádio Nacional Mané Garrincha,Brasília,68551,2014-07-05,13:00
-592,BRA-14,NET,COS,NET,Brazil 2014,Group Stage,B,Netherlands,Costa Rica,0-0(a.e.t.),0,0,True,False,True,4,3,Netherlands,Ravshan Irmatov,Itaipava Arena Fonte Nova,Salvador,51179,2014-07-05,17:00
-593,BRA-14,BRA,GER,GER,Brazil 2014,Group Stage,C,Brazil,Germany,1-7,1,7,False,False,False,,,Germany,Marco Antonio Rodríguez,Estádio Mineirão,Belo Horizonte,58141,2014-07-08,17:00
-594,BRA-14,NET,ARG,ARG,Brazil 2014,Group Stage,C,Netherlands,Argentina,0-0(a.e.t.),0,0,True,False,True,2,4,Argentina,Cüneyt Çakır,Arena Corinthians,São Paulo,63267,2014-07-09,17:00
-595,BRA-14,BRA,NET,NET,Brazil 2014,Group Stage,C,Brazil,Netherlands,0-3,0,3,False,False,False,,,Netherlands,Djamel Haimoudi,Estádio Nacional Mané Garrincha,Brasília,68034,2014-07-12,17:00
-596,BRA-14,GER,ARG,GER,Brazil 2014,Group Stage,C,Germany,Argentina,1-0(a.e.t.),1,0,True,False,False,,,Germany,Nicola Rizzoli,Maracanã Stadium,Rio de Janeiro,74738,2014-07-13,16:00
-597,RUS-18,RUS,SAU,RUS,Russia 2018,Group Stage,A,Russia,Saudi Arabia,5-0,5,0,False,False,False,,,Russia,Néstor Pitana,Luzhniki Stadium,Moscow,78011,2018-06-14,18:00
-598,RUS-18,EGY,URU,URU,Russia 2018,Group Stage,A,Egypt,Uruguay,0-1,0,1,False,False,False,,,Uruguay,Björn Kuipers,Central Stadium,Yekaterinburg,27015,2018-06-15,17:00
-599,RUS-18,RUS,EGY,RUS,Russia 2018,Group Stage,A,Russia,Egypt,3-1,3,1,False,False,False,,,Russia,Enrique Cáceres,Krestovsky Stadium,Saint Petersburg,64468,2018-06-19,21:00
-600,RUS-18,URU,SAU,URU,Russia 2018,Group Stage,A,Uruguay,Saudi Arabia,1-0,1,0,False,False,False,,,Uruguay,Clément Turpin,Rostov Arena,Rostov-on-Don,42678,2018-06-20,18:00
-601,RUS-18,URU,RUS,URU,Russia 2018,Group Stage,A,Uruguay,Russia,3-0,3,0,False,False,False,,,Uruguay,Malang Diedhiou,Cosmos Arena,Samara,41970,2018-06-25,18:00
-602,RUS-18,SAU,EGY,SAU,Russia 2018,Group Stage,A,Saudi Arabia,Egypt,2-1,2,1,False,False,False,,,Saudi Arabia,Wilmar Roldán,Volgograd Arena,Volgograd,36823,2018-06-25,17:00
-603,RUS-18,MOR,IRA,IRA,Russia 2018,Group Stage,B,Morocco,Iran,0-1,0,1,False,False,False,,,Iran,Cüneyt Çakır,Krestovsky Stadium,Saint Petersburg,62548,2018-06-15,18:00
-604,RUS-18,POR,SPA,DRAW,Russia 2018,Group Stage,B,Portugal,Spain,3-3,3,3,False,False,False,,,Draw,Gianluca Rocchi,Fisht Olympic Stadium,Sochi,43866,2018-06-15,21:00
-605,RUS-18,POR,MOR,POR,Russia 2018,Group Stage,B,Portugal,Morocco,1-0,1,0,False,False,False,,,Portugal,Mark Geiger,Luzhniki Stadium,Moscow,78011,2018-06-20,15:00
-606,RUS-18,IRA,SPA,SPA,Russia 2018,Group Stage,B,Iran,Spain,0-1,0,1,False,False,False,,,Spain,Andrés Cunha,Kazan Arena,Kazan,42718,2018-06-20,21:00
-607,RUS-18,IRA,POR,DRAW,Russia 2018,Group Stage,B,Iran,Portugal,1-1,1,1,False,False,False,,,Draw,Enrique Cáceres,Mordovia Arena,Saransk,41685,2018-06-25,21:00
-608,RUS-18,SPA,MOR,DRAW,Russia 2018,Group Stage,B,Spain,Morocco,2-2,2,2,False,False,False,,,Draw,Ravshan Irmatov,Kaliningrad Stadium,Kaliningrad,33973,2018-06-25,20:00
-609,RUS-18,FRA,AUS,FRA,Russia 2018,Group Stage,C,France,Australia,2-1,2,1,False,False,False,,,France,Andrés Cunha,Kazan Arena,Kazan,41279,2018-06-16,13:00
-610,RUS-18,PER,DEN,DEN,Russia 2018,Group Stage,C,Peru,Denmark,0-1,0,1,False,False,False,,,Denmark,Bakary Gassama,Mordovia Arena,Saransk,40502,2018-06-16,19:00
-611,RUS-18,DEN,AUS,DRAW,Russia 2018,Group Stage,C,Denmark,Australia,1-1,1,1,False,False,False,,,Draw,Antonio Mateu Lahoz,Cosmos Arena,Samara,40727,2018-06-21,16:00
-612,RUS-18,FRA,PER,FRA,Russia 2018,Group Stage,C,France,Peru,1-0,1,0,False,False,False,,,France,Mohammed Abdulla Hassan Mohamed,Central Stadium,Yekaterinburg,32789,2018-06-21,20:00
-613,RUS-18,DEN,FRA,DRAW,Russia 2018,Group Stage,C,Denmark,France,0-0,0,0,False,False,False,,,Draw,Sandro Ricci,Luzhniki Stadium,Moscow,78011,2018-06-26,17:00
-614,RUS-18,AUS,PER,PER,Russia 2018,Group Stage,C,Australia,Peru,0-2,0,2,False,False,False,,,Peru,Sergei Karasev,Fisht Olympic Stadium,Sochi,44073,2018-06-26,17:00
-615,RUS-18,ARG,ICE,DRAW,Russia 2018,Group Stage,D,Argentina,Iceland,1-1,1,1,False,False,False,,,Draw,Szymon Marciniak,Otkritie Arena,Moscow,44190,2018-06-16,16:00
-616,RUS-18,CRO,NIG,CRO,Russia 2018,Group Stage,D,Croatia,Nigeria,2-0,2,0,False,False,False,,,Croatia,Sandro Ricci,Kaliningrad Stadium,Kaliningrad,31136,2018-06-16,21:00
-617,RUS-18,ARG,CRO,CRO,Russia 2018,Group Stage,D,Argentina,Croatia,0-3,0,3,False,False,False,,,Croatia,Ravshan Irmatov,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-21,21:00
-618,RUS-18,NIG,ICE,NIG,Russia 2018,Group Stage,D,Nigeria,Iceland,2-0,2,0,False,False,False,,,Nigeria,Matthew Conger,Volgograd Arena,Volgograd,40904,2018-06-22,18:00
-619,RUS-18,NIG,ARG,ARG,Russia 2018,Group Stage,D,Nigeria,Argentina,1-2,1,2,False,False,False,,,Argentina,Cüneyt Çakır,Krestovsky Stadium,Saint Petersburg,64468,2018-06-26,21:00
-620,RUS-18,ICE,CRO,CRO,Russia 2018,Group Stage,D,Iceland,Croatia,1-2,1,2,False,False,False,,,Croatia,Antonio Mateu Lahoz,Rostov Arena,Rostov-on-Don,43472,2018-06-26,21:00
-621,RUS-18,COS,SER,SER,Russia 2018,Group Stage,E,Costa Rica,Serbia,0-1,0,1,False,False,False,,,Serbia,Malang Diedhiou,Cosmos Arena,Samara,41432,2018-06-17,16:00
-622,RUS-18,BRA,SWI,DRAW,Russia 2018,Group Stage,E,Brazil,Switzerland,1-1,1,1,False,False,False,,,Draw,César Arturo Ramos,Rostov Arena,Rostov-on-Don,43109,2018-06-17,21:00
-623,RUS-18,BRA,COS,BRA,Russia 2018,Group Stage,E,Brazil,Costa Rica,2-0,2,0,False,False,False,,,Brazil,Björn Kuipers,Krestovsky Stadium,Saint Petersburg,64468,2018-06-22,15:00
-624,RUS-18,SER,SWI,SWI,Russia 2018,Group Stage,E,Serbia,Switzerland,1-2,1,2,False,False,False,,,Switzerland,Felix Brych,Kaliningrad Stadium,Kaliningrad,33167,2018-06-22,20:00
-625,RUS-18,SER,BRA,BRA,Russia 2018,Group Stage,E,Serbia,Brazil,0-2,0,2,False,False,False,,,Brazil,Alireza Faghani,Otkritie Arena,Moscow,44190,2018-06-27,21:00
-626,RUS-18,SWI,COS,DRAW,Russia 2018,Group Stage,E,Switzerland,Costa Rica,2-2,2,2,False,False,False,,,Draw,Clément Turpin,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-27,21:00
-627,RUS-18,GER,MEX,MEX,Russia 2018,Group Stage,F,Germany,Mexico,0-1,0,1,False,False,False,,,Mexico,Alireza Faghani,Luzhniki Stadium,Moscow,78011,2018-06-17,18:00
-628,RUS-18,SWE,SKO,SWE,Russia 2018,Group Stage,F,Sweden,South Korea,1-0,1,0,False,False,False,,,Sweden,Joel Aguilar,Nizhny Novgorod Stadium,Nizhny Novgorod,42300,2018-06-18,15:00
-629,RUS-18,SKO,MEX,MEX,Russia 2018,Group Stage,F,South Korea,Mexico,1-2,1,2,False,False,False,,,Mexico,Milorad Mažić,Rostov Arena,Rostov-on-Don,43472,2018-06-23,18:00
-630,RUS-18,GER,SWE,GER,Russia 2018,Group Stage,F,Germany,Sweden,2-1,2,1,False,False,False,,,Germany,Szymon Marciniak,Fisht Olympic Stadium,Sochi,44287,2018-06-23,21:00
-631,RUS-18,SKO,GER,SKO,Russia 2018,Group Stage,F,South Korea,Germany,2-0,2,0,False,False,False,,,South Korea,Mark Geiger,Kazan Arena,Kazan,41835,2018-06-27,17:00
-632,RUS-18,MEX,SWE,SWE,Russia 2018,Group Stage,F,Mexico,Sweden,0-3,0,3,False,False,False,,,Sweden,Néstor Pitana,Central Stadium,Yekaterinburg,33061,2018-06-27,19:00
-633,RUS-18,BEL,PAN,BEL,Russia 2018,Group Stage,G,Belgium,Panama,3-0,3,0,False,False,False,,,Belgium,Janny Sikazwe,Fisht Olympic Stadium,Sochi,43257,2018-06-18,18:00
-634,RUS-18,TUN,ENG,ENG,Russia 2018,Group Stage,G,Tunisia,England,1-2,1,2,False,False,False,,,England,Wilmar Roldán,Volgograd Arena,Volgograd,41064,2018-06-18,21:00
-635,RUS-18,BEL,TUN,BEL,Russia 2018,Group Stage,G,Belgium,Tunisia,5-2,5,2,False,False,False,,,Belgium,Jair Marrufo,Otkritie Arena,Moscow,44190,2018-06-23,15:00
-636,RUS-18,ENG,PAN,ENG,Russia 2018,Group Stage,G,England,Panama,6-1,6,1,False,False,False,,,England,Gehad Grisha,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-24,15:00
-637,RUS-18,ENG,BEL,BEL,Russia 2018,Group Stage,G,England,Belgium,0-1,0,1,False,False,False,,,Belgium,Damir Skomina,Kaliningrad Stadium,Kaliningrad,33973,2018-06-28,20:00
-638,RUS-18,PAN,TUN,TUN,Russia 2018,Group Stage,G,Panama,Tunisia,1-2,1,2,False,False,False,,,Tunisia,Nawaf Shukralla,Mordovia Arena,Saransk,37168,2018-06-28,21:00
-639,RUS-18,COL,JAP,JAP,Russia 2018,Group Stage,H,Colombia,Japan,1-2,1,2,False,False,False,,,Japan,Damir Skomina,Mordovia Arena,Saransk,40842,2018-06-19,15:00
-640,RUS-18,POL,SEN,SEN,Russia 2018,Group Stage,H,Poland,Senegal,1-2,1,2,False,False,False,,,Senegal,Nawaf Shukralla,Otkritie Arena,Moscow,44190,2018-06-19,18:00
-641,RUS-18,JAP,SEN,DRAW,Russia 2018,Group Stage,H,Japan,Senegal,2-2,2,2,False,False,False,,,Draw,Gianluca Rocchi,Central Stadium,Yekaterinburg,32572,2018-06-24,20:00
-642,RUS-18,POL,COL,COL,Russia 2018,Group Stage,H,Poland,Colombia,0-3,0,3,False,False,False,,,Colombia,César Arturo Ramos,Kazan Arena,Kazan,42873,2018-06-24,21:00
-643,RUS-18,JAP,POL,POL,Russia 2018,Group Stage,H,Japan,Poland,0-1,0,1,False,False,False,,,Poland,Janny Sikazwe,Volgograd Arena,Volgograd,42189,2018-06-28,17:00
-644,RUS-18,SEN,COL,COL,Russia 2018,Group Stage,H,Senegal,Colombia,0-1,0,1,False,False,False,,,Colombia,Milorad Mažić,Cosmos Arena,Samara,41970,2018-06-28,18:00
-645,RUS-18,FRA,ARG,FRA,Russia 2018,Round of 16,,France,Argentina,4-3,4,3,False,False,False,,,France,Alireza Faghani,Kazan Arena,Kazan,42873,2018-06-30,17:00
-646,RUS-18,URU,POR,URU,Russia 2018,Round of 16,,Uruguay,Portugal,2-1,2,1,False,False,False,,,Uruguay,César Arturo Ramos,Fisht Olympic Stadium,Sochi,44287,2018-06-30,21:00
-647,RUS-18,SPA,RUS,RUS,Russia 2018,Round of 16,,Spain,Russia,1-1(a.e.t.),1,1,True,False,True,3,4,Russia,Björn Kuipers,Luzhniki Stadium,Moscow,78011,2018-07-01,17:00
-648,RUS-18,CRO,DEN,CRO,Russia 2018,Round of 16,,Croatia,Denmark,1-1(a.e.t.),1,1,True,False,True,3,2,Croatia,Néstor Pitana,Nizhny Novgorod Stadium,Nizhny Novgorod,40851,2018-07-01,21:00
-649,RUS-18,BRA,MEX,BRA,Russia 2018,Round of 16,,Brazil,Mexico,2-0,2,0,False,False,False,,,Brazil,Gianluca Rocchi,Cosmos Arena,Samara,41970,2018-07-02,18:00
-650,RUS-18,BEL,JAP,BEL,Russia 2018,Round of 16,,Belgium,Japan,3-2,3,2,False,False,False,,,Belgium,Malang Diedhiou,Rostov Arena,Rostov-on-Don,41466,2018-07-02,21:00
-651,RUS-18,SWE,SWI,SWE,Russia 2018,Round of 16,,Sweden,Switzerland,1-0,1,0,False,False,False,,,Sweden,Damir Skomina,Krestovsky Stadium,Saint Petersburg,64042,2018-07-03,17:00
-652,RUS-18,COL,ENG,ENG,Russia 2018,Round of 16,,Colombia,England,1-1(a.e.t.),1,1,True,False,True,3,4,England,Mark Geiger,Otkritie Arena,Moscow,44190,2018-07-03,21:00
-653,RUS-18,URU,FRA,FRA,Russia 2018,Quarter-finals,,Uruguay,France,0-2,0,2,False,False,False,,,France,Néstor Pitana,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-07-06,17:00
-654,RUS-18,BRA,BEL,BEL,Russia 2018,Quarter-finals,,Brazil,Belgium,1-2,1,2,False,False,False,,,Belgium,Milorad Mažić,Kazan Arena,Kazan,42873,2018-07-06,21:00
-655,RUS-18,SWE,ENG,ENG,Russia 2018,Quarter-finals,,Sweden,England,0-2,0,2,False,False,False,,,England,Björn Kuipers,Cosmos Arena,Samara,39991,2018-07-07,18:00
-656,RUS-18,RUS,CRO,CRO,Russia 2018,Quarter-finals,,Russia,Croatia,2-2(a.e.t.),2,2,True,False,True,3,4,Croatia,Sandro Ricci,Fisht Olympic Stadium,Sochi,44287,2018-07-07,21:00
-657,RUS-18,FRA,BEL,FRA,Russia 2018,Semi-finals,,France,Belgium,1-0,1,0,False,False,False,,,France,Andrés Cunha,Krestovsky Stadium,Saint Petersburg,64286,2018-07-10,21:00
-658,RUS-18,CRO,ENG,CRO,Russia 2018,Semi-finals,,Croatia,England,2-1(a.e.t.),2,1,True,False,False,,,Croatia,Cüneyt Çakır,Luzhniki Stadium,Moscow,78011,2018-07-11,21:00
-659,RUS-18,BEL,ENG,BEL,Russia 2018,Third Place Match,,Belgium,England,2-0,2,0,False,False,False,,,Belgium,Alireza Faghani,Krestovsky Stadium,Saint Petersburg,64406,2018-07-14,17:00
-660,RUS-18,FRA,CRO,FRA,Russia 2018,Final,,France,Croatia,4-2,4,2,False,False,False,,,France,Néstor Pitana,Luzhniki Stadium,Moscow,78011,2018-07-15,18:00
-661,QUA-22,NET,USA,NET,Quatar 2022,Group Stage,A,Netherlands,United States,3-1,3,1,False,False,False,,,Netherlands,Wilton Sampaio,Khalifa International Stadium,Al Rayyan,44846,2022-12-03,18:00
-662,QUA-22,ARG,AUS,ARG,Quatar 2022,Group Stage,A,Argentina,Australia,2-1,2,1,False,False,False,,,Argentina,Szymon Marciniak,Ahmad bin Ali Stadium,Al Rayyan,45032,2022-12-03,22:00
-663,QUA-22,FRA,POL,FRA,Quatar 2022,Group Stage,A,France,Poland,3-1,3,1,False,False,False,,,France,Jesús Valenzuela,Al Thumama Stadium,Doha,40989,2022-12-04,18:00
-664,QUA-22,ENG,SEN,ENG,Quatar 2022,Group Stage,A,England,Senegal,3-0,3,0,False,False,False,,,England,Iván Barton,Al Bayt Stadium,Al Khor,65985,2022-12-04,22:00
-665,QUA-22,JAP,CRO,CRO,Quatar 2022,Group Stage,A,Japan,Croatia,1-1(a.e.t.),1,1,True,False,True,1,3,Croatia,Ismail Elfath,Al Janoub Stadium,Al Wakrah,42523,2022-12-05,18:00
-666,QUA-22,BRA,SKO,BRA,Quatar 2022,Group Stage,A,Brazil,South Korea,4-1,4,1,False,False,False,,,Brazil,Clément Turpin,Stadium 974,Doha,43847,2022-12-05,22:00
-667,QUA-22,MOR,SPA,MOR,Quatar 2022,Group Stage,B,Morocco,Spain,0-0(a.e.t.),0,0,True,False,True,3,0,Morocco,Fernando Rapallini,Education City Stadium,Al Rayyan,44667,2022-12-06,18:00
-668,QUA-22,POR,SWI,POR,Quatar 2022,Group Stage,B,Portugal,Switzerland,6-1,6,1,False,False,False,,,Portugal,César Arturo Ramos,Lusail Stadium,Lusail,83720,2022-12-06,22:00
-669,QUA-22,CRO,BRA,CRO,Quatar 2022,Group Stage,B,Croatia,Brazil,1-1(a.e.t.),1,1,True,False,True,4,2,Croatia,Michael Oliver,Education City Stadium,Al Rayyan,43893,2022-12-09,18:00
-670,QUA-22,NET,ARG,ARG,Quatar 2022,Group Stage,B,Netherlands,Argentina,2-2(a.e.t.),2,2,True,False,True,3,4,Argentina,Antonio Mateu Lahoz,Lusail Stadium,Lusail,88235,2022-12-09,22:00
-671,QUA-22,MOR,POR,MOR,Quatar 2022,Group Stage,B,Morocco,Portugal,1-0,1,0,False,False,False,,,Morocco,Facundo Tello,Al Thumama Stadium,Doha,44198,2022-12-10,18:00
-672,QUA-22,ENG,FRA,FRA,Quatar 2022,Group Stage,B,England,France,1-2,1,2,False,False,False,,,France,Wilton Sampaio,Al Bayt Stadium,Al Khor,68895,2022-12-10,22:00
-673,QUA-22,ARG,CRO,ARG,Quatar 2022,Group Stage,C,Argentina,Croatia,3-0,3,0,False,False,False,,,Argentina,Daniele Orsato,Lusail Stadium,Lusail,88966,2022-12-13,22:00
-674,QUA-22,FRA,MOR,FRA,Quatar 2022,Group Stage,C,France,Morocco,2-0,2,0,False,False,False,,,France,César Arturo Ramos,Al Bayt Stadium,Al Khor,68294,2022-12-14,22:00
-675,QUA-22,CRO,MOR,CRO,Quatar 2022,Group Stage,C,Croatia,Morocco,2-1,2,1,False,False,False,,,Croatia,Abdulrahman Al-Jassim,Khalifa International Stadium,Al Rayyan,44137,2022-12-17,18:00
-676,QUA-22,ARG,FRA,ARG,Quatar 2022,Group Stage,C,Argentina,France,3-3(a.e.t.),3,3,True,False,True,4,2,Argentina,Szymon Marciniak,Lusail Stadium,Lusail,88966,2022-12-18,18:00
+510,USA-94,NET,BRA,BRA,USA 1994,Quarter-finals,,Netherlands,Brazil,2-3,2,3,False,False,False,,,Brazil,Rodrigo Badilla,Cotton Bowl,Dallas,63500,1994-07-09,2:30p
+511,USA-94,BUL,GER,BUL,USA 1994,Quarter-finals,,Bulgaria,Germany,2-1,2,1,False,False,False,,,Bulgaria,José Torres Cadena,Giants Stadium,East Rutherford,72000,1-07-10,12:00
+512,USA-94,ROM,SWE,SWE,USA 1994,Quarter-finals,,Romania,Sweden,2-2(a.e.t.),2,2,True,False,True,4,5,Sweden,Philip Don,Stanford Stadium,Stanford,83500,1-07-10,12:30
+513,USA-94,BUL,ITA,ITA,USA 1994,Semi-finals,,Bulgaria,Italy,1-2,1,2,False,False,False,,,Italy,Joël Quiniou,Giants Stadium,East Rutherford,74110,1-07-13,4:00p
+514,USA-94,SWE,BRA,BRA,USA 1994,Semi-finals,,Sweden,Brazil,0-1,0,1,False,False,False,,,Brazil,José Torres Cadena,Rose Bowl,Pasadena,91856,1-07-13,4:30p
+515,USA-94,SWE,BUL,SWE,USA 1994,Third Place Match,,Sweden,Bulgaria,4-0,4,0,False,False,False,,,Sweden,Ali Bujsaim,Rose Bowl,Pasadena,91500,1-07-16,12:30
+516,USA-94,BRA,ITA,BRA,USA 1994,Final,,Brazil,Italy,0-0(a.e.t.),0,0,True,False,True,3,2,Brazil,Sándor Puhl,Rose Bowl,Pasadena,94194,1-07-17,12:30
+517,FRA-98,BRA,SCO,BRA,France 1998,Group Stage,A,Brazil,Scotland,2-1,2,1,False,False,False,,,Brazil,José María García-Aranda,Stade de France,Saint-Denis,80000,1998-06-10,17:30
+518,FRA-98,MOR,NOR,DRAW,France 1998,Group Stage,A,Morocco,Norway,2-2,2,2,False,False,False,,,Draw,Pirom Un-Prasert,Stade de la Mosson,Montpellier,29800,1998-06-10,21:00
+519,FRA-98,SCO,NOR,DRAW,France 1998,Group Stage,A,Scotland,Norway,1-1,1,1,False,False,False,,,Draw,László Vágner,Parc Lescure,Bordeaux,31800,1998-06-16,17:30
+520,FRA-98,BRA,MOR,BRA,France 1998,Group Stage,A,Brazil,Morocco,3-0,3,0,False,False,False,,,Brazil,Nikolai Levnikov,Stade de la Beaujoire,Nantes,35500,1998-06-16,21:00
+521,FRA-98,SCO,MOR,MOR,France 1998,Group Stage,A,Scotland,Morocco,0-3,0,3,False,False,False,,,Morocco,Ali Bujsaim,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-23,21:00
+522,FRA-98,BRA,NOR,NOR,France 1998,Group Stage,A,Brazil,Norway,1-2,1,2,False,False,False,,,Norway,Esfandiar Baharmast,Stade Vélodrome,Marseille,55000,1998-06-23,21:00
+523,FRA-98,ITA,CHI,DRAW,France 1998,Group Stage,B,Italy,Chile,2-2,2,2,False,False,False,,,Draw,Lucien Bouchardeau,Parc Lescure,Bordeaux,31800,1998-06-11,17:30
+524,FRA-98,CAM,AUT,DRAW,France 1998,Group Stage,B,Cameroon,Austria,1-1,1,1,False,False,False,,,Draw,Epifanio González,Stade de Toulouse,Toulouse,33500,1998-06-11,21:00
+525,FRA-98,CHI,AUT,DRAW,France 1998,Group Stage,B,Chile,Austria,1-1,1,1,False,False,False,,,Draw,Gamal Al-Ghandour,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-17,17:30
+526,FRA-98,ITA,CAM,ITA,France 1998,Group Stage,B,Italy,Cameroon,3-0,3,0,False,False,False,,,Italy,Eddie Lennie,Stade de la Mosson,Montpellier,29800,1998-06-17,21:00
+527,FRA-98,ITA,AUT,ITA,France 1998,Group Stage,B,Italy,Austria,2-1,2,1,False,False,False,,,Italy,Paul Durkin,Stade de France,Saint-Denis,80000,1998-06-23,16:00
+528,FRA-98,CHI,CAM,DRAW,France 1998,Group Stage,B,Chile,Cameroon,1-1,1,1,False,False,False,,,Draw,László Vágner,Stade de la Beaujoire,Nantes,35500,1998-06-23,16:00
+529,FRA-98,SAU,DEN,DEN,France 1998,Group Stage,C,Saudi Arabia,Denmark,0-1,0,1,False,False,False,,,Denmark,Javier Castrilli,Stade Félix-Bollaert,Lens,38100,1998-06-12,17:30
+530,FRA-98,FRA,RSA,FRA,France 1998,Group Stage,C,France,South Africa,3-0,3,0,False,False,False,,,France,Márcio Rezende de Freitas,Stade Vélodrome,Marseille,55000,1998-06-12,21:00
+531,FRA-98,RSA,DEN,DRAW,France 1998,Group Stage,C,South Africa,Denmark,1-1,1,1,False,False,False,,,Draw,John Toro Rendón,Stade de Toulouse,Toulouse,33500,1998-06-18,17:30
+532,FRA-98,FRA,SAU,FRA,France 1998,Group Stage,C,France,Saudi Arabia,4-0,4,0,False,False,False,,,France,Arturo Brizio Carter,Stade de France,Saint-Denis,80000,1998-06-18,21:00
+533,FRA-98,FRA,DEN,FRA,France 1998,Group Stage,C,France,Denmark,2-1,2,1,False,False,False,,,France,Pierluigi Collina,Stade de Gerland,Lyon,39100,1998-06-24,16:00
+534,FRA-98,RSA,SAU,DRAW,France 1998,Group Stage,C,South Africa,Saudi Arabia,2-2,2,2,False,False,False,,,Draw,Mario Sánchez,Parc Lescure,Bordeaux,31800,1998-06-24,16:00
+535,FRA-98,PAR,BUL,DRAW,France 1998,Group Stage,D,Paraguay,Bulgaria,0-0,0,0,False,False,False,,,Draw,Abdul Rahman Al-Zeid,Stade de la Mosson,Montpellier,29800,1998-06-12,14:30
+536,FRA-98,SPA,NIG,NIG,France 1998,Group Stage,D,Spain,Nigeria,2-3,2,3,False,False,False,,,Nigeria,Esfandiar Baharmast,Stade de la Beaujoire,Nantes,35500,1998-06-13,14:30
+537,FRA-98,NIG,BUL,NIG,France 1998,Group Stage,D,Nigeria,Bulgaria,1-0,1,0,False,False,False,,,Nigeria,Mario Sánchez Yantén,Parc des Princes,Paris,45500,1998-06-19,17:30
+538,FRA-98,SPA,PAR,DRAW,France 1998,Group Stage,D,Spain,Paraguay,0-0,0,0,False,False,False,,,Draw,Ian McLeod,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-19,21:00
+539,FRA-98,NIG,PAR,PAR,France 1998,Group Stage,D,Nigeria,Paraguay,1-3,1,3,False,False,False,,,Paraguay,Pirom Un-prasert,Stade de Toulouse,Toulouse,33500,1998-06-24,21:00
+540,FRA-98,SPA,BUL,SPA,France 1998,Group Stage,D,Spain,Bulgaria,6-1,6,1,False,False,False,,,Spain,Mario van der Ende,Stade Félix-Bollaert,Lens,38100,1998-06-24,21:00
+541,FRA-98,SKO,MEX,MEX,France 1998,Group Stage,E,South Korea,Mexico,1-3,1,3,False,False,False,,,Mexico,Günter Benkö,Stade de Gerland,Lyon,39100,1998-06-13,17:30
+542,FRA-98,NET,BEL,DRAW,France 1998,Group Stage,E,Netherlands,Belgium,0-0,0,0,False,False,False,,,Draw,Pierluigi Collina,Stade de France,Saint-Denis,77000,1998-06-13,21:00
+543,FRA-98,BEL,MEX,DRAW,France 1998,Group Stage,E,Belgium,Mexico,2-2,2,2,False,False,False,,,Draw,Hugh Dallas,Parc Lescure,Bordeaux,31800,1998-06-20,17:30
+544,FRA-98,NET,SKO,NET,France 1998,Group Stage,E,Netherlands,South Korea,5-0,5,0,False,False,False,,,Netherlands,Ryszard Wójcik,Stade Vélodrome,Marseille,55000,1998-06-20,21:00
+545,FRA-98,NET,MEX,DRAW,France 1998,Group Stage,E,Netherlands,Mexico,2-2,2,2,False,False,False,,,Draw,Abdul Rahman Al-Zeid,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-25,16:00
+546,FRA-98,BEL,SKO,DRAW,France 1998,Group Stage,E,Belgium,South Korea,1-1,1,1,False,False,False,,,Draw,Márcio Rezende de Freitas,Parc des Princes,Paris,45500,1998-06-25,16:00
+547,FRA-98,FRY,IRA,FRY,France 1998,Group Stage,F,FR Yugoslavia,Iran,1-0,1,0,False,False,False,,,FR Yugoslavia,Alberto Tejada,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-14,17:30
+548,FRA-98,GER,USA,GER,France 1998,Group Stage,F,Germany,United States,2-0,2,0,False,False,False,,,Germany,Said Belqola,Parc des Princes,Paris,45500,1998-06-15,21:00
+549,FRA-98,GER,FRY,DRAW,France 1998,Group Stage,F,Germany,FR Yugoslavia,2-2,2,2,False,False,False,,,Draw,Kim Milton Nielsen,Stade Félix-Bollaert,Lens,38100,1998-06-21,14:30
+550,FRA-98,USA,IRA,IRA,France 1998,Group Stage,F,United States,Iran,1-2,1,2,False,False,False,,,Iran,Urs Meier,Stade de Gerland,Lyon,39100,1998-06-21,21:00
+551,FRA-98,GER,IRA,GER,France 1998,Group Stage,F,Germany,Iran,2-0,2,0,False,False,False,,,Germany,Epifanio González,Stade de la Mosson,Montpellier,29800,1998-06-25,21:00
+552,FRA-98,USA,FRY,FRY,France 1998,Group Stage,F,United States,FR Yugoslavia,0-1,0,1,False,False,False,,,FR Yugoslavia,Gamal Al-Ghandour,Stade de la Beaujoire,Nantes,35500,1998-06-25,21:00
+553,FRA-98,ENG,TUN,ENG,France 1998,Group Stage,G,England,Tunisia,2-0,2,0,False,False,False,,,England,Masayoshi Okada,Stade Vélodrome,Marseille,55000,1998-06-15,14:30
+554,FRA-98,ROM,COL,ROM,France 1998,Group Stage,G,Romania,Colombia,1-0,1,0,False,False,False,,,Romania,Lim Kee Chong,Stade de Gerland,Lyon,39100,1998-06-15,17:30
+555,FRA-98,COL,TUN,COL,France 1998,Group Stage,G,Colombia,Tunisia,1-0,1,0,False,False,False,,,Colombia,Bernd Heynemann,Stade de la Mosson,Montpellier,29800,1998-06-22,17:30
+556,FRA-98,ROM,ENG,ROM,France 1998,Group Stage,G,Romania,England,2-1,2,1,False,False,False,,,Romania,Marc Batta,Stade de Toulouse,Toulouse,33500,1998-06-22,21:00
+557,FRA-98,COL,ENG,ENG,France 1998,Group Stage,G,Colombia,England,0-2,0,2,False,False,False,,,England,Arturo Brizio Carter,Stade Félix-Bollaert,Lens,38100,1998-06-26,21:00
+558,FRA-98,ROM,TUN,DRAW,France 1998,Group Stage,G,Romania,Tunisia,1-1,1,1,False,False,False,,,Draw,Eddie Lennie,Stade de France,Saint-Denis,77000,1998-06-26,21:00
+559,FRA-98,ARG,JAP,ARG,France 1998,Group Stage,H,Argentina,Japan,1-0,1,0,False,False,False,,,Argentina,Mario van der Ende,Stade de Toulouse,Toulouse,33500,1998-06-14,14:30
+560,FRA-98,JAM,CRO,CRO,France 1998,Group Stage,H,Jamaica,Croatia,1-3,1,3,False,False,False,,,Croatia,Vítor Melo Pereira,Stade Félix-Bollaert,Lens,38100,1998-06-14,21:00
+561,FRA-98,JAP,CRO,CRO,France 1998,Group Stage,H,Japan,Croatia,0-1,0,1,False,False,False,,,Croatia,Ramesh Ramdhan,Stade de la Beaujoire,Nantes,35500,1998-06-20,14:30
+562,FRA-98,ARG,JAM,ARG,France 1998,Group Stage,H,Argentina,Jamaica,5-0,5,0,False,False,False,,,Argentina,Rune Pedersen,Parc des Princes,Paris,45500,1998-06-21,17:30
+563,FRA-98,ARG,CRO,ARG,France 1998,Group Stage,H,Argentina,Croatia,1-0,1,0,False,False,False,,,Argentina,Said Belqola,Parc Lescure,Bordeaux,31800,1998-06-26,16:00
+564,FRA-98,JAP,JAM,JAM,France 1998,Group Stage,H,Japan,Jamaica,1-2,1,2,False,False,False,,,Jamaica,Günter Benkö,Stade de Gerland,Lyon,39100,1998-06-26,16:00
+565,FRA-98,ITA,NOR,ITA,France 1998,Round of 16,,Italy,Norway,1-0,1,0,False,False,False,,,Italy,Bernd Heynemann,Stade Vélodrome,Marseille,55000,1998-06-27,16:30
+566,FRA-98,BRA,CHI,BRA,France 1998,Round of 16,,Brazil,Chile,4-1,4,1,False,False,False,,,Brazil,Marc Batta,Parc des Princes,,45500,1998-06-27,21:00
+567,FRA-98,FRA,PAR,FRA,France 1998,Round of 16,,France,Paraguay,1-0(a.e.t./g.g.),1,0,True,True,False,,,France,Ali Bujsaim,Stade Félix-Bollaert,Lens,31800,1998-06-28,16:30
+568,FRA-98,NIG,DEN,DEN,France 1998,Round of 16,,Nigeria,Denmark,1-4,1,4,False,False,False,,,Denmark,Urs Meier,Stade de France,Saint-Denis,77000,1998-06-28,21:00
+569,FRA-98,GER,MEX,GER,France 1998,Round of 16,,Germany,Mexico,2-1,2,1,False,False,False,,,Germany,Vítor Melo Pereira,Stade de la Mosson,Montpellier,29800,1998-06-29,16:30
+570,FRA-98,NET,FRY,NET,France 1998,Round of 16,,Netherlands,FR Yugoslavia,2-1,2,1,False,False,False,,,Netherlands,José María García-Aranda,Stade de Toulouse,Toulouse,33500,1998-06-29,21:00
+571,FRA-98,ROM,CRO,CRO,France 1998,Round of 16,,Romania,Croatia,0-1,0,1,False,False,False,,,Croatia,Javier Castrilli,Parc Lescure,Bordeaux,31800,1998-06-30,16:30
+572,FRA-98,ARG,ENG,ARG,France 1998,Round of 16,,Argentina,England,2-2(a.e.t.),2,2,True,False,True,4,3,Argentina,Kim Milton Nielsen,Stade Geoffroy-Guichard,Saint-Étienne,30600,1998-06-30,21:00
+573,FRA-98,ITA,FRA,FRA,France 1998,Quarter-finals,,Italy,France,0-0(a.e.t.),0,0,True,False,True,3,4,France,Hugh Dallas,Stade de France,Saint-Denis,77000,1998-07-03,16:30
+574,FRA-98,BRA,DEN,BRA,France 1998,Quarter-finals,,Brazil,Denmark,3-2,3,2,False,False,False,,,Brazil,Gamal Al-Ghandour,Stade de la Beaujoire,Nantes,35500,1998-07-03,21:00
+575,FRA-98,NET,ARG,NET,France 1998,Quarter-finals,,Netherlands,Argentina,2-1,2,1,False,False,False,,,Netherlands,Arturo Brizio Carter,Stade Vélodrome,Marseille,55000,1998-07-04,16:30
+576,FRA-98,GER,CRO,CRO,France 1998,Quarter-finals,,Germany,Croatia,0-3,0,3,False,False,False,,,Croatia,Rune Pedersen,Stade de Gerland,Lyon,39100,1998-07-04,21:00
+577,FRA-98,BRA,NET,BRA,France 1998,Semi-finals,,Brazil,Netherlands,1-1(a.e.t.),1,1,True,False,True,4,2,Brazil,Ali Bujsaim,Stade Vélodrome,Marseille,54000,1998-07-07,21:00
+578,FRA-98,FRA,CRO,FRA,France 1998,Semi-finals,,France,Croatia,2-1,2,1,False,False,False,,,France,José María García-Aranda,Stade de France,Saint-Denis,76000,1998-07-08,21:00
+579,FRA-98,NET,CRO,CRO,France 1998,Third Place Match,,Netherlands,Croatia,1-2,1,2,False,False,False,,,Croatia,Epifanio González,Parc des Princes,,45500,1998-07-11,21:00
+580,FRA-98,BRA,FRA,FRA,France 1998,Final,,Brazil,France,0-3,0,3,False,False,False,,,France,Said Belqola,Stade de France,Saint-Denis,80000,1998-07-12,21:00
+581,KOJ-02,FRA,SEN,SEN,Korea/Japan 2002,Group Stage,A,France,Senegal,0-1,0,1,False,False,False,,,Senegal,Ali Bujsaim,Seoul World Cup Stadium,Seoul,62561,2002-05-31,20:30
+582,KOJ-02,URU,DEN,DEN,Korea/Japan 2002,Group Stage,A,Uruguay,Denmark,1-2,1,2,False,False,False,,,Denmark,Saad Mane,Munsu Cup Stadium,Ulsan,30157,2002-06-01,18:00
+583,KOJ-02,DEN,SEN,DRAW,Korea/Japan 2002,Group Stage,A,Denmark,Senegal,1-1,1,1,False,False,False,,,Draw,Carlos Batres,Daegu World Cup Stadium,Daegu,43500,2002-06-06,15:30
+584,KOJ-02,FRA,URU,DRAW,Korea/Japan 2002,Group Stage,A,France,Uruguay,0-0,0,0,False,False,False,,,Draw,Felipe Ramos,Busan Asiad Main Stadium,Busan,38289,2002-06-06,20:30
+585,KOJ-02,DEN,FRA,DEN,Korea/Japan 2002,Group Stage,A,Denmark,France,2-0,2,0,False,False,False,,,Denmark,Vítor Melo Pereira,Incheon World Cup Stadium,Incheon,48100,2002-06-11,15:30
+586,KOJ-02,SEN,URU,DRAW,Korea/Japan 2002,Group Stage,A,Senegal,Uruguay,3-3,3,3,False,False,False,,,Draw,Jan Wegereef,Suwon World Cup Stadium,Suwon,33681,2002-06-11,15:30
+587,KOJ-02,PAR,RSA,DRAW,Korea/Japan 2002,Group Stage,B,Paraguay,South Africa,2-2,2,2,False,False,False,,,Draw,Ľuboš Micheľ,Busan Asiad Main Stadium,Busan,25186,2002-06-02,16:30
+588,KOJ-02,SPA,SLN,SPA,Korea/Japan 2002,Group Stage,B,Spain,Slovenia,3-1,3,1,False,False,False,,,Spain,Mohamed Guezzaz,Gwangju World Cup Stadium,Gwangju,28598,2002-06-02,20:30
+589,KOJ-02,SPA,PAR,SPA,Korea/Japan 2002,Group Stage,B,Spain,Paraguay,3-1,3,1,False,False,False,,,Spain,Gamal Al-Ghandour,Jeonju World Cup Stadium,Jeonju,24000,2002-06-07,18:00
+590,KOJ-02,RSA,SLN,RSA,Korea/Japan 2002,Group Stage,B,South Africa,Slovenia,1-0,1,0,False,False,False,,,South Africa,Ángel Sánchez,Daegu World Cup Stadium,Daegu,47226,2002-06-08,15:30
+591,KOJ-02,RSA,SPA,SPA,Korea/Japan 2002,Group Stage,B,South Africa,Spain,2-3,2,3,False,False,False,,,Spain,Saad Mane,Daejeon World Cup Stadium,Daejeon,31024,2002-06-12,20:30
+592,KOJ-02,SLN,PAR,PAR,Korea/Japan 2002,Group Stage,B,Slovenia,Paraguay,1-3,1,3,False,False,False,,,Paraguay,Felipe Ramos,Jeju World Cup Stadium,Seogwipo,30176,2002-06-12,20:30
+593,KOJ-02,BRA,TUR,BRA,Korea/Japan 2002,Group Stage,C,Brazil,Turkey,2-1,2,1,False,False,False,,,Brazil,Kim Young-joo,Munsu Football Stadium,Ulsan,33842,2002-06-03,18:00
+594,KOJ-02,CHN,COS,COS,Korea/Japan 2002,Group Stage,C,China,Costa Rica,0-2,0,2,False,False,False,,,Costa Rica,Kyros Vassaras,Gwangju World Cup Stadium,Gwangju,27217,2002-06-04,15:30
+595,KOJ-02,BRA,CHN,BRA,Korea/Japan 2002,Group Stage,C,Brazil,China,4-0,4,0,False,False,False,,,Brazil,Anders Frisk,Jeju World Cup Stadium,Seogwipo,36750,2002-06-08,20:30
+596,KOJ-02,COS,TUR,DRAW,Korea/Japan 2002,Group Stage,C,Costa Rica,Turkey,1-1,1,1,False,False,False,,,Draw,Coffi Codjia,Incheon World Cup Stadium,Incheon,42299,2002-06-09,18:00
+597,KOJ-02,COS,BRA,BRA,Korea/Japan 2002,Group Stage,C,Costa Rica,Brazil,2-5,2,5,False,False,False,,,Brazil,Gamal Al-Ghandour,Suwon World Cup Stadium,Suwon,38524,2002-06-13,15:30
+598,KOJ-02,TUR,CHN,TUR,Korea/Japan 2002,Group Stage,C,Turkey,China,3-0,3,0,False,False,False,,,Turkey,Óscar Ruiz,Seoul World Cup Stadium,Seoul,43605,2002-06-13,15:30
+599,KOJ-02,SKO,POL,SKO,Korea/Japan 2002,Group Stage,D,South Korea,Poland,2-0,2,0,False,False,False,,,South Korea,Óscar Ruiz,Busan Asiad Main Stadium,Busan,48760,2002-06-04,20:30
+600,KOJ-02,USA,POR,USA,Korea/Japan 2002,Group Stage,D,United States,Portugal,3-2,3,2,False,False,False,,,United States,Byron Moreno,Suwon World Cup Stadium,Suwon,37306,2002-06-05,18:00
+601,KOJ-02,SKO,USA,DRAW,Korea/Japan 2002,Group Stage,D,South Korea,United States,1-1,1,1,False,False,False,,,Draw,Urs Meier,Daegu World Cup Stadium,Daegu,60778,2002-06-10,15:30
+602,KOJ-02,POR,POL,POR,Korea/Japan 2002,Group Stage,D,Portugal,Poland,4-0,4,0,False,False,False,,,Portugal,Hugh Dallas,Jeonju World Cup Stadium,Jeonju,31000,2002-06-10,20:30
+603,KOJ-02,POR,SKO,SKO,Korea/Japan 2002,Group Stage,D,Portugal,South Korea,0-1,0,1,False,False,False,,,South Korea,Ángel Sánchez,Incheon World Cup Stadium,Incheon,50239,2002-06-14,20:30
+604,KOJ-02,POL,USA,POL,Korea/Japan 2002,Group Stage,D,Poland,United States,3-1,3,1,False,False,False,,,Poland,Lu Jun,Daejeon World Cup Stadium,Daejeon,26482,2002-06-14,20:30
+605,KOJ-02,REP,CAM,DRAW,Korea/Japan 2002,Group Stage,E,Republic of Ireland,Cameroon,1-1,1,1,False,False,False,,,Draw,Toru Kamikawa,Niigata Stadium,Niigata,33679,2002-06-01,15:30
+606,KOJ-02,GER,SAU,GER,Korea/Japan 2002,Group Stage,E,Germany,Saudi Arabia,8-0,8,0,False,False,False,,,Germany,Ubaldo Aquino,Sapporo Dome,Sapporo,32218,2002-06-01,20:30
+607,KOJ-02,GER,REP,DRAW,Korea/Japan 2002,Group Stage,E,Germany,Republic of Ireland,1-1,1,1,False,False,False,,,Draw,Kim Milton Nielsen,Kashima Soccer Stadium,Ibaraki,35854,2002-06-05,20:30
+608,KOJ-02,CAM,SAU,CAM,Korea/Japan 2002,Group Stage,E,Cameroon,Saudi Arabia,1-0,1,0,False,False,False,,,Cameroon,Terje Hauge,Saitama Stadium,Saitama,52328,2002-06-06,18:00
+609,KOJ-02,CAM,GER,GER,Korea/Japan 2002,Group Stage,E,Cameroon,Germany,0-2,0,2,False,False,False,,,Germany,Antonio López Nieto,Ecopa Stadium,Shizuoka,47085,2002-06-11,20:30
+610,KOJ-02,SAU,REP,REP,Korea/Japan 2002,Group Stage,E,Saudi Arabia,Republic of Ireland,0-3,0,3,False,False,False,,,Republic of Ireland,Falla N'Doye,International Stadium Yokohama,Yokohama,65320,2002-06-11,20:30
+611,KOJ-02,ARG,NIG,ARG,Korea/Japan 2002,Group Stage,F,Argentina,Nigeria,1-0,1,0,False,False,False,,,Argentina,Gilles Veissière,Kashima Soccer Stadium,Ibaraki,34050,2002-06-02,14:30
+612,KOJ-02,ENG,SWE,DRAW,Korea/Japan 2002,Group Stage,F,England,Sweden,1-1,1,1,False,False,False,,,Draw,Carlos Simon,Saitama Stadium,Saitama,52721,2002-06-02,18:30
+613,KOJ-02,SWE,NIG,SWE,Korea/Japan 2002,Group Stage,F,Sweden,Nigeria,2-1,2,1,False,False,False,,,Sweden,René Ortubé,Wing Stadium,Kobe,36194,2002-06-07,15:30
+614,KOJ-02,ARG,ENG,ENG,Korea/Japan 2002,Group Stage,F,Argentina,England,0-1,0,1,False,False,False,,,England,Pierluigi Collina,Sapporo Dome,Sapporo,35927,2002-06-07,20:30
+615,KOJ-02,SWE,ARG,DRAW,Korea/Japan 2002,Group Stage,F,Sweden,Argentina,1-1,1,1,False,False,False,,,Draw,Ali Bujsaim,Miyagi Stadium,Miyagi,45777,2002-06-12,15:30
+616,KOJ-02,NIG,ENG,DRAW,Korea/Japan 2002,Group Stage,F,Nigeria,England,0-0,0,0,False,False,False,,,Draw,Brian Hall,Nagai Stadium,Osaka,44864,2002-06-12,15:30
+617,KOJ-02,CRO,MEX,MEX,Korea/Japan 2002,Group Stage,G,Croatia,Mexico,0-1,0,1,False,False,False,,,Mexico,Lu Jun,Niigata Big Swan Stadium,Niigata,32239,2002-06-03,15:30
+618,KOJ-02,ITA,ECU,ITA,Korea/Japan 2002,Group Stage,G,Italy,Ecuador,2-0,2,0,False,False,False,,,Italy,Brian Hall,Sapporo Dome,Sapporo,31081,2002-06-03,20:30
+619,KOJ-02,ITA,CRO,CRO,Korea/Japan 2002,Group Stage,G,Italy,Croatia,1-2,1,2,False,False,False,,,Croatia,Graham Poll,Kashima Soccer Stadium,Ibaraki,36472,2002-06-08,18:00
+620,KOJ-02,MEX,ECU,MEX,Korea/Japan 2002,Group Stage,G,Mexico,Ecuador,2-1,2,1,False,False,False,,,Mexico,Mourad Daami,Miyagi Stadium,Miyagi,45610,2002-06-09,15:30
+621,KOJ-02,MEX,ITA,DRAW,Korea/Japan 2002,Group Stage,G,Mexico,Italy,1-1,1,1,False,False,False,,,Draw,Carlos Simon,Ōita Big Eye Stadium,Ōita,39291,2002-06-13,20:30
+622,KOJ-02,ECU,CRO,ECU,Korea/Japan 2002,Group Stage,G,Ecuador,Croatia,1-0,1,0,False,False,False,,,Ecuador,William Mattus,International Stadium Yokohama,Yokohama,65862,2002-06-13,20:30
+623,KOJ-02,JAP,BEL,DRAW,Korea/Japan 2002,Group Stage,H,Japan,Belgium,2-2,2,2,False,False,False,,,Draw,William Mattus,Saitama Stadium,Saitama,55256,2002-06-04,18:00
+624,KOJ-02,RUS,TUN,RUS,Korea/Japan 2002,Group Stage,H,Russia,Tunisia,2-0,2,0,False,False,False,,,Russia,Peter Prendergast,Kobe Wing Stadium,Kobe,30957,2002-06-05,15:30
+625,KOJ-02,JAP,RUS,JAP,Korea/Japan 2002,Group Stage,H,Japan,Russia,1-0,1,0,False,False,False,,,Japan,Markus Merk,International Stadium Yokohama,Yokohama,66108,2002-06-09,20:30
+626,KOJ-02,TUN,BEL,DRAW,Korea/Japan 2002,Group Stage,H,Tunisia,Belgium,1-1,1,1,False,False,False,,,Draw,Mark Shield,Ōita Big Eye Stadium,Ōita,39700,2002-06-10,18:00
+627,KOJ-02,TUN,JAP,JAP,Korea/Japan 2002,Group Stage,H,Tunisia,Japan,0-2,0,2,False,False,False,,,Japan,Gilles Veissière,Nagai Stadium,Osaka,45213,2002-06-14,15:30
+628,KOJ-02,BEL,RUS,BEL,Korea/Japan 2002,Group Stage,H,Belgium,Russia,3-2,3,2,False,False,False,,,Belgium,Kim Milton Nielsen,Shizuoka Ecopa Stadium,"Fukuroi, Shizuoka",46640,2002-06-14,15:30
+629,KOJ-02,GER,PAR,GER,Korea/Japan 2002,Round of 16,,Germany,Paraguay,1-0,1,0,False,False,False,,,Germany,Carlos Alberto Batres,Jeju World Cup Stadium,Seogwipo,25176,2002-06-15,15:30
+630,KOJ-02,DEN,ENG,ENG,Korea/Japan 2002,Round of 16,,Denmark,England,0-3,0,3,False,False,False,,,England,Markus Merk,Big Swan Stadium,Niigata,40582,2002-06-15,20:30
+631,KOJ-02,SWE,SEN,SEN,Korea/Japan 2002,Round of 16,,Sweden,Senegal,1-2(a.e.t./g.g.),1,2,True,True,False,,,Senegal,Ubaldo Aquino,Big Eye Stadium,Ōita,39747,2002-06-16,15:30
+632,KOJ-02,SPA,REP,SPA,Korea/Japan 2002,Round of 16,,Spain,Republic of Ireland,1-1(a.e.t.),1,1,True,False,True,3,2,Spain,Anders Frisk,Suwon World Cup Stadium,Suwon,38926,2002-06-16,20:30
+633,KOJ-02,MEX,USA,USA,Korea/Japan 2002,Round of 16,,Mexico,United States,0-2,0,2,False,False,False,,,United States,Vítor Melo Pereira,Jeonju World Cup Stadium,Jeonju,36380,2002-06-17,15:30
+634,KOJ-02,BRA,BEL,BRA,Korea/Japan 2002,Round of 16,,Brazil,Belgium,2-0,2,0,False,False,False,,,Brazil,Peter Prendergast,Kobe Wing Stadium,Kobe,40440,2002-06-17,20:30
+635,KOJ-02,JAP,TUR,TUR,Korea/Japan 2002,Round of 16,,Japan,Turkey,0-1,0,1,False,False,False,,,Turkey,Pierluigi Collina,Miyagi Stadium,Rifu,45666,2002-06-18,15:30
+636,KOJ-02,SKO,ITA,SKO,Korea/Japan 2002,Round of 16,,South Korea,Italy,2-1(a.e.t./g.g.),2,1,True,True,False,,,South Korea,Byron Moreno,Daejeon World Cup Stadium,Daejeon,38588,2002-06-18,20:30
+637,KOJ-02,ENG,BRA,BRA,Korea/Japan 2002,Quarter-finals,,England,Brazil,1-2,1,2,False,False,False,,,Brazil,Felipe Ramos,Stadium Ecopa,Fukuroi,47436,2002-06-21,15:30
+638,KOJ-02,GER,USA,GER,Korea/Japan 2002,Quarter-finals,,Germany,United States,1-0,1,0,False,False,False,,,Germany,Hugh Dallas,Munsu Cup Stadium,Ulsan,37337,2002-06-21,20:30
+639,KOJ-02,SPA,SKO,SKO,Korea/Japan 2002,Quarter-finals,,Spain,South Korea,0-0(a.e.t.),0,0,True,False,True,3,5,South Korea,Gamal Al-Ghandour,Gwangju World Cup Stadium,Gwangju,42114,2002-06-22,15:30
+640,KOJ-02,SEN,TUR,TUR,Korea/Japan 2002,Quarter-finals,,Senegal,Turkey,0-1(a.e.t./g.g.),0,1,True,True,False,,,Turkey,Óscar Ruiz,Nagai Stadium,Osaka,44233,2002-06-22,20:30
+641,KOJ-02,GER,SKO,GER,Korea/Japan 2002,Semi-finals,,Germany,South Korea,1-0,1,0,False,False,False,,,Germany,Urs Meier,Seoul World Cup Stadium,Seoul,65256,2002-06-25,20:30
+642,KOJ-02,BRA,TUR,BRA,Korea/Japan 2002,Semi-finals,,Brazil,Turkey,1-0,1,0,False,False,False,,,Brazil,Kim Milton Nielsen,Saitama Stadium,Saitama,61058,2002-06-26,20:30
+643,KOJ-02,SKO,TUR,TUR,Korea/Japan 2002,Third Place Match,,South Korea,Turkey,2-3,2,3,False,False,False,,,Turkey,Saad Mane,Daegu World Cup Stadium,Daegu,63483,2002-06-29,20:00
+644,KOJ-02,GER,BRA,BRA,Korea/Japan 2002,Final,,Germany,Brazil,0-2,0,2,False,False,False,,,Brazil,Pierluigi Collina,International Stadium,Yokohama,69029,2002-06-30,20:00
+645,GER-06,GER,COS,GER,Germany 2006,Group Stage,A,Germany,Costa Rica,4-2,4,2,False,False,False,,,Germany,Horacio Elizondo,Allianz Arena,Munich,66000,2006-06-09,18:00
+646,GER-06,POL,ECU,ECU,Germany 2006,Group Stage,A,Poland,Ecuador,0-2,0,2,False,False,False,,,Ecuador,Toru Kamikawa,Arena AufSchalke,Gelsenkirchen,52000,2006-06-09,21:00
+647,GER-06,GER,POL,GER,Germany 2006,Group Stage,A,Germany,Poland,1-0,1,0,False,False,False,,,Germany,Luis Medina Cantalejo,Westfalenstadion,Dortmund,65000,2006-06-14,21:00
+648,GER-06,ECU,COS,ECU,Germany 2006,Group Stage,A,Ecuador,Costa Rica,3-0,3,0,False,False,False,,,Ecuador,Coffi Codjia,Volksparkstadion,Hamburg,50000,2006-06-15,15:00
+649,GER-06,ECU,GER,GER,Germany 2006,Group Stage,A,Ecuador,Germany,0-3,0,3,False,False,False,,,Germany,Valentin Ivanov,Olympiastadion,Berlin,72000,2006-06-20,16:00
+650,GER-06,COS,POL,POL,Germany 2006,Group Stage,A,Costa Rica,Poland,1-2,1,2,False,False,False,,,Poland,Shamsul Maidin,Niedersachsenstadion,Hanover,43000,2006-06-20,16:00
+651,GER-06,ENG,PAR,ENG,Germany 2006,Group Stage,B,England,Paraguay,1-0,1,0,False,False,False,,,England,Marco Rodríguez,Waldstadion,Frankfurt,48000,2006-06-10,15:00
+652,GER-06,TRI,SWE,DRAW,Germany 2006,Group Stage,B,Trinidad and Tobago,Sweden,0-0,0,0,False,False,False,,,Draw,Shamsul Maidin,Westfalenstadion,Dortmund,62959,2006-06-10,18:00
+653,GER-06,ENG,TRI,ENG,Germany 2006,Group Stage,B,England,Trinidad and Tobago,2-0,2,0,False,False,False,,,England,Toru Kamikawa,Frankenstadion,Nuremberg,41000,2006-06-15,18:00
+654,GER-06,SWE,PAR,SWE,Germany 2006,Group Stage,B,Sweden,Paraguay,1-0,1,0,False,False,False,,,Sweden,Ľuboš Micheľ,Olympiastadion,Berlin,72000,2006-06-15,21:00
+655,GER-06,SWE,ENG,DRAW,Germany 2006,Group Stage,B,Sweden,England,2-2,2,2,False,False,False,,,Draw,Massimo Busacca,RheinEnergieStadion,Cologne,45000,2006-06-20,21:00
+656,GER-06,PAR,TRI,PAR,Germany 2006,Group Stage,B,Paraguay,Trinidad and Tobago,2-0,2,0,False,False,False,,,Paraguay,Roberto Rosetti,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-20,21:00
+657,GER-06,ARG,IVO,ARG,Germany 2006,Group Stage,C,Argentina,Ivory Coast,2-1,2,1,False,False,False,,,Argentina,Frank De Bleeckere,Volksparkstadion,Hamburg,49480,2006-06-10,21:00
+658,GER-06,SAM,NET,NET,Germany 2006,Group Stage,C,Serbia and Montenegro,Netherlands,0-1,0,1,False,False,False,,,Netherlands,Markus Merk,Zentralstadion,Leipzig,43000,2006-06-11,15:00
+659,GER-06,ARG,SAM,ARG,Germany 2006,Group Stage,C,Argentina,Serbia and Montenegro,6-0,6,0,False,False,False,,,Argentina,Roberto Rosetti,Arena AufSchalke,Gelsenkirchen,52000,2006-06-16,15:00
+660,GER-06,NET,IVO,NET,Germany 2006,Group Stage,C,Netherlands,Ivory Coast,2-1,2,1,False,False,False,,,Netherlands,Óscar Ruiz,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-16,18:00
+661,GER-06,NET,ARG,DRAW,Germany 2006,Group Stage,C,Netherlands,Argentina,0-0,0,0,False,False,False,,,Draw,Luis Medina Cantalejo,Waldstadion,Frankfurt,48000,2006-06-21,21:00
+662,GER-06,IVO,SAM,IVO,Germany 2006,Group Stage,C,Ivory Coast,Serbia and Montenegro,3-2,3,2,False,False,False,,,Ivory Coast,Marco Rodríguez,Allianz Arena,Munich,66000,2006-06-21,21:00
+663,GER-06,MEX,IRA,MEX,Germany 2006,Group Stage,D,Mexico,Iran,3-1,3,1,False,False,False,,,Mexico,Roberto Rosetti,Frankenstadion,Nuremberg,41000,2006-06-11,18:00
+664,GER-06,ANG,POR,POR,Germany 2006,Group Stage,D,Angola,Portugal,0-1,0,1,False,False,False,,,Portugal,Jorge Larrionda,RheinEnergieStadion,Cologne,45000,2006-06-11,21:00
+665,GER-06,MEX,ANG,DRAW,Germany 2006,Group Stage,D,Mexico,Angola,0-0,0,0,False,False,False,,,Draw,Shamsul Maidin,Niedersachsenstadion,Hanover,43000,2006-06-16,21:00
+666,GER-06,POR,IRA,POR,Germany 2006,Group Stage,D,Portugal,Iran,2-0,2,0,False,False,False,,,Portugal,Éric Poulat,Waldstadion,Frankfurt,48000,2006-06-17,15:00
+667,GER-06,POR,MEX,POR,Germany 2006,Group Stage,D,Portugal,Mexico,2-1,2,1,False,False,False,,,Portugal,Ľuboš Micheľ,Arena AufSchalke,Gelsenkirchen,52000,2006-06-21,16:00
+668,GER-06,IRA,ANG,DRAW,Germany 2006,Group Stage,D,Iran,Angola,1-1,1,1,False,False,False,,,Draw,Mark Shield,Zentralstadion,Leipzig,38000,2006-06-21,16:00
+669,GER-06,USA,CZR,CZR,Germany 2006,Group Stage,E,United States,Czech Republic,0-3,0,3,False,False,False,,,Czech Republic,Carlos Amarilla,Arena AufSchalke,Gelsenkirchen,52000,2006-06-12,18:00
+670,GER-06,ITA,GHA,ITA,Germany 2006,Group Stage,E,Italy,Ghana,2-0,2,0,False,False,False,,,Italy,Carlos Simon,Niedersachsenstadion,Hanover,43000,2006-06-12,21:00
+671,GER-06,CZR,GHA,GHA,Germany 2006,Group Stage,E,Czech Republic,Ghana,0-2,0,2,False,False,False,,,Ghana,Horacio Elizondo,RheinEnergieStadion,Cologne,45000,2006-06-17,18:00
+672,GER-06,ITA,USA,DRAW,Germany 2006,Group Stage,E,Italy,United States,1-1,1,1,False,False,False,,,Draw,Jorge Larrionda,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-17,21:00
+673,GER-06,CZR,ITA,ITA,Germany 2006,Group Stage,E,Czech Republic,Italy,0-2,0,2,False,False,False,,,Italy,Benito Archundia,Volksparkstadion,Hamburg,50000,2006-06-22,16:00
+674,GER-06,GHA,USA,GHA,Germany 2006,Group Stage,E,Ghana,United States,2-1,2,1,False,False,False,,,Ghana,Markus Merk,Frankenstadion,Nuremberg,41000,2006-06-22,16:00
+675,GER-06,AUS,JAP,AUS,Germany 2006,Group Stage,F,Australia,Japan,3-1,3,1,False,False,False,,,Australia,Essam Abd El Fatah,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-12,15:00
+676,GER-06,BRA,CRO,BRA,Germany 2006,Group Stage,F,Brazil,Croatia,1-0,1,0,False,False,False,,,Brazil,Benito Archundia,Olympiastadion,Berlin,72000,2006-06-13,21:00
+677,GER-06,JAP,CRO,DRAW,Germany 2006,Group Stage,F,Japan,Croatia,0-0,0,0,False,False,False,,,Draw,Frank De Bleeckere,Frankenstadion,Nuremberg,41000,2006-06-18,15:00
+678,GER-06,BRA,AUS,BRA,Germany 2006,Group Stage,F,Brazil,Australia,2-0,2,0,False,False,False,,,Brazil,Markus Merk,Allianz Arena,Munich,66000,2006-06-18,18:00
+679,GER-06,JAP,BRA,BRA,Germany 2006,Group Stage,F,Japan,Brazil,1-4,1,4,False,False,False,,,Brazil,Éric Poulat,Westfalenstadion,Dortmund,65000,2006-06-22,21:00
+680,GER-06,CRO,AUS,DRAW,Germany 2006,Group Stage,F,Croatia,Australia,2-2,2,2,False,False,False,,,Draw,Graham Poll,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-22,21:00
+681,GER-06,SKO,TOG,SKO,Germany 2006,Group Stage,G,South Korea,Togo,2-1,2,1,False,False,False,,,South Korea,Graham Poll,Waldstadion,Frankfurt,48000,2006-06-13,15:00
+682,GER-06,FRA,SWI,DRAW,Germany 2006,Group Stage,G,France,Switzerland,0-0,0,0,False,False,False,,,Draw,Valentin Ivanov,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-13,18:00
+683,GER-06,FRA,SKO,DRAW,Germany 2006,Group Stage,G,France,South Korea,1-1,1,1,False,False,False,,,Draw,Benito Archundia,Zentralstadion,Leipzig,43000,2006-06-18,21:00
+684,GER-06,TOG,SWI,SWI,Germany 2006,Group Stage,G,Togo,Switzerland,0-2,0,2,False,False,False,,,Switzerland,Carlos Amarilla,Westfalenstadion,Dortmund,65000,2006-06-19,15:00
+685,GER-06,TOG,FRA,FRA,Germany 2006,Group Stage,G,Togo,France,0-2,0,2,False,False,False,,,France,Jorge Larrionda,RheinEnergieStadion,Cologne,45000,2006-06-23,21:00
+686,GER-06,SWI,SKO,SWI,Germany 2006,Group Stage,G,Switzerland,South Korea,2-0,2,0,False,False,False,,,Switzerland,Horacio Elizondo,Niedersachsenstadion,Hanover,43000,2006-06-23,21:00
+687,GER-06,SPA,UKR,SPA,Germany 2006,Group Stage,H,Spain,Ukraine,4-0,4,0,False,False,False,,,Spain,Massimo Busacca,Zentralstadion,Leipzig,43000,2006-06-14,15:00
+688,GER-06,TUN,SAU,DRAW,Germany 2006,Group Stage,H,Tunisia,Saudi Arabia,2-2,2,2,False,False,False,,,Draw,Mark Shield,Allianz Arena,Munich,66000,2006-06-14,18:00
+689,GER-06,SAU,UKR,UKR,Germany 2006,Group Stage,H,Saudi Arabia,Ukraine,0-4,0,4,False,False,False,,,Ukraine,Graham Poll,Volksparkstadion,Hamburg,50000,2006-06-19,18:00
+690,GER-06,SPA,TUN,SPA,Germany 2006,Group Stage,H,Spain,Tunisia,3-1,3,1,False,False,False,,,Spain,Carlos Simon,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-19,21:00
+691,GER-06,SAU,SPA,SPA,Germany 2006,Group Stage,H,Saudi Arabia,Spain,0-1,0,1,False,False,False,,,Spain,Coffi Codjia,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-23,16:00
+692,GER-06,UKR,TUN,UKR,Germany 2006,Group Stage,H,Ukraine,Tunisia,1-0,1,0,False,False,False,,,Ukraine,Carlos Amarilla,Olympiastadion,Berlin,72000,2006-06-23,16:00
+693,GER-06,GER,SWE,GER,Germany 2006,Round of 16,,Germany,Sweden,2-0,2,0,False,False,False,,,Germany,Carlos Eugênio Simon,Allianz Arena,Munich,66000,2006-06-24,17:00
+694,GER-06,ARG,MEX,ARG,Germany 2006,Round of 16,,Argentina,Mexico,2-1(a.e.t.),2,1,True,False,False,,,Argentina,Massimo Busacca,Zentralstadion,Leipzig,43000,2006-06-24,21:00
+695,GER-06,ENG,ECU,ENG,Germany 2006,Round of 16,,England,Ecuador,1-0,1,0,False,False,False,,,England,Frank De Bleeckere,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-06-25,17:00
+696,GER-06,POR,NET,POR,Germany 2006,Round of 16,,Portugal,Netherlands,1-0,1,0,False,False,False,,,Portugal,Valentin Ivanov,Frankenstadion,Nuremberg,41000,2006-06-25,21:00
+697,GER-06,ITA,AUS,ITA,Germany 2006,Round of 16,,Italy,Australia,1-0,1,0,False,False,False,,,Italy,Luis Medina Cantalejo,Fritz-Walter-Stadion,Kaiserslautern,46000,2006-06-26,17:00
+698,GER-06,SWI,UKR,UKR,Germany 2006,Round of 16,,Switzerland,Ukraine,0-0(a.e.t.),0,0,True,False,True,0,3,Ukraine,Benito Archundia,RheinEnergieStadion,Cologne,45000,2006-06-26,21:00
+699,GER-06,BRA,GHA,BRA,Germany 2006,Round of 16,,Brazil,Ghana,3-0,3,0,False,False,False,,,Brazil,Ľuboš Micheľ,Westfalenstadion,Dortmund,65000,2006-06-27,17:00
+700,GER-06,SPA,FRA,FRA,Germany 2006,Round of 16,,Spain,France,1-3,1,3,False,False,False,,,France,Roberto Rosetti,Niedersachsenstadion,Hanover,43000,2006-06-27,21:00
+701,GER-06,GER,ARG,GER,Germany 2006,Quarter-finals,,Germany,Argentina,1-1(a.e.t.),1,1,True,False,True,4,2,Germany,Ľuboš Micheľ,Olympiastadion,Berlin,72000,2006-06-30,17:00
+702,GER-06,ITA,UKR,ITA,Germany 2006,Quarter-finals,,Italy,Ukraine,3-0,3,0,False,False,False,,,Italy,Frank De Bleeckere,Volksparkstadion,Hamburg,50000,2006-06-30,21:00
+703,GER-06,ENG,POR,POR,Germany 2006,Quarter-finals,,England,Portugal,0-0(a.e.t.),0,0,True,False,True,1,3,Portugal,Horacio Elizondo,Arena AufSchalke,Gelsenkirchen,52000,2006-07-01,17:00
+704,GER-06,BRA,FRA,FRA,Germany 2006,Quarter-finals,,Brazil,France,0-1,0,1,False,False,False,,,France,Luis Medina Cantalejo,Waldstadion,Frankfurt,48000,2006-07-01,21:00
+705,GER-06,GER,ITA,ITA,Germany 2006,Semi-finals,,Germany,Italy,0-2(a.e.t.),0,2,True,False,False,,,Italy,Benito Archundia,Westfalenstadion,Dortmund,65000,2006-07-04,21:00
+706,GER-06,POR,FRA,FRA,Germany 2006,Semi-finals,,Portugal,France,0-1,0,1,False,False,False,,,France,Jorge Larrionda,Allianz Arena,Munich,66000,2006-07-05,21:00
+707,GER-06,GER,POR,GER,Germany 2006,Third Place Match,,Germany,Portugal,3-1,3,1,False,False,False,,,Germany,Toru Kamikawa,Gottlieb-Daimler-Stadion,Stuttgart,52000,2006-07-08,21:00
+708,GER-06,ITA,FRA,ITA,Germany 2006,Final,,Italy,France,1-1(a.e.t.),1,1,True,False,True,5,3,Italy,Horacio Elizondo,Olympiastadion,Berlin,69000,2006-07-09,20:00
+709,SOU-10,RSA,MEX,DRAW,South Africa 2010,Group Stage,A,South Africa,Mexico,1-1,1,1,False,False,False,,,Draw,Ravshan Irmatov,Soccer City,Johannesburg,84490,2010-06-11,16:00
+710,SOU-10,URU,FRA,DRAW,South Africa 2010,Group Stage,A,Uruguay,France,0-0,0,0,False,False,False,,,Draw,Yuichi Nishimura,Cape Town Stadium,Cape Town,64100,2010-06-11,20:30
+711,SOU-10,RSA,URU,URU,South Africa 2010,Group Stage,A,South Africa,Uruguay,0-3,0,3,False,False,False,,,Uruguay,Massimo Busacca,Loftus Versfeld Stadium,Pretoria,42658,2010-06-16,20:30
+712,SOU-10,FRA,MEX,MEX,South Africa 2010,Group Stage,A,France,Mexico,0-2,0,2,False,False,False,,,Mexico,Khalil Al Ghamdi,Peter Mokaba Stadium,Polokwane,35370,2010-06-17,20:30
+713,SOU-10,MEX,URU,URU,South Africa 2010,Group Stage,A,Mexico,Uruguay,0-1,0,1,False,False,False,,,Uruguay,Viktor Kassai,Royal Bafokeng Stadium,Rustenburg,33425,2010-06-22,16:00
+714,SOU-10,FRA,RSA,RSA,South Africa 2010,Group Stage,A,France,South Africa,1-2,1,2,False,False,False,,,South Africa,Óscar Ruiz,Free State Stadium,Bloemfontein,39415,2010-06-22,16:00
+715,SOU-10,SKO,GRE,SKO,South Africa 2010,Group Stage,B,South Korea,Greece,2-0,2,0,False,False,False,,,South Korea,Michael Hester,Nelson Mandela Bay Stadium,Port Elizabeth,31513,2010-06-12,13:30
+716,SOU-10,ARG,NIG,ARG,South Africa 2010,Group Stage,B,Argentina,Nigeria,1-0,1,0,False,False,False,,,Argentina,Wolfgang Stark,Ellis Park Stadium,Johannesburg,55686,2010-06-12,16:00
+717,SOU-10,ARG,SKO,ARG,South Africa 2010,Group Stage,B,Argentina,South Korea,4-1,4,1,False,False,False,,,Argentina,Frank De Bleeckere,Soccer City,Johannesburg,82174,2010-06-17,13:30
+718,SOU-10,GRE,NIG,GRE,South Africa 2010,Group Stage,B,Greece,Nigeria,2-1,2,1,False,False,False,,,Greece,Óscar Ruiz,Free State Stadium,Bloemfontein,31593,2010-06-17,16:00
+719,SOU-10,NIG,SKO,DRAW,South Africa 2010,Group Stage,B,Nigeria,South Korea,2-2,2,2,False,False,False,,,Draw,Olegário Benquerença,Moses Mabhida Stadium,Durban,61874,2010-06-22,20:30
+720,SOU-10,GRE,ARG,ARG,South Africa 2010,Group Stage,B,Greece,Argentina,0-2,0,2,False,False,False,,,Argentina,Ravshan Irmatov,Peter Mokaba Stadium,Polokwane,38891,2010-06-22,20:30
+721,SOU-10,ENG,USA,DRAW,South Africa 2010,Group Stage,C,England,United States,1-1,1,1,False,False,False,,,Draw,Carlos Simon,Royal Bafokeng Stadium,Rustenburg,38646,2010-06-12,20:30
+722,SOU-10,ALG,SLN,SLN,South Africa 2010,Group Stage,C,Algeria,Slovenia,0-1,0,1,False,False,False,,,Slovenia,Carlos Batres,Peter Mokaba Stadium,Polokwane,30325,2010-06-13,13:30
+723,SOU-10,SLN,USA,DRAW,South Africa 2010,Group Stage,C,Slovenia,United States,2-2,2,2,False,False,False,,,Draw,Koman Coulibaly,Ellis Park Stadium,Johannesburg,45573,2010-06-18,16:00
+724,SOU-10,ENG,ALG,DRAW,South Africa 2010,Group Stage,C,England,Algeria,0-0,0,0,False,False,False,,,Draw,Ravshan Irmatov,Cape Town Stadium,Cape Town,64100,2010-06-18,20:30
+725,SOU-10,SLN,ENG,ENG,South Africa 2010,Group Stage,C,Slovenia,England,0-1,0,1,False,False,False,,,England,Wolfgang Stark,Nelson Mandela Bay Stadium,Port Elizabeth,36893,2010-06-23,16:00
+726,SOU-10,USA,ALG,USA,South Africa 2010,Group Stage,C,United States,Algeria,1-0,1,0,False,False,False,,,United States,Frank De Bleeckere,Loftus Versfeld Stadium,Pretoria,35827,2010-06-23,16:00
+727,SOU-10,SER,GHA,GHA,South Africa 2010,Group Stage,D,Serbia,Ghana,0-1,0,1,False,False,False,,,Ghana,Héctor Baldassi,Loftus Versfeld Stadium,Pretoria,38833,2010-06-13,16:00
+728,SOU-10,GER,AUS,GER,South Africa 2010,Group Stage,D,Germany,Australia,4-0,4,0,False,False,False,,,Germany,Marco Rodríguez,Moses Mabhida Stadium,Durban,62660,2010-06-13,20:30
+729,SOU-10,GER,SER,SER,South Africa 2010,Group Stage,D,Germany,Serbia,0-1,0,1,False,False,False,,,Serbia,Alberto Undiano Mallenco,Nelson Mandela Bay Stadium,Port Elizabeth,38294,2010-06-18,13:30
+730,SOU-10,GHA,AUS,DRAW,South Africa 2010,Group Stage,D,Ghana,Australia,1-1,1,1,False,False,False,,,Draw,Roberto Rosetti,Royal Bafokeng Stadium,Rustenburg,34812,2010-06-19,16:00
+731,SOU-10,GHA,GER,GER,South Africa 2010,Group Stage,D,Ghana,Germany,0-1,0,1,False,False,False,,,Germany,Carlos Simon,Soccer City,Johannesburg,83391,2010-06-23,20:30
+732,SOU-10,AUS,SER,AUS,South Africa 2010,Group Stage,D,Australia,Serbia,2-1,2,1,False,False,False,,,Australia,Jorge Larrionda,Mbombela Stadium,Nelspruit,37836,2010-06-23,20:30
+733,SOU-10,NET,DEN,NET,South Africa 2010,Group Stage,E,Netherlands,Denmark,2-0,2,0,False,False,False,,,Netherlands,Stéphane Lannoy,Soccer City,Johannesburg,83465,2010-06-14,13:30
+734,SOU-10,JAP,CAM,JAP,South Africa 2010,Group Stage,E,Japan,Cameroon,1-0,1,0,False,False,False,,,Japan,Olegário Benquerença,Free State Stadium,Bloemfontein,30620,2010-06-14,16:00
+735,SOU-10,NET,JAP,NET,South Africa 2010,Group Stage,E,Netherlands,Japan,1-0,1,0,False,False,False,,,Netherlands,Héctor Baldassi,Moses Mabhida Stadium,Durban,62010,2010-06-19,13:30
+736,SOU-10,CAM,DEN,DEN,South Africa 2010,Group Stage,E,Cameroon,Denmark,1-2,1,2,False,False,False,,,Denmark,Jorge Larrionda,Loftus Versfeld Stadium,Pretoria,38074,2010-06-19,20:30
+737,SOU-10,DEN,JAP,JAP,South Africa 2010,Group Stage,E,Denmark,Japan,1-3,1,3,False,False,False,,,Japan,Jerome Damon,Royal Bafokeng Stadium,Rustenburg,27967,2010-06-24,20:30
+738,SOU-10,CAM,NET,NET,South Africa 2010,Group Stage,E,Cameroon,Netherlands,1-2,1,2,False,False,False,,,Netherlands,Pablo Pozo,Cape Town Stadium,Cape Town,63093,2010-06-24,20:30
+739,SOU-10,ITA,PAR,DRAW,South Africa 2010,Group Stage,F,Italy,Paraguay,1-1,1,1,False,False,False,,,Draw,Benito Archundia,Cape Town Stadium,Cape Town,62869,2010-06-14,20:30
+740,SOU-10,NEW,SLK,DRAW,South Africa 2010,Group Stage,F,New Zealand,Slovakia,1-1,1,1,False,False,False,,,Draw,Jerome Damon,Royal Bafokeng Stadium,Rustenburg,23871,2010-06-15,13:30
+741,SOU-10,SLK,PAR,PAR,South Africa 2010,Group Stage,F,Slovakia,Paraguay,0-2,0,2,False,False,False,,,Paraguay,Eddy Maillet,Free State Stadium,Bloemfontein,26643,2010-06-20,13:30
+742,SOU-10,ITA,NEW,DRAW,South Africa 2010,Group Stage,F,Italy,New Zealand,1-1,1,1,False,False,False,,,Draw,Carlos Batres,Mbombela Stadium,Nelspruit,38229,2010-06-20,16:00
+743,SOU-10,SLK,ITA,SLK,South Africa 2010,Group Stage,F,Slovakia,Italy,3-2,3,2,False,False,False,,,Slovakia,Howard Webb,Ellis Park Stadium,Johannesburg,53412,2010-06-24,16:00
+744,SOU-10,PAR,NEW,DRAW,South Africa 2010,Group Stage,F,Paraguay,New Zealand,0-0,0,0,False,False,False,,,Draw,Yuichi Nishimura,Peter Mokaba Stadium,Polokwane,34850,2010-06-24,16:00
+745,SOU-10,IVO,POR,DRAW,South Africa 2010,Group Stage,G,Ivory Coast,Portugal,0-0,0,0,False,False,False,,,Draw,Jorge Larrionda,Nelson Mandela Bay Stadium,Port Elizabeth,37034,2010-06-15,16:00
+746,SOU-10,BRA,NKO,BRA,South Africa 2010,Group Stage,G,Brazil,North Korea,2-1,2,1,False,False,False,,,Brazil,Viktor Kassai,Ellis Park Stadium,Johannesburg,54331,2010-06-15,20:30
+747,SOU-10,BRA,IVO,BRA,South Africa 2010,Group Stage,G,Brazil,Ivory Coast,3-1,3,1,False,False,False,,,Brazil,Stéphane Lannoy,Soccer City,Johannesburg,84455,2010-06-20,20:30
+748,SOU-10,POR,NKO,POR,South Africa 2010,Group Stage,G,Portugal,North Korea,7-0,7,0,False,False,False,,,Portugal,Pablo Pozo,Cape Town Stadium,Cape Town,63644,2010-06-21,13:30
+749,SOU-10,POR,BRA,DRAW,South Africa 2010,Group Stage,G,Portugal,Brazil,0-0,0,0,False,False,False,,,Draw,Benito Archundia,Moses Mabhida Stadium,Durban,62712,2010-06-25,16:00
+750,SOU-10,NKO,IVO,IVO,South Africa 2010,Group Stage,G,North Korea,Ivory Coast,0-3,0,3,False,False,False,,,Ivory Coast,Alberto Undiano Mallenco,Mbombela Stadium,Nelspruit,34763,2010-06-25,16:00
+751,SOU-10,HON,CHI,CHI,South Africa 2010,Group Stage,H,Honduras,Chile,0-1,0,1,False,False,False,,,Chile,Eddy Maillet,Mbombela Stadium,Nelspruit,32664,2010-06-16,13:30
+752,SOU-10,SPA,SWI,SWI,South Africa 2010,Group Stage,H,Spain,Switzerland,0-1,0,1,False,False,False,,,Switzerland,Howard Webb,Moses Mabhida Stadium,Durban,62453,2010-06-16,16:00
+753,SOU-10,CHI,SWI,CHI,South Africa 2010,Group Stage,H,Chile,Switzerland,1-0,1,0,False,False,False,,,Chile,Khalil Al Ghamdi,Nelson Mandela Bay Stadium,Port Elizabeth,34872,2010-06-21,16:00
+754,SOU-10,SPA,HON,SPA,South Africa 2010,Group Stage,H,Spain,Honduras,2-0,2,0,False,False,False,,,Spain,Yuichi Nishimura,Ellis Park Stadium,Johannesburg,54386,2010-06-21,20:30
+755,SOU-10,CHI,SPA,SPA,South Africa 2010,Group Stage,H,Chile,Spain,1-2,1,2,False,False,False,,,Spain,Marco Rodríguez,Loftus Versfeld Stadium,Pretoria,41958,2010-06-25,20:30
+756,SOU-10,SWI,HON,DRAW,South Africa 2010,Group Stage,H,Switzerland,Honduras,0-0,0,0,False,False,False,,,Draw,Héctor Baldassi,Free State Stadium,Bloemfontein,28042,2010-06-25,20:30
+757,SOU-10,URU,SKO,URU,South Africa 2010,Round of 16,,Uruguay,South Korea,2-1,2,1,False,False,False,,,Uruguay,Wolfgang Stark,Nelson Mandela Bay Stadium,Port Elizabeth,30597,2010-06-26,16:00
+758,SOU-10,USA,GHA,GHA,South Africa 2010,Round of 16,,United States,Ghana,1-2(a.e.t.),1,2,True,False,False,,,Ghana,Viktor Kassai,Royal Bafokeng Stadium,Rustenburg,34976,2010-06-26,20:30
+759,SOU-10,GER,ENG,GER,South Africa 2010,Round of 16,,Germany,England,4-1,4,1,False,False,False,,,Germany,Jorge Larrionda,Free State Stadium,Bloemfontein,40510,2010-06-27,16:00
+760,SOU-10,ARG,MEX,ARG,South Africa 2010,Round of 16,,Argentina,Mexico,3-1,3,1,False,False,False,,,Argentina,Roberto Rosetti,Soccer City,Johannesburg,84377,2010-06-27,20:30
+761,SOU-10,NET,SLK,NET,South Africa 2010,Round of 16,,Netherlands,Slovakia,2-1,2,1,False,False,False,,,Netherlands,Alberto Undiano Mallenco,Moses Mabhida Stadium,Durban,61962,2010-06-28,16:00
+762,SOU-10,BRA,CHI,BRA,South Africa 2010,Round of 16,,Brazil,Chile,3-0,3,0,False,False,False,,,Brazil,Howard Webb,Ellis Park Stadium,Johannesburg,54096,2010-06-28,20:30
+763,SOU-10,PAR,JAP,PAR,South Africa 2010,Round of 16,,Paraguay,Japan,0-0(a.e.t.),0,0,True,False,True,5,3,Paraguay,Frank De Bleeckere,Loftus Versfeld Stadium,Pretoria,36742,2010-06-29,16:00
+764,SOU-10,SPA,POR,SPA,South Africa 2010,Round of 16,,Spain,Portugal,1-0,1,0,False,False,False,,,Spain,Héctor Baldassi,Cape Town Stadium,Cape Town,62955,2010-06-29,20:30
+765,SOU-10,NET,BRA,NET,South Africa 2010,Quarter-finals,,Netherlands,Brazil,2-1,2,1,False,False,False,,,Netherlands,Yuichi Nishimura,Nelson Mandela Bay Stadium,Port Elizabeth,40186,2010-07-02,16:00
+766,SOU-10,URU,GHA,URU,South Africa 2010,Quarter-finals,,Uruguay,Ghana,1-1(a.e.t.),1,1,True,False,True,4,2,Uruguay,Olegário Benquerença,Soccer City,Johannesburg,84017,2010-07-02,20:30
+767,SOU-10,ARG,GER,GER,South Africa 2010,Quarter-finals,,Argentina,Germany,0-4,0,4,False,False,False,,,Germany,Ravshan Irmatov,Cape Town Stadium,Cape Town,64100,2010-07-03,16:00
+768,SOU-10,PAR,SPA,SPA,South Africa 2010,Quarter-finals,,Paraguay,Spain,0-1,0,1,False,False,False,,,Spain,Carlos Batres,Ellis Park Stadium,Johannesburg,55359,2010-07-03,20:30
+769,SOU-10,URU,NET,NET,South Africa 2010,Semi-finals,,Uruguay,Netherlands,2-3,2,3,False,False,False,,,Netherlands,Ravshan Irmatov,Cape Town Stadium,Cape Town,62479,2010-07-06,20:30
+770,SOU-10,GER,SPA,SPA,South Africa 2010,Semi-finals,,Germany,Spain,0-1,0,1,False,False,False,,,Spain,Viktor Kassai,Moses Mabhida Stadium,Durban,60960,2010-07-07,20:30
+771,SOU-10,URU,GER,GER,South Africa 2010,Third Place Match,,Uruguay,Germany,2-3,2,3,False,False,False,,,Germany,Benito Archundia,Nelson Mandela Bay Stadium,Port Elizabeth,36254,2010-07-10,20:30
+772,SOU-10,NET,SPA,SPA,South Africa 2010,Final,,Netherlands,Spain,0-1(a.e.t.),0,1,True,False,False,,,Spain,Howard Webb,Soccer City,Johannesburg,84490,2010-07-11,20:30
+773,BRA-14,BRA,CRO,BRA,Brazil 2014,Group Stage,A,Brazil,Croatia,3-1,3,1,False,False,False,,,Brazil,Yuichi Nishimura,Arena de São Paulo,São Paulo,62103,2014-06-12,17:00
+774,BRA-14,MEX,CAM,MEX,Brazil 2014,Group Stage,A,Mexico,Cameroon,1-0,1,0,False,False,False,,,Mexico,Wilmar Roldán,Arena das Dunas,Natal,39216,2014-06-13,13:00
+775,BRA-14,BRA,MEX,DRAW,Brazil 2014,Group Stage,A,Brazil,Mexico,0-0,0,0,False,False,False,,,Draw,Cüneyt Çakir,Estádio Castelão,Fortaleza,60342,2014-06-17,16:00
+776,BRA-14,CAM,CRO,CRO,Brazil 2014,Group Stage,A,Cameroon,Croatia,0-4,0,4,False,False,False,,,Croatia,Pedro Proença,Arena da Amazônia,Manaus,39982,2014-06-18,18:00
+777,BRA-14,CAM,BRA,BRA,Brazil 2014,Group Stage,A,Cameroon,Brazil,1-4,1,4,False,False,False,,,Brazil,Jonas Eriksson,Estádio Nacional Mané Garrincha,Brasília,69112,2014-06-23,17:00
+778,BRA-14,CRO,MEX,MEX,Brazil 2014,Group Stage,A,Croatia,Mexico,1-3,1,3,False,False,False,,,Mexico,Ravshan Irmatov,Itaipava Arena Pernambuco,Recife,41212,2014-06-23,17:00
+779,BRA-14,SPA,NET,NET,Brazil 2014,Group Stage,B,Spain,Netherlands,1-5,1,5,False,False,False,,,Netherlands,Nicola Rizzoli,Itaipava Arena Fonte Nova,Salvador,48173,2014-06-13,16:00
+780,BRA-14,CHI,AUS,CHI,Brazil 2014,Group Stage,B,Chile,Australia,3-1,3,1,False,False,False,,,Chile,Noumandiez Doué,Arena Pantanal,Cuiabá,40275,2014-06-13,18:00
+781,BRA-14,AUS,NET,NET,Brazil 2014,Group Stage,B,Australia,Netherlands,2-3,2,3,False,False,False,,,Netherlands,Djamel Haimoudi,Estádio Beira-Rio,Porto Alegre,42877,2014-06-18,13:00
+782,BRA-14,SPA,CHI,CHI,Brazil 2014,Group Stage,B,Spain,Chile,0-2,0,2,False,False,False,,,Chile,Mark Geiger,Estádio do Maracanã,Rio de Janeiro,74101,2014-06-18,16:00
+783,BRA-14,AUS,SPA,SPA,Brazil 2014,Group Stage,B,Australia,Spain,0-3,0,3,False,False,False,,,Spain,Nawaf Shukralla,Arena da Baixada,Curitiba,39375,2014-06-23,13:00
+784,BRA-14,NET,CHI,NET,Brazil 2014,Group Stage,B,Netherlands,Chile,2-0,2,0,False,False,False,,,Netherlands,Bakary Gassama,Arena de São Paulo,São Paulo,62996,2014-06-23,13:00
+785,BRA-14,COL,GRE,COL,Brazil 2014,Group Stage,C,Colombia,Greece,3-0,3,0,False,False,False,,,Colombia,Mark Geiger,Estádio Mineirão,Belo Horizonte,57174,2014-06-14,13:00
+786,BRA-14,IVO,JAP,IVO,Brazil 2014,Group Stage,C,Ivory Coast,Japan,2-1,2,1,False,False,False,,,Ivory Coast,Enrique Osses,Itaipava Arena Pernambuco,Recife,40267,2014-06-14,22:00
+787,BRA-14,COL,IVO,COL,Brazil 2014,Group Stage,C,Colombia,Ivory Coast,2-1,2,1,False,False,False,,,Colombia,Howard Webb,Estádio Nacional Mané Garrincha,Brasília,68748,2014-06-19,13:00
+788,BRA-14,JAP,GRE,DRAW,Brazil 2014,Group Stage,C,Japan,Greece,0-0,0,0,False,False,False,,,Draw,Joel Aguilar,Arena das Dunas,Natal,39485,2014-06-19,19:00
+789,BRA-14,JAP,COL,COL,Brazil 2014,Group Stage,C,Japan,Colombia,1-4,1,4,False,False,False,,,Colombia,Pedro Proença,Arena Pantanal,Cuiabá,40340,2014-06-24,16:00
+790,BRA-14,GRE,IVO,GRE,Brazil 2014,Group Stage,C,Greece,Ivory Coast,2-1,2,1,False,False,False,,,Greece,Carlos Vera,Estádio Castelão,Fortaleza,59095,2014-06-24,17:00
+791,BRA-14,URU,COS,COS,Brazil 2014,Group Stage,D,Uruguay,Costa Rica,1-3,1,3,False,False,False,,,Costa Rica,Felix Brych,Estádio Castelão,Fortaleza,58679,2014-06-14,16:00
+792,BRA-14,ENG,ITA,ITA,Brazil 2014,Group Stage,D,England,Italy,1-2,1,2,False,False,False,,,Italy,Björn Kuipers,Arena da Amazônia,Manaus,39800,2014-06-14,18:00
+793,BRA-14,URU,ENG,URU,Brazil 2014,Group Stage,D,Uruguay,England,2-1,2,1,False,False,False,,,Uruguay,Carlos Velasco Carballo,Arena de São Paulo,São Paulo,62575,2014-06-19,16:00
+794,BRA-14,ITA,COS,COS,Brazil 2014,Group Stage,D,Italy,Costa Rica,0-1,0,1,False,False,False,,,Costa Rica,Enrique Osses,Itaipava Arena Pernambuco,Recife,40285,2014-06-20,13:00
+795,BRA-14,ITA,URU,URU,Brazil 2014,Group Stage,D,Italy,Uruguay,0-1,0,1,False,False,False,,,Uruguay,Marco Rodríguez,Arena das Dunas,Natal,39706,2014-06-24,13:00
+796,BRA-14,COS,ENG,DRAW,Brazil 2014,Group Stage,D,Costa Rica,England,0-0,0,0,False,False,False,,,Draw,Djamel Haimoudi,Estádio Mineirão,Belo Horizonte,57823,2014-06-24,13:00
+797,BRA-14,SWI,ECU,SWI,Brazil 2014,Group Stage,E,Switzerland,Ecuador,2-1,2,1,False,False,False,,,Switzerland,Ravshan Irmatov,Estádio Nacional Mané Garrincha,Brasília,68351,2014-06-15,13:00
+798,BRA-14,FRA,HON,FRA,Brazil 2014,Group Stage,E,France,Honduras,3-0,3,0,False,False,False,,,France,Sandro Ricci,Estádio Beira-Rio,Porto Alegre,43012,2014-06-15,16:00
+799,BRA-14,SWI,FRA,FRA,Brazil 2014,Group Stage,E,Switzerland,France,2-5,2,5,False,False,False,,,France,Björn Kuipers,Itaipava Arena Fonte Nova,Salvador,51003,2014-06-20,16:00
+800,BRA-14,HON,ECU,ECU,Brazil 2014,Group Stage,E,Honduras,Ecuador,1-2,1,2,False,False,False,,,Ecuador,Ben Williams,Arena da Baixada,Curitiba,39224,2014-06-20,19:00
+801,BRA-14,HON,SWI,SWI,Brazil 2014,Group Stage,E,Honduras,Switzerland,0-3,0,3,False,False,False,,,Switzerland,Néstor Pitana,Arena da Amazônia,Manaus,40322,2014-06-25,16:00
+802,BRA-14,ECU,FRA,DRAW,Brazil 2014,Group Stage,E,Ecuador,France,0-0,0,0,False,False,False,,,Draw,Noumandiez Doué,Estádio do Maracanã,Rio de Janeiro,73749,2014-06-25,17:00
+803,BRA-14,ARG,BOS,ARG,Brazil 2014,Group Stage,F,Argentina,Bosnia and Herzegovina,2-1,2,1,False,False,False,,,Argentina,Joel Aguilar,Estádio do Maracanã,Rio de Janeiro,74738,2014-06-15,19:00
+804,BRA-14,IRA,NIG,DRAW,Brazil 2014,Group Stage,F,Iran,Nigeria,0-0,0,0,False,False,False,,,Draw,Carlos Vera,Arena da Baixada,Curitiba,39081,2014-06-16,16:00
+805,BRA-14,ARG,IRA,ARG,Brazil 2014,Group Stage,F,Argentina,Iran,1-0,1,0,False,False,False,,,Argentina,Milorad Mažić,Estádio Mineirão,Belo Horizonte,57698,2014-06-21,13:00
+806,BRA-14,NIG,BOS,NIG,Brazil 2014,Group Stage,F,Nigeria,Bosnia and Herzegovina,1-0,1,0,False,False,False,,,Nigeria,Peter O'Leary,Arena Pantanal,Cuiabá,40499,2014-06-21,18:00
+807,BRA-14,NIG,ARG,ARG,Brazil 2014,Group Stage,F,Nigeria,Argentina,2-3,2,3,False,False,False,,,Argentina,Nicola Rizzoli,Estádio Beira-Rio,Porto Alegre,43285,2014-06-25,13:00
+808,BRA-14,BOS,IRA,BOS,Brazil 2014,Group Stage,F,Bosnia and Herzegovina,Iran,3-1,3,1,False,False,False,,,Bosnia and Herzegovina,Carlos Velasco Carballo,Itaipava Arena Fonte Nova,Salvador,48011,2014-06-25,13:00
+809,BRA-14,GER,POR,GER,Brazil 2014,Group Stage,G,Germany,Portugal,4-0,4,0,False,False,False,,,Germany,Milorad Mažić,Itaipava Arena Fonte Nova,Salvador,51081,2014-06-16,13:00
+810,BRA-14,GHA,USA,USA,Brazil 2014,Group Stage,G,Ghana,United States,1-2,1,2,False,False,False,,,United States,Jonas Eriksson,Arena das Dunas,Natal,39760,2014-06-16,19:00
+811,BRA-14,GER,GHA,DRAW,Brazil 2014,Group Stage,G,Germany,Ghana,2-2,2,2,False,False,False,,,Draw,Sandro Ricci,Estádio Castelão,Fortaleza,59621,2014-06-21,16:00
+812,BRA-14,USA,POR,DRAW,Brazil 2014,Group Stage,G,United States,Portugal,2-2,2,2,False,False,False,,,Draw,Néstor Pitana,Arena da Amazônia,Manaus,40123,2014-06-22,18:00
+813,BRA-14,USA,GER,GER,Brazil 2014,Group Stage,G,United States,Germany,0-1,0,1,False,False,False,,,Germany,Ravshan Irmatov,Itaipava Arena Pernambuco,Recife,41876,2014-06-26,13:00
+814,BRA-14,POR,GHA,POR,Brazil 2014,Group Stage,G,Portugal,Ghana,2-1,2,1,False,False,False,,,Portugal,Nawaf Shukralla,Estádio Nacional Mané Garrincha,Brasília,67540,2014-06-26,13:00
+815,BRA-14,BEL,ALG,BEL,Brazil 2014,Group Stage,H,Belgium,Algeria,2-1,2,1,False,False,False,,,Belgium,Marco Rodríguez,Estádio Mineirão,Belo Horizonte,56800,2014-06-17,13:00
+816,BRA-14,RUS,SKO,DRAW,Brazil 2014,Group Stage,H,Russia,South Korea,1-1,1,1,False,False,False,,,Draw,Néstor Pitana,Arena Pantanal,Cuiabá,37603,2014-06-17,18:00
+817,BRA-14,BEL,RUS,BEL,Brazil 2014,Group Stage,H,Belgium,Russia,1-0,1,0,False,False,False,,,Belgium,Felix Brych,Estádio do Maracanã,Rio de Janeiro,73819,2014-06-22,13:00
+818,BRA-14,SKO,ALG,ALG,Brazil 2014,Group Stage,H,South Korea,Algeria,2-4,2,4,False,False,False,,,Algeria,Wilmar Roldán,Estádio Beira-Rio,Porto Alegre,42732,2014-06-22,16:00
+819,BRA-14,SKO,BEL,BEL,Brazil 2014,Group Stage,H,South Korea,Belgium,0-1,0,1,False,False,False,,,Belgium,Ben Williams,Arena de São Paulo,São Paulo,61397,2014-06-26,17:00
+820,BRA-14,ALG,RUS,DRAW,Brazil 2014,Group Stage,H,Algeria,Russia,1-1,1,1,False,False,False,,,Draw,Cüneyt Çakir,Arena da Baixada,Curitiba,39311,2014-06-26,17:00
+821,BRA-14,BRA,CHI,BRA,Brazil 2014,Round of 16,,Brazil,Chile,1-1(a.e.t.),1,1,True,False,True,3,2,Brazil,Howard Webb,Estádio Mineirão,Belo Horizonte,57714,2014-06-28,13:00
+822,BRA-14,COL,URU,COL,Brazil 2014,Round of 16,,Colombia,Uruguay,2-0,2,0,False,False,False,,,Colombia,Björn Kuipers,Estádio do Maracanã,Rio de Janeiro,73804,2014-06-28,17:00
+823,BRA-14,NET,MEX,NET,Brazil 2014,Round of 16,,Netherlands,Mexico,2-1,2,1,False,False,False,,,Netherlands,Pedro Proença,Estádio Castelão,Fortaleza,58817,2014-06-29,13:00
+824,BRA-14,COS,GRE,COS,Brazil 2014,Round of 16,,Costa Rica,Greece,1-1(a.e.t.),1,1,True,False,True,5,3,Costa Rica,Ben Williams,Itaipava Arena Pernambuco,Recife,41242,2014-06-29,17:00
+825,BRA-14,FRA,NIG,FRA,Brazil 2014,Round of 16,,France,Nigeria,2-0,2,0,False,False,False,,,France,Mark Geiger,Estádio Nacional Mané Garrincha,Brasília,67882,2014-06-30,13:00
+826,BRA-14,GER,ALG,GER,Brazil 2014,Round of 16,,Germany,Algeria,2-1(a.e.t.),2,1,True,False,False,,,Germany,Sandro Ricci,Estádio Beira-Rio,Porto Alegre,43063,2014-06-30,17:00
+827,BRA-14,ARG,SWI,ARG,Brazil 2014,Round of 16,,Argentina,Switzerland,1-0(a.e.t.),1,0,True,False,False,,,Argentina,Jonas Eriksson,Arena Corinthians,São Paulo,63255,2014-07-01,13:00
+828,BRA-14,BEL,USA,BEL,Brazil 2014,Round of 16,,Belgium,United States,2-1(a.e.t.),2,1,True,False,False,,,Belgium,Djamel Haimoudi,Itaipava Arena Fonte Nova,Salvador,51227,2014-07-01,17:00
+829,BRA-14,FRA,GER,GER,Brazil 2014,Quarter-finals,,France,Germany,0-1,0,1,False,False,False,,,Germany,Néstor Pitana,Estádio do Maracanã,Rio de Janeiro,74240,2014-07-04,13:00
+830,BRA-14,BRA,COL,BRA,Brazil 2014,Quarter-finals,,Brazil,Colombia,2-1,2,1,False,False,False,,,Brazil,Carlos Velasco Carballo,Estádio Castelão,Fortaleza,60342,2014-07-04,17:00
+831,BRA-14,ARG,BEL,ARG,Brazil 2014,Quarter-finals,,Argentina,Belgium,1-0,1,0,False,False,False,,,Argentina,Nicola Rizzoli,Estádio Nacional Mané Garrincha,Brasília,68551,2014-07-05,13:00
+832,BRA-14,NET,COS,NET,Brazil 2014,Quarter-finals,,Netherlands,Costa Rica,0-0(a.e.t.),0,0,True,False,True,4,3,Netherlands,Ravshan Irmatov,Itaipava Arena Fonte Nova,Salvador,51179,2014-07-05,17:00
+833,BRA-14,BRA,GER,GER,Brazil 2014,Semi-finals,,Brazil,Germany,1-7,1,7,False,False,False,,,Germany,Marco Antonio Rodríguez,Estádio Mineirão,Belo Horizonte,58141,2014-07-08,17:00
+834,BRA-14,NET,ARG,ARG,Brazil 2014,Semi-finals,,Netherlands,Argentina,0-0(a.e.t.),0,0,True,False,True,2,4,Argentina,Cüneyt Çakir,Arena Corinthians,São Paulo,63267,2014-07-09,17:00
+835,BRA-14,BRA,NET,NET,Brazil 2014,Third Place Match,,Brazil,Netherlands,0-3,0,3,False,False,False,,,Netherlands,Djamel Haimoudi,Estádio Nacional Mané Garrincha,Brasília,68034,2014-07-12,17:00
+836,BRA-14,GER,ARG,GER,Brazil 2014,Final,,Germany,Argentina,1-0(a.e.t.),1,0,True,False,False,,,Germany,Nicola Rizzoli,Maracanã Stadium,Rio de Janeiro,74738,2014-07-13,16:00
+837,RUS-18,RUS,SAU,RUS,Russia 2018,Group Stage,A,Russia,Saudi Arabia,5-0,5,0,False,False,False,,,Russia,Néstor Pitana,Luzhniki Stadium,Moscow,78011,2018-06-14,18:00
+838,RUS-18,EGY,URU,URU,Russia 2018,Group Stage,A,Egypt,Uruguay,0-1,0,1,False,False,False,,,Uruguay,Björn Kuipers,Central Stadium,Yekaterinburg,27015,2018-06-15,17:00
+839,RUS-18,RUS,EGY,RUS,Russia 2018,Group Stage,A,Russia,Egypt,3-1,3,1,False,False,False,,,Russia,Enrique Cáceres,Krestovsky Stadium,Saint Petersburg,64468,2018-06-19,21:00
+840,RUS-18,URU,SAU,URU,Russia 2018,Group Stage,A,Uruguay,Saudi Arabia,1-0,1,0,False,False,False,,,Uruguay,Clément Turpin,Rostov Arena,Rostov-on-Don,42678,2018-06-20,18:00
+841,RUS-18,URU,RUS,URU,Russia 2018,Group Stage,A,Uruguay,Russia,3-0,3,0,False,False,False,,,Uruguay,Malang Diedhiou,Cosmos Arena,Samara,41970,2018-06-25,18:00
+842,RUS-18,SAU,EGY,SAU,Russia 2018,Group Stage,A,Saudi Arabia,Egypt,2-1,2,1,False,False,False,,,Saudi Arabia,Wilmar Roldán,Volgograd Arena,Volgograd,36823,2018-06-25,17:00
+843,RUS-18,MOR,IRA,IRA,Russia 2018,Group Stage,B,Morocco,Iran,0-1,0,1,False,False,False,,,Iran,Cüneyt Çakir,Krestovsky Stadium,Saint Petersburg,62548,2018-06-15,18:00
+844,RUS-18,POR,SPA,DRAW,Russia 2018,Group Stage,B,Portugal,Spain,3-3,3,3,False,False,False,,,Draw,Gianluca Rocchi,Fisht Olympic Stadium,Sochi,43866,2018-06-15,21:00
+845,RUS-18,POR,MOR,POR,Russia 2018,Group Stage,B,Portugal,Morocco,1-0,1,0,False,False,False,,,Portugal,Mark Geiger,Luzhniki Stadium,Moscow,78011,2018-06-20,15:00
+846,RUS-18,IRA,SPA,SPA,Russia 2018,Group Stage,B,Iran,Spain,0-1,0,1,False,False,False,,,Spain,Andrés Cunha,Kazan Arena,Kazan,42718,2018-06-20,21:00
+847,RUS-18,IRA,POR,DRAW,Russia 2018,Group Stage,B,Iran,Portugal,1-1,1,1,False,False,False,,,Draw,Enrique Cáceres,Mordovia Arena,Saransk,41685,2018-06-25,21:00
+848,RUS-18,SPA,MOR,DRAW,Russia 2018,Group Stage,B,Spain,Morocco,2-2,2,2,False,False,False,,,Draw,Ravshan Irmatov,Kaliningrad Stadium,Kaliningrad,33973,2018-06-25,20:00
+849,RUS-18,FRA,AUS,FRA,Russia 2018,Group Stage,C,France,Australia,2-1,2,1,False,False,False,,,France,Andrés Cunha,Kazan Arena,Kazan,41279,2018-06-16,13:00
+850,RUS-18,PER,DEN,DEN,Russia 2018,Group Stage,C,Peru,Denmark,0-1,0,1,False,False,False,,,Denmark,Bakary Gassama,Mordovia Arena,Saransk,40502,2018-06-16,19:00
+851,RUS-18,DEN,AUS,DRAW,Russia 2018,Group Stage,C,Denmark,Australia,1-1,1,1,False,False,False,,,Draw,Antonio Mateu Lahoz,Cosmos Arena,Samara,40727,2018-06-21,16:00
+852,RUS-18,FRA,PER,FRA,Russia 2018,Group Stage,C,France,Peru,1-0,1,0,False,False,False,,,France,Mohammed Abdulla Hassan Mohamed,Central Stadium,Yekaterinburg,32789,2018-06-21,20:00
+853,RUS-18,DEN,FRA,DRAW,Russia 2018,Group Stage,C,Denmark,France,0-0,0,0,False,False,False,,,Draw,Sandro Ricci,Luzhniki Stadium,Moscow,78011,2018-06-26,17:00
+854,RUS-18,AUS,PER,PER,Russia 2018,Group Stage,C,Australia,Peru,0-2,0,2,False,False,False,,,Peru,Sergei Karasev,Fisht Olympic Stadium,Sochi,44073,2018-06-26,17:00
+855,RUS-18,ARG,ICE,DRAW,Russia 2018,Group Stage,D,Argentina,Iceland,1-1,1,1,False,False,False,,,Draw,Szymon Marciniak,Otkritie Arena,Moscow,44190,2018-06-16,16:00
+856,RUS-18,CRO,NIG,CRO,Russia 2018,Group Stage,D,Croatia,Nigeria,2-0,2,0,False,False,False,,,Croatia,Sandro Ricci,Kaliningrad Stadium,Kaliningrad,31136,2018-06-16,21:00
+857,RUS-18,ARG,CRO,CRO,Russia 2018,Group Stage,D,Argentina,Croatia,0-3,0,3,False,False,False,,,Croatia,Ravshan Irmatov,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-21,21:00
+858,RUS-18,NIG,ICE,NIG,Russia 2018,Group Stage,D,Nigeria,Iceland,2-0,2,0,False,False,False,,,Nigeria,Matthew Conger,Volgograd Arena,Volgograd,40904,2018-06-22,18:00
+859,RUS-18,NIG,ARG,ARG,Russia 2018,Group Stage,D,Nigeria,Argentina,1-2,1,2,False,False,False,,,Argentina,Cüneyt Çakir,Krestovsky Stadium,Saint Petersburg,64468,2018-06-26,21:00
+860,RUS-18,ICE,CRO,CRO,Russia 2018,Group Stage,D,Iceland,Croatia,1-2,1,2,False,False,False,,,Croatia,Antonio Mateu Lahoz,Rostov Arena,Rostov-on-Don,43472,2018-06-26,21:00
+861,RUS-18,COS,SER,SER,Russia 2018,Group Stage,E,Costa Rica,Serbia,0-1,0,1,False,False,False,,,Serbia,Malang Diedhiou,Cosmos Arena,Samara,41432,2018-06-17,16:00
+862,RUS-18,BRA,SWI,DRAW,Russia 2018,Group Stage,E,Brazil,Switzerland,1-1,1,1,False,False,False,,,Draw,César Arturo Ramos,Rostov Arena,Rostov-on-Don,43109,2018-06-17,21:00
+863,RUS-18,BRA,COS,BRA,Russia 2018,Group Stage,E,Brazil,Costa Rica,2-0,2,0,False,False,False,,,Brazil,Björn Kuipers,Krestovsky Stadium,Saint Petersburg,64468,2018-06-22,15:00
+864,RUS-18,SER,SWI,SWI,Russia 2018,Group Stage,E,Serbia,Switzerland,1-2,1,2,False,False,False,,,Switzerland,Felix Brych,Kaliningrad Stadium,Kaliningrad,33167,2018-06-22,20:00
+865,RUS-18,SER,BRA,BRA,Russia 2018,Group Stage,E,Serbia,Brazil,0-2,0,2,False,False,False,,,Brazil,Alireza Faghani,Otkritie Arena,Moscow,44190,2018-06-27,21:00
+866,RUS-18,SWI,COS,DRAW,Russia 2018,Group Stage,E,Switzerland,Costa Rica,2-2,2,2,False,False,False,,,Draw,Clément Turpin,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-27,21:00
+867,RUS-18,GER,MEX,MEX,Russia 2018,Group Stage,F,Germany,Mexico,0-1,0,1,False,False,False,,,Mexico,Alireza Faghani,Luzhniki Stadium,Moscow,78011,2018-06-17,18:00
+868,RUS-18,SWE,SKO,SWE,Russia 2018,Group Stage,F,Sweden,South Korea,1-0,1,0,False,False,False,,,Sweden,Joel Aguilar,Nizhny Novgorod Stadium,Nizhny Novgorod,42300,2018-06-18,15:00
+869,RUS-18,SKO,MEX,MEX,Russia 2018,Group Stage,F,South Korea,Mexico,1-2,1,2,False,False,False,,,Mexico,Milorad Mažić,Rostov Arena,Rostov-on-Don,43472,2018-06-23,18:00
+870,RUS-18,GER,SWE,GER,Russia 2018,Group Stage,F,Germany,Sweden,2-1,2,1,False,False,False,,,Germany,Szymon Marciniak,Fisht Olympic Stadium,Sochi,44287,2018-06-23,21:00
+871,RUS-18,SKO,GER,SKO,Russia 2018,Group Stage,F,South Korea,Germany,2-0,2,0,False,False,False,,,South Korea,Mark Geiger,Kazan Arena,Kazan,41835,2018-06-27,17:00
+872,RUS-18,MEX,SWE,SWE,Russia 2018,Group Stage,F,Mexico,Sweden,0-3,0,3,False,False,False,,,Sweden,Néstor Pitana,Central Stadium,Yekaterinburg,33061,2018-06-27,19:00
+873,RUS-18,BEL,PAN,BEL,Russia 2018,Group Stage,G,Belgium,Panama,3-0,3,0,False,False,False,,,Belgium,Janny Sikazwe,Fisht Olympic Stadium,Sochi,43257,2018-06-18,18:00
+874,RUS-18,TUN,ENG,ENG,Russia 2018,Group Stage,G,Tunisia,England,1-2,1,2,False,False,False,,,England,Wilmar Roldán,Volgograd Arena,Volgograd,41064,2018-06-18,21:00
+875,RUS-18,BEL,TUN,BEL,Russia 2018,Group Stage,G,Belgium,Tunisia,5-2,5,2,False,False,False,,,Belgium,Jair Marrufo,Otkritie Arena,Moscow,44190,2018-06-23,15:00
+876,RUS-18,ENG,PAN,ENG,Russia 2018,Group Stage,G,England,Panama,6-1,6,1,False,False,False,,,England,Gehad Grisha,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-06-24,15:00
+877,RUS-18,ENG,BEL,BEL,Russia 2018,Group Stage,G,England,Belgium,0-1,0,1,False,False,False,,,Belgium,Damir Skomina,Kaliningrad Stadium,Kaliningrad,33973,2018-06-28,20:00
+878,RUS-18,PAN,TUN,TUN,Russia 2018,Group Stage,G,Panama,Tunisia,1-2,1,2,False,False,False,,,Tunisia,Nawaf Shukralla,Mordovia Arena,Saransk,37168,2018-06-28,21:00
+879,RUS-18,COL,JAP,JAP,Russia 2018,Group Stage,H,Colombia,Japan,1-2,1,2,False,False,False,,,Japan,Damir Skomina,Mordovia Arena,Saransk,40842,2018-06-19,15:00
+880,RUS-18,POL,SEN,SEN,Russia 2018,Group Stage,H,Poland,Senegal,1-2,1,2,False,False,False,,,Senegal,Nawaf Shukralla,Otkritie Arena,Moscow,44190,2018-06-19,18:00
+881,RUS-18,JAP,SEN,DRAW,Russia 2018,Group Stage,H,Japan,Senegal,2-2,2,2,False,False,False,,,Draw,Gianluca Rocchi,Central Stadium,Yekaterinburg,32572,2018-06-24,20:00
+882,RUS-18,POL,COL,COL,Russia 2018,Group Stage,H,Poland,Colombia,0-3,0,3,False,False,False,,,Colombia,César Arturo Ramos,Kazan Arena,Kazan,42873,2018-06-24,21:00
+883,RUS-18,JAP,POL,POL,Russia 2018,Group Stage,H,Japan,Poland,0-1,0,1,False,False,False,,,Poland,Janny Sikazwe,Volgograd Arena,Volgograd,42189,2018-06-28,17:00
+884,RUS-18,SEN,COL,COL,Russia 2018,Group Stage,H,Senegal,Colombia,0-1,0,1,False,False,False,,,Colombia,Milorad Mažić,Cosmos Arena,Samara,41970,2018-06-28,18:00
+885,RUS-18,FRA,ARG,FRA,Russia 2018,Round of 16,,France,Argentina,4-3,4,3,False,False,False,,,France,Alireza Faghani,Kazan Arena,Kazan,42873,2018-06-30,17:00
+886,RUS-18,URU,POR,URU,Russia 2018,Round of 16,,Uruguay,Portugal,2-1,2,1,False,False,False,,,Uruguay,César Arturo Ramos,Fisht Olympic Stadium,Sochi,44287,2018-06-30,21:00
+887,RUS-18,SPA,RUS,RUS,Russia 2018,Round of 16,,Spain,Russia,1-1(a.e.t.),1,1,True,False,True,3,4,Russia,Björn Kuipers,Luzhniki Stadium,Moscow,78011,2018-07-01,17:00
+888,RUS-18,CRO,DEN,CRO,Russia 2018,Round of 16,,Croatia,Denmark,1-1(a.e.t.),1,1,True,False,True,3,2,Croatia,Néstor Pitana,Nizhny Novgorod Stadium,Nizhny Novgorod,40851,2018-07-01,21:00
+889,RUS-18,BRA,MEX,BRA,Russia 2018,Round of 16,,Brazil,Mexico,2-0,2,0,False,False,False,,,Brazil,Gianluca Rocchi,Cosmos Arena,Samara,41970,2018-07-02,18:00
+890,RUS-18,BEL,JAP,BEL,Russia 2018,Round of 16,,Belgium,Japan,3-2,3,2,False,False,False,,,Belgium,Malang Diedhiou,Rostov Arena,Rostov-on-Don,41466,2018-07-02,21:00
+891,RUS-18,SWE,SWI,SWE,Russia 2018,Round of 16,,Sweden,Switzerland,1-0,1,0,False,False,False,,,Sweden,Damir Skomina,Krestovsky Stadium,Saint Petersburg,64042,2018-07-03,17:00
+892,RUS-18,COL,ENG,ENG,Russia 2018,Round of 16,,Colombia,England,1-1(a.e.t.),1,1,True,False,True,3,4,England,Mark Geiger,Otkritie Arena,Moscow,44190,2018-07-03,21:00
+893,RUS-18,URU,FRA,FRA,Russia 2018,Quarter-finals,,Uruguay,France,0-2,0,2,False,False,False,,,France,Néstor Pitana,Nizhny Novgorod Stadium,Nizhny Novgorod,43319,2018-07-06,17:00
+894,RUS-18,BRA,BEL,BEL,Russia 2018,Quarter-finals,,Brazil,Belgium,1-2,1,2,False,False,False,,,Belgium,Milorad Mažić,Kazan Arena,Kazan,42873,2018-07-06,21:00
+895,RUS-18,SWE,ENG,ENG,Russia 2018,Quarter-finals,,Sweden,England,0-2,0,2,False,False,False,,,England,Björn Kuipers,Cosmos Arena,Samara,39991,2018-07-07,18:00
+896,RUS-18,RUS,CRO,CRO,Russia 2018,Quarter-finals,,Russia,Croatia,2-2(a.e.t.),2,2,True,False,True,3,4,Croatia,Sandro Ricci,Fisht Olympic Stadium,Sochi,44287,2018-07-07,21:00
+897,RUS-18,FRA,BEL,FRA,Russia 2018,Semi-finals,,France,Belgium,1-0,1,0,False,False,False,,,France,Andrés Cunha,Krestovsky Stadium,Saint Petersburg,64286,2018-07-10,21:00
+898,RUS-18,CRO,ENG,CRO,Russia 2018,Semi-finals,,Croatia,England,2-1(a.e.t.),2,1,True,False,False,,,Croatia,Cüneyt Çakir,Luzhniki Stadium,Moscow,78011,2018-07-11,21:00
+899,RUS-18,BEL,ENG,BEL,Russia 2018,Third Place Match,,Belgium,England,2-0,2,0,False,False,False,,,Belgium,Alireza Faghani,Krestovsky Stadium,Saint Petersburg,64406,2018-07-14,17:00
+900,RUS-18,FRA,CRO,FRA,Russia 2018,Final,,France,Croatia,4-2,4,2,False,False,False,,,France,Néstor Pitana,Luzhniki Stadium,Moscow,78011,2018-07-15,18:00
+901,QUA-22,QAT,ECU,ECU,Quatar 2022,Group Stage,A,Qatar,Ecuador,0-2,0,2,False,False,False,,,Ecuador,Daniele Orsato,Al Bayt Stadium,Al Khor,67372,2022-11-20,19:00
+902,QUA-22,SEN,NET,NET,Quatar 2022,Group Stage,A,Senegal,Netherlands,0-2,0,2,False,False,False,,,Netherlands,Wilton Sampaio,Al Thumama Stadium,Doha,41721,2022-11-21,19:00
+903,QUA-22,QAT,SEN,SEN,Quatar 2022,Group Stage,A,Qatar,Senegal,1-3,1,3,False,False,False,,,Senegal,Antonio Mateu Lahoz,Al Thumama Stadium,Doha,41797,2022-11-25,16:00
+904,QUA-22,NET,ECU,DRAW,Quatar 2022,Group Stage,A,Netherlands,Ecuador,1-1,1,1,False,False,False,,,Draw,Mustapha Ghorbal,Khalifa International Stadium,Al Rayyan,44833,2022-11-25,19:00
+905,QUA-22,ECU,SEN,SEN,Quatar 2022,Group Stage,A,Ecuador,Senegal,1-2,1,2,False,False,False,,,Senegal,Clément Turpin,Khalifa International Stadium,Al Rayyan,44569,2022-11-29,18:00
+906,QUA-22,NET,QAT,NET,Quatar 2022,Group Stage,A,Netherlands,Qatar,2-0,2,0,False,False,False,,,Netherlands,Bakary Gassama,Al Bayt Stadium,Al Khor,66784,2022-11-29,18:00
+907,QUA-22,ENG,IRA,ENG,Quatar 2022,Group Stage,B,England,Iran,6-2,6,2,False,False,False,,,England,Raphael Claus,Khalifa International Stadium,Al Rayyan,45334,2022-11-21,16:00
+908,QUA-22,USA,WAL,DRAW,Quatar 2022,Group Stage,B,United States,Wales,1-1,1,1,False,False,False,,,Draw,Abdulrahman Al-Jassim,Ahmad bin Ali Stadium,Al Rayyan,43418,2022-11-21,22:00
+909,QUA-22,WAL,IRA,IRA,Quatar 2022,Group Stage,B,Wales,Iran,0-2,0,2,False,False,False,,,Iran,Mario Escobar,Ahmad bin Ali Stadium,Al Rayyan,40875,2022-11-25,13:00
+910,QUA-22,ENG,USA,DRAW,Quatar 2022,Group Stage,B,England,United States,0-0,0,0,False,False,False,,,Draw,Jesús Valenzuela,Al Bayt Stadium,Al Khor,68463,2022-11-25,22:00
+911,QUA-22,WAL,ENG,ENG,Quatar 2022,Group Stage,B,Wales,England,0-3,0,3,False,False,False,,,England,Slavko Vinčić,Ahmad bin Ali Stadium,Al Rayyan,44297,2022-11-29,22:00
+912,QUA-22,IRA,USA,USA,Quatar 2022,Group Stage,B,Iran,United States,0-1,0,1,False,False,False,,,United States,Antonio Mateu Lahoz,Al Thumama Stadium,Doha,42127,2022-11-29,22:00
+913,QUA-22,ARG,SAU,SAU,Quatar 2022,Group Stage,C,Argentina,Saudi Arabia,1-2,1,2,False,False,False,,,Saudi Arabia,Slavko Vinčić,Lusail Stadium,Lusail,88012,2022-11-22,13:00
+914,QUA-22,MEX,POL,DRAW,Quatar 2022,Group Stage,C,Mexico,Poland,0-0,0,0,False,False,False,,,Draw,Chris Beath,Stadium 974,Doha,39369,2022-11-22,19:00
+915,QUA-22,POL,SAU,POL,Quatar 2022,Group Stage,C,Poland,Saudi Arabia,2-0,2,0,False,False,False,,,Poland,Wilton Sampaio,Education City Stadium,Al Rayyan,44259,2022-11-26,16:00
+916,QUA-22,ARG,MEX,ARG,Quatar 2022,Group Stage,C,Argentina,Mexico,2-0,2,0,False,False,False,,,Argentina,Daniele Orsato,Lusail Stadium,Lusail,88966,2022-11-26,22:00
+917,QUA-22,POL,ARG,ARG,Quatar 2022,Group Stage,C,Poland,Argentina,0-2,0,2,False,False,False,,,Argentina,Danny Makkelie,Stadium 974,Doha,44089,2022-11-30,22:00
+918,QUA-22,SAU,MEX,MEX,Quatar 2022,Group Stage,C,Saudi Arabia,Mexico,1-2,1,2,False,False,False,,,Mexico,Michael Oliver,Lusail Stadium,Lusail,84985,2022-11-30,22:00
+919,QUA-22,DEN,TUN,DRAW,Quatar 2022,Group Stage,D,Denmark,Tunisia,0-0,0,0,False,False,False,,,Draw,César Arturo Ramos,Education City Stadium,Al Rayyan,42925,2022-11-22,16:00
+920,QUA-22,FRA,AUS,FRA,Quatar 2022,Group Stage,D,France,Australia,4-1,4,1,False,False,False,,,France,Victor Gomes,Al Janoub Stadium,Al Wakrah,40875,2022-11-22,22:00
+921,QUA-22,TUN,AUS,AUS,Quatar 2022,Group Stage,D,Tunisia,Australia,0-1,0,1,False,False,False,,,Australia,Daniel Siebert,Al Janoub Stadium,Al Wakrah,41823,2022-11-26,13:00
+922,QUA-22,FRA,DEN,FRA,Quatar 2022,Group Stage,D,France,Denmark,2-1,2,1,False,False,False,,,France,Szymon Marciniak,Stadium 974,Doha,42860,2022-11-26,19:00
+923,QUA-22,AUS,DEN,AUS,Quatar 2022,Group Stage,D,Australia,Denmark,1-0,1,0,False,False,False,,,Australia,Mustapha Ghorbal,Al Janoub Stadium,Al Wakrah,41232,2022-11-30,18:00
+924,QUA-22,TUN,FRA,TUN,Quatar 2022,Group Stage,D,Tunisia,France,1-0,1,0,False,False,False,,,Tunisia,Matthew Conger,Education City Stadium,Al Rayyan,43627,2022-11-30,18:00
+925,QUA-22,GER,JAP,JAP,Quatar 2022,Group Stage,E,Germany,Japan,1-2,1,2,False,False,False,,,Japan,Iván Barton,Khalifa International Stadium,Al Rayyan,42608,2022-11-23,16:00
+926,QUA-22,SPA,COS,SPA,Quatar 2022,Group Stage,E,Spain,Costa Rica,7-0,7,0,False,False,False,,,Spain,Mohammed Abdulla Hassan Mohamed,Al Thumama Stadium,Doha,40013,2022-11-23,19:00
+927,QUA-22,JAP,COS,COS,Quatar 2022,Group Stage,E,Japan,Costa Rica,0-1,0,1,False,False,False,,,Costa Rica,Michael Oliver,Ahmad bin Ali Stadium,Al Rayyan,41479,2022-11-27,13:00
+928,QUA-22,SPA,GER,DRAW,Quatar 2022,Group Stage,E,Spain,Germany,1-1,1,1,False,False,False,,,Draw,Danny Makkelie,Al Bayt Stadium,Al Khor,68895,2022-11-27,22:00
+929,QUA-22,JAP,SPA,JAP,Quatar 2022,Group Stage,E,Japan,Spain,2-1,2,1,False,False,False,,,Japan,Victor Gomes,Khalifa International Stadium,Al Rayyan,44851,2022-12-01,22:00
+930,QUA-22,COS,GER,GER,Quatar 2022,Group Stage,E,Costa Rica,Germany,2-4,2,4,False,False,False,,,Germany,Stéphanie Frappart,Al Bayt Stadium,Al Khor,67054,2022-12-01,22:00
+931,QUA-22,MOR,CRO,DRAW,Quatar 2022,Group Stage,F,Morocco,Croatia,0-0,0,0,False,False,False,,,Draw,Fernando Rapallini,Al Bayt Stadium,Al Khor,59407,2022-11-23,13:00
+932,QUA-22,BEL,CAN,BEL,Quatar 2022,Group Stage,F,Belgium,Canada,1-0,1,0,False,False,False,,,Belgium,Janny Sikazwe,Ahmad bin Ali Stadium,Al Rayyan,40432,2022-11-23,22:00
+933,QUA-22,BEL,MOR,MOR,Quatar 2022,Group Stage,F,Belgium,Morocco,0-2,0,2,False,False,False,,,Morocco,César Arturo Ramos,Al Thumama Stadium,Doha,43738,2022-11-27,16:00
+934,QUA-22,CRO,CAN,CRO,Quatar 2022,Group Stage,F,Croatia,Canada,4-1,4,1,False,False,False,,,Croatia,Andrés Matonte,Khalifa International Stadium,Al Rayyan,44374,2022-11-27,19:00
+935,QUA-22,CRO,BEL,DRAW,Quatar 2022,Group Stage,F,Croatia,Belgium,0-0,0,0,False,False,False,,,Draw,Anthony Taylor,Ahmad bin Ali Stadium,Al Rayyan,43984,2022-12-01,18:00
+936,QUA-22,CAN,MOR,MOR,Quatar 2022,Group Stage,F,Canada,Morocco,1-2,1,2,False,False,False,,,Morocco,Raphael Claus,Al Thumama Stadium,Doha,43102,2022-12-01,18:00
+937,QUA-22,SWI,CAM,SWI,Quatar 2022,Group Stage,G,Switzerland,Cameroon,1-0,1,0,False,False,False,,,Switzerland,Facundo Tello,Al Janoub Stadium,Al Wakrah,39089,2022-11-24,13:00
+938,QUA-22,BRA,SER,BRA,Quatar 2022,Group Stage,G,Brazil,Serbia,2-0,2,0,False,False,False,,,Brazil,Alireza Faghani,Lusail Stadium,Lusail,88103,2022-11-24,22:00
+939,QUA-22,CAM,SER,DRAW,Quatar 2022,Group Stage,G,Cameroon,Serbia,3-3,3,3,False,False,False,,,Draw,Mohammed Abdulla Hassan Mohamed,Al Janoub Stadium,Al Wakrah,39789,2022-11-28,13:00
+940,QUA-22,BRA,SWI,BRA,Quatar 2022,Group Stage,G,Brazil,Switzerland,1-0,1,0,False,False,False,,,Brazil,Iván Barton,Stadium 974,Doha,43649,2022-11-28,19:00
+941,QUA-22,SER,SWI,SWI,Quatar 2022,Group Stage,G,Serbia,Switzerland,2-3,2,3,False,False,False,,,Switzerland,Fernando Rapallini,Stadium 974,Doha,41378,2022-12-02,22:00
+942,QUA-22,CAM,BRA,CAM,Quatar 2022,Group Stage,G,Cameroon,Brazil,1-0,1,0,False,False,False,,,Cameroon,Ismail Elfath,Lusail Stadium,Lusail,85986,2022-12-02,22:00
+943,QUA-22,URU,SKO,DRAW,Quatar 2022,Group Stage,H,Uruguay,South Korea,0-0,0,0,False,False,False,,,Draw,Clément Turpin,Education City Stadium,Al Rayyan,41663,2022-11-24,16:00
+944,QUA-22,POR,GHA,POR,Quatar 2022,Group Stage,H,Portugal,Ghana,3-2,3,2,False,False,False,,,Portugal,Ismail Elfath,Stadium 974,Doha,42662,2022-11-24,19:00
+945,QUA-22,SKO,GHA,GHA,Quatar 2022,Group Stage,H,South Korea,Ghana,2-3,2,3,False,False,False,,,Ghana,Anthony Taylor,Education City Stadium,Al Rayyan,43983,2022-11-28,16:00
+946,QUA-22,POR,URU,POR,Quatar 2022,Group Stage,H,Portugal,Uruguay,2-0,2,0,False,False,False,,,Portugal,Alireza Faghani,Lusail Stadium,Lusail,88668,2022-11-28,22:00
+947,QUA-22,GHA,URU,URU,Quatar 2022,Group Stage,H,Ghana,Uruguay,0-2,0,2,False,False,False,,,Uruguay,Daniel Siebert,Al Janoub Stadium,Al Wakrah,43443,2022-12-02,18:00
+948,QUA-22,SKO,POR,SKO,Quatar 2022,Group Stage,H,South Korea,Portugal,2-1,2,1,False,False,False,,,South Korea,Facundo Tello,Education City Stadium,Al Rayyan,44097,2022-12-02,18:00
+949,QUA-22,NET,USA,NET,Quatar 2022,Round of 16,,Netherlands,United States,3-1,3,1,False,False,False,,,Netherlands,Wilton Sampaio,Khalifa International Stadium,Al Rayyan,44846,2022-12-03,18:00
+950,QUA-22,ARG,AUS,ARG,Quatar 2022,Round of 16,,Argentina,Australia,2-1,2,1,False,False,False,,,Argentina,Szymon Marciniak,Ahmad bin Ali Stadium,Al Rayyan,45032,2022-12-03,22:00
+951,QUA-22,FRA,POL,FRA,Quatar 2022,Round of 16,,France,Poland,3-1,3,1,False,False,False,,,France,Jesús Valenzuela,Al Thumama Stadium,Doha,40989,2022-12-04,18:00
+952,QUA-22,ENG,SEN,ENG,Quatar 2022,Round of 16,,England,Senegal,3-0,3,0,False,False,False,,,England,Iván Barton,Al Bayt Stadium,Al Khor,65985,2022-12-04,22:00
+953,QUA-22,JAP,CRO,CRO,Quatar 2022,Round of 16,,Japan,Croatia,1-1(a.e.t.),1,1,True,False,True,1,3,Croatia,Ismail Elfath,Al Janoub Stadium,Al Wakrah,42523,2022-12-05,18:00
+954,QUA-22,BRA,SKO,BRA,Quatar 2022,Round of 16,,Brazil,South Korea,4-1,4,1,False,False,False,,,Brazil,Clément Turpin,Stadium 974,Doha,43847,2022-12-05,22:00
+955,QUA-22,MOR,SPA,MOR,Quatar 2022,Round of 16,,Morocco,Spain,0-0(a.e.t.),0,0,True,False,True,3,0,Morocco,Fernando Rapallini,Education City Stadium,Al Rayyan,44667,2022-12-06,18:00
+956,QUA-22,POR,SWI,POR,Quatar 2022,Round of 16,,Portugal,Switzerland,6-1,6,1,False,False,False,,,Portugal,César Arturo Ramos,Lusail Stadium,Lusail,83720,2022-12-06,22:00
+957,QUA-22,CRO,BRA,CRO,Quatar 2022,Quarter-finals,,Croatia,Brazil,1-1(a.e.t.),1,1,True,False,True,4,2,Croatia,Michael Oliver,Education City Stadium,Al Rayyan,43893,2022-12-09,18:00
+958,QUA-22,NET,ARG,ARG,Quatar 2022,Quarter-finals,,Netherlands,Argentina,2-2(a.e.t.),2,2,True,False,True,3,4,Argentina,Antonio Mateu Lahoz,Lusail Stadium,Lusail,88235,2022-12-09,22:00
+959,QUA-22,MOR,POR,MOR,Quatar 2022,Quarter-finals,,Morocco,Portugal,1-0,1,0,False,False,False,,,Morocco,Facundo Tello,Al Thumama Stadium,Doha,44198,2022-12-10,18:00
+960,QUA-22,ENG,FRA,FRA,Quatar 2022,Quarter-finals,,England,France,1-2,1,2,False,False,False,,,France,Wilton Sampaio,Al Bayt Stadium,Al Khor,68895,2022-12-10,22:00
+961,QUA-22,ARG,CRO,ARG,Quatar 2022,Semi-finals,,Argentina,Croatia,3-0,3,0,False,False,False,,,Argentina,Daniele Orsato,Lusail Stadium,Lusail,88966,2022-12-13,22:00
+962,QUA-22,FRA,MOR,FRA,Quatar 2022,Semi-finals,,France,Morocco,2-0,2,0,False,False,False,,,France,César Arturo Ramos,Al Bayt Stadium,Al Khor,68294,2022-12-14,22:00
+963,QUA-22,CRO,MOR,CRO,Quatar 2022,Third Place Match,,Croatia,Morocco,2-1,2,1,False,False,False,,,Croatia,Abdulrahman Al-Jassim,Khalifa International Stadium,Al Rayyan,44137,2022-12-17,18:00
+964,QUA-22,ARG,FRA,ARG,Quatar 2022,Final,,Argentina,France,3-3(a.e.t.),3,3,True,False,True,4,2,Argentina,Szymon Marciniak,Lusail Stadium,Lusail,88966,2022-12-18,18:00
+965,CUM-26,MEX,RSA,MEX,Mexico/USA/Canada 2026,Group Stage,A,Mexico,South Africa,2-0,2,0,False,False,False,,,Mexico,Wilton Sampaio,Estadio Azteca,Mexico City,80824,1-06-11,1:00p
+966,CUM-26,SKO,CZR,SKO,Mexico/USA/Canada 2026,Group Stage,A,South Korea,Czech Republic,2-1,2,1,False,False,False,,,South Korea,Amin Omar,Estadio Akron,Zapopan,44985,1-06-11,8:00p
+967,CUM-26,CZR,RSA,DRAW,Mexico/USA/Canada 2026,Group Stage,A,Czech Republic,South Africa,1-1,1,1,False,False,False,,,Draw,Tori Penso,Mercedes-Benz Stadium,Atlanta,67442,1-06-18,12:00
+968,CUM-26,MEX,SKO,MEX,Mexico/USA/Canada 2026,Group Stage,A,Mexico,South Korea,1-0,1,0,False,False,False,,,Mexico,Gustavo Tejera,Estadio Akron,Zapopan,45522,1-06-18,7:00p
+969,CUM-26,CZR,MEX,MEX,Mexico/USA/Canada 2026,Group Stage,A,Czech Republic,Mexico,0-3,0,3,False,False,False,,,Mexico,Yael Falcón,Estadio Azteca,Mexico City,80824,1-06-24,7:00p
+970,CUM-26,RSA,SKO,RSA,Mexico/USA/Canada 2026,Group Stage,A,South Africa,South Korea,1-0,1,0,False,False,False,,,South Africa,Facundo Tello,Estadio BBVA,Guadalupe,51243,1-06-24,7:00p
+971,CUM-26,CAN,BOS,DRAW,Mexico/USA/Canada 2026,Group Stage,B,Canada,Bosnia and Herzegovina,1-1,1,1,False,False,False,,,Draw,Facundo Tello,BMO Field,Toronto,43002,1-06-12,3:00p
+972,CUM-26,QAT,SWI,DRAW,Mexico/USA/Canada 2026,Group Stage,B,Qatar,Switzerland,1-1,1,1,False,False,False,,,Draw,Saíd Martínez,Levi's Stadium,Santa Clara,67966,1-06-13,12:00
+973,CUM-26,SWI,BOS,SWI,Mexico/USA/Canada 2026,Group Stage,B,Switzerland,Bosnia and Herzegovina,4-1,4,1,False,False,False,,,Switzerland,João Pinheiro,SoFi Stadium,Inglewood,70026,1-06-18,12:00
+974,CUM-26,CAN,QAT,CAN,Mexico/USA/Canada 2026,Group Stage,B,Canada,Qatar,6-0,6,0,False,False,False,,,Canada,Cristián Garay,BC Place,Vancouver,52497,1-06-18,3:00p
+975,CUM-26,SWI,CAN,SWI,Mexico/USA/Canada 2026,Group Stage,B,Switzerland,Canada,2-1,2,1,False,False,False,,,Switzerland,Ramon Abatti,BC Place,Vancouver,52497,1-06-24,12:00
+976,CUM-26,BOS,QAT,BOS,Mexico/USA/Canada 2026,Group Stage,B,Bosnia and Herzegovina,Qatar,3-1,3,1,False,False,False,,,Bosnia and Herzegovina,Jesús Valenzuela,Lumen Field,Seattle,66925,1-06-24,12:00
+977,CUM-26,BRA,MOR,DRAW,Mexico/USA/Canada 2026,Group Stage,C,Brazil,Morocco,1-1,1,1,False,False,False,,,Draw,Slavko Vinčić,MetLife Stadium,East Rutherford,80663,1-06-13,6:00p
+978,CUM-26,HAI,SCO,SCO,Mexico/USA/Canada 2026,Group Stage,C,Haiti,Scotland,0-1,0,1,False,False,False,,,Scotland,Mustapha Ghorbal,Gillette Stadium,Foxborough,64146,1-06-13,9:00p
+979,CUM-26,SCO,MOR,MOR,Mexico/USA/Canada 2026,Group Stage,C,Scotland,Morocco,0-1,0,1,False,False,False,,,Morocco,Ilgiz Tantashev,Gillette Stadium,Foxborough,64146,1-06-19,6:00p
+980,CUM-26,BRA,HAI,BRA,Mexico/USA/Canada 2026,Group Stage,C,Brazil,Haiti,3-0,3,0,False,False,False,,,Brazil,Alejandro Hernández Hernández,Lincoln Financial Field,Philadelphia,68324,1-06-19,8:30p
+981,CUM-26,SCO,BRA,BRA,Mexico/USA/Canada 2026,Group Stage,C,Scotland,Brazil,0-3,0,3,False,False,False,,,Brazil,César Arturo Ramos,Hard Rock Stadium,Miami Gardens,64478,1-06-24,6:00p
+982,CUM-26,MOR,HAI,MOR,Mexico/USA/Canada 2026,Group Stage,C,Morocco,Haiti,4-2,4,2,False,False,False,,,Morocco,Danny Makkelie,Mercedes-Benz Stadium,Atlanta,68239,1-06-24,6:00p
+983,CUM-26,USA,PAR,USA,Mexico/USA/Canada 2026,Group Stage,D,United States,Paraguay,4-1,4,1,False,False,False,,,United States,Danny Makkelie,SoFi Stadium,Inglewood,70492,1-06-12,6:00p
+984,CUM-26,AUS,TUR,AUS,Mexico/USA/Canada 2026,Group Stage,D,Australia,Turkey,2-0,2,0,False,False,False,,,Australia,Jesús Valenzuela,BC Place,Vancouver,52497,1-06-13,9:00p
+985,CUM-26,USA,AUS,USA,Mexico/USA/Canada 2026,Group Stage,D,United States,Australia,2-0,2,0,False,False,False,,,United States,Felix Zwayer,Lumen Field,Seattle,66925,1-06-19,12:00
+986,CUM-26,TUR,PAR,PAR,Mexico/USA/Canada 2026,Group Stage,D,Turkey,Paraguay,0-1,0,1,False,False,False,,,Paraguay,Iván Barton,Levi's Stadium,Santa Clara,68827,1-06-19,8:00p
+987,CUM-26,TUR,USA,TUR,Mexico/USA/Canada 2026,Group Stage,D,Turkey,United States,3-2,3,2,False,False,False,,,Turkey,Mustapha Ghorbal,SoFi Stadium,Inglewood,70492,1-06-25,7:00p
+988,CUM-26,PAR,AUS,DRAW,Mexico/USA/Canada 2026,Group Stage,D,Paraguay,Australia,0-0,0,0,False,False,False,,,Draw,Clément Turpin,Levi's Stadium,Santa Clara,68827,1-06-25,7:00p
+989,CUM-26,GER,CUR,GER,Mexico/USA/Canada 2026,Group Stage,E,Germany,Curaçao,7-1,7,1,False,False,False,,,Germany,Jalal Jayed,NRG Stadium,Houston,68021,1-06-14,12:00
+990,CUM-26,IVO,ECU,IVO,Mexico/USA/Canada 2026,Group Stage,E,Ivory Coast,Ecuador,1-0,1,0,False,False,False,,,Ivory Coast,François Letexier[A],Lincoln Financial Field,Philadelphia,68274,1-06-14,7:00p
+991,CUM-26,GER,IVO,GER,Mexico/USA/Canada 2026,Group Stage,E,Germany,Ivory Coast,2-1,2,1,False,False,False,,,Germany,Juan Gabriel Benítez,BMO Field,Toronto,43036,1-06-20,4:00p
+992,CUM-26,ECU,CUR,DRAW,Mexico/USA/Canada 2026,Group Stage,E,Ecuador,Curaçao,0-0,0,0,False,False,False,,,Draw,Ma Ning,Arrowhead Stadium,Kansas City,68598,1-06-20,7:00p
+993,CUM-26,CUR,IVO,IVO,Mexico/USA/Canada 2026,Group Stage,E,Curaçao,Ivory Coast,0-2,0,2,False,False,False,,,Ivory Coast,Glenn Nyberg,Lincoln Financial Field,Philadelphia,68324,1-06-25,4:00p
+994,CUM-26,ECU,GER,ECU,Mexico/USA/Canada 2026,Group Stage,E,Ecuador,Germany,2-1,2,1,False,False,False,,,Ecuador,Tori Penso,MetLife Stadium,East Rutherford,80663,1-06-25,4:00p
+995,CUM-26,NET,JAP,DRAW,Mexico/USA/Canada 2026,Group Stage,F,Netherlands,Japan,2-2,2,2,False,False,False,,,Draw,Ismail Elfath,AT&T Stadium,Arlington,69285,1-06-14,3:00p
+996,CUM-26,SWE,TUN,SWE,Mexico/USA/Canada 2026,Group Stage,F,Sweden,Tunisia,5-1,5,1,False,False,False,,,Sweden,Yael Falcón,Estadio BBVA,Guadalupe,50987,1-06-14,8:00p
+997,CUM-26,NET,SWE,NET,Mexico/USA/Canada 2026,Group Stage,F,Netherlands,Sweden,5-1,5,1,False,False,False,,,Netherlands,Michael Oliver,NRG Stadium,Houston,68777,1-06-20,12:00
+998,CUM-26,TUN,JAP,JAP,Mexico/USA/Canada 2026,Group Stage,F,Tunisia,Japan,0-4,0,4,False,False,False,,,Japan,István Kovács,Estadio BBVA,Guadalupe,51243,1-06-20,10:00
+999,CUM-26,JAP,SWE,DRAW,Mexico/USA/Canada 2026,Group Stage,F,Japan,Sweden,1-1,1,1,False,False,False,,,Draw,Iván Barton,AT&T Stadium,Arlington,70137,1-06-25,6:00p
+1000,CUM-26,TUN,NET,NET,Mexico/USA/Canada 2026,Group Stage,F,Tunisia,Netherlands,1-3,1,3,False,False,False,,,Netherlands,Katia Itzel García,Arrowhead Stadium,Kansas City,68391,1-06-25,6:00p
+1001,CUM-26,BEL,EGY,DRAW,Mexico/USA/Canada 2026,Group Stage,G,Belgium,Egypt,1-1,1,1,False,False,False,,,Draw,Ramon Abatti,Lumen Field,Seattle,66775,1-06-15,12:00
+1002,CUM-26,IRA,NEW,DRAW,Mexico/USA/Canada 2026,Group Stage,G,Iran,New Zealand,2-2,2,2,False,False,False,,,Draw,César Arturo Ramos,SoFi Stadium,Inglewood,70108,1-06-15,6:00p
+1003,CUM-26,BEL,IRA,DRAW,Mexico/USA/Canada 2026,Group Stage,G,Belgium,Iran,0-0,0,0,False,False,False,,,Draw,Darío Herrera,SoFi Stadium,Inglewood,70317,1-06-21,12:00
+1004,CUM-26,NEW,EGY,EGY,Mexico/USA/Canada 2026,Group Stage,G,New Zealand,Egypt,1-3,1,3,False,False,False,,,Egypt,Omar Al Ali,BC Place,Vancouver,52497,1-06-21,6:00p
+1005,CUM-26,EGY,IRA,DRAW,Mexico/USA/Canada 2026,Group Stage,G,Egypt,Iran,1-1,1,1,False,False,False,,,Draw,Szymon Marciniak,Lumen Field,Seattle,66925,1-06-26,8:00p
+1006,CUM-26,NEW,BEL,BEL,Mexico/USA/Canada 2026,Group Stage,G,New Zealand,Belgium,1-5,1,5,False,False,False,,,Belgium,Adham Makhadmeh,BC Place,Vancouver,52497,1-06-26,8:00p
+1007,CUM-26,SPA,CAP,DRAW,Mexico/USA/Canada 2026,Group Stage,H,Spain,Cape Verde,0-0,0,0,False,False,False,,,Draw,Adham Makhadmeh,Mercedes-Benz Stadium,Atlanta,67640,1-06-15,12:00
+1008,CUM-26,SAU,URU,DRAW,Mexico/USA/Canada 2026,Group Stage,H,Saudi Arabia,Uruguay,1-1,1,1,False,False,False,,,Draw,Maurizio Mariani,Hard Rock Stadium,Miami Gardens,62764,1-06-15,6:00p
+1009,CUM-26,SPA,SAU,SPA,Mexico/USA/Canada 2026,Group Stage,H,Spain,Saudi Arabia,4-0,4,0,False,False,False,,,Spain,Raphael Claus,Mercedes-Benz Stadium,Atlanta,68239,1-06-21,12:00
+1010,CUM-26,URU,CAP,DRAW,Mexico/USA/Canada 2026,Group Stage,H,Uruguay,Cape Verde,2-2,2,2,False,False,False,,,Draw,Espen Eskås,Hard Rock Stadium,Miami Gardens,64003,1-06-21,6:00p
+1011,CUM-26,CAP,SAU,DRAW,Mexico/USA/Canada 2026,Group Stage,H,Cape Verde,Saudi Arabia,0-0,0,0,False,False,False,,,Draw,François Letexier,NRG Stadium,Houston,68278,1-06-26,7:00p
+1012,CUM-26,URU,SPA,SPA,Mexico/USA/Canada 2026,Group Stage,H,Uruguay,Spain,0-1,0,1,False,False,False,,,Spain,Ismail Elfath,Estadio Akron,Zapopan,45065,1-06-26,6:00p
+1013,CUM-26,FRA,SEN,FRA,Mexico/USA/Canada 2026,Group Stage,I,France,Senegal,3-1,3,1,False,False,False,,,France,Alireza Faghani,MetLife Stadium,East Rutherford,80545,1-06-16,3:00p
+1014,CUM-26,IRQ,NOR,NOR,Mexico/USA/Canada 2026,Group Stage,I,Iraq,Norway,1-4,1,4,False,False,False,,,Norway,Pierre Atcho,Gillette Stadium,Foxborough,63106,1-06-16,6:00p
+1015,CUM-26,FRA,IRQ,FRA,Mexico/USA/Canada 2026,Group Stage,I,France,Iraq,3-0,3,0,False,False,False,,,France,Drew Fischer,Lincoln Financial Field,Philadelphia,68324,1-06-22,5:00p
+1016,CUM-26,NOR,SEN,NOR,Mexico/USA/Canada 2026,Group Stage,I,Norway,Senegal,3-2,3,2,False,False,False,,,Norway,Wilton Sampaio,MetLife Stadium,East Rutherford,80663,1-06-22,8:00p
+1017,CUM-26,NOR,FRA,FRA,Mexico/USA/Canada 2026,Group Stage,I,Norway,France,1-4,1,4,False,False,False,,,France,Michael Oliver,Gillette Stadium,Foxborough,64146,1-06-26,3:00p
+1018,CUM-26,SEN,IRQ,SEN,Mexico/USA/Canada 2026,Group Stage,I,Senegal,Iraq,5-0,5,0,False,False,False,,,Senegal,Anthony Taylor,BMO Field,Toronto,43036,1-06-26,3:00p
+1019,CUM-26,ARG,ALG,ARG,Mexico/USA/Canada 2026,Group Stage,J,Argentina,Algeria,3-0,3,0,False,False,False,,,Argentina,Szymon Marciniak,Arrowhead Stadium,Kansas City,69045,1-06-16,8:00p
+1020,CUM-26,AUT,JOR,AUT,Mexico/USA/Canada 2026,Group Stage,J,Austria,Jordan,3-1,3,1,False,False,False,,,Austria,Dahane Beida,Levi's Stadium,Santa Clara,68527,1-06-16,9:00p
+1021,CUM-26,ARG,AUT,ARG,Mexico/USA/Canada 2026,Group Stage,J,Argentina,Austria,2-0,2,0,False,False,False,,,Argentina,Amin Omar,AT&T Stadium,Arlington,70649,1-06-22,12:00
+1022,CUM-26,JOR,ALG,ALG,Mexico/USA/Canada 2026,Group Stage,J,Jordan,Algeria,1-2,1,2,False,False,False,,,Algeria,Slavko Vinčić,Levi's Stadium,Santa Clara,68371,1-06-22,8:00p
+1023,CUM-26,ALG,AUT,DRAW,Mexico/USA/Canada 2026,Group Stage,J,Algeria,Austria,3-3,3,3,False,False,False,,,Draw,Ilgiz Tantashev,Arrowhead Stadium,Kansas City,69045,1-06-27,9:00p
+1024,CUM-26,JOR,ARG,ARG,Mexico/USA/Canada 2026,Group Stage,J,Jordan,Argentina,1-3,1,3,False,False,False,,,Argentina,István Kovács,AT&T Stadium,Arlington,70649,1-06-27,9:00p
+1025,CUM-26,POR,DR ,DRAW,Mexico/USA/Canada 2026,Group Stage,K,Portugal,DR Congo,1-1,1,1,False,False,False,,,Draw,Abdulrahman Al-Jassim,NRG Stadium,Houston,68777,1-06-17,12:00
+1026,CUM-26,UZB,COL,COL,Mexico/USA/Canada 2026,Group Stage,K,Uzbekistan,Colombia,1-3,1,3,False,False,False,,,Colombia,Anthony Taylor,Estadio Azteca,Mexico City,80824,1-06-17,8:00p
+1027,CUM-26,POR,UZB,POR,Mexico/USA/Canada 2026,Group Stage,K,Portugal,Uzbekistan,5-0,5,0,False,False,False,,,Portugal,Jalal Jayed,NRG Stadium,Houston,68777,1-06-23,12:00
+1028,CUM-26,COL,DR ,COL,Mexico/USA/Canada 2026,Group Stage,K,Colombia,DR Congo,1-0,1,0,False,False,False,,,Colombia,Maurizio Mariani,Estadio Akron,Zapopan,45358,1-06-23,8:00p
+1029,CUM-26,COL,POR,DRAW,Mexico/USA/Canada 2026,Group Stage,K,Colombia,Portugal,0-0,0,0,False,False,False,,,Draw,Alireza Faghani,Hard Rock Stadium,Miami Gardens,64478,1-06-27,7:30p
+1030,CUM-26,DR ,UZB,DR ,Mexico/USA/Canada 2026,Group Stage,K,DR Congo,Uzbekistan,3-1,3,1,False,False,False,,,DR Congo,Felix Zwayer,Mercedes-Benz Stadium,Atlanta,68239,1-06-27,7:30p
+1031,CUM-26,ENG,CRO,ENG,Mexico/USA/Canada 2026,Group Stage,L,England,Croatia,4-2,4,2,False,False,False,,,England,Clément Turpin,AT&T Stadium,Arlington,70389,1-06-17,3:00p
+1032,CUM-26,GHA,PAN,GHA,Mexico/USA/Canada 2026,Group Stage,L,Ghana,Panama,1-0,1,0,False,False,False,,,Ghana,Glenn Nyberg,BMO Field,Toronto,42942,1-06-17,7:00p
+1033,CUM-26,ENG,GHA,DRAW,Mexico/USA/Canada 2026,Group Stage,L,England,Ghana,0-0,0,0,False,False,False,,,Draw,Saíd Martínez,Gillette Stadium,Foxborough,63983,1-06-23,4:00p
+1034,CUM-26,PAN,CRO,CRO,Mexico/USA/Canada 2026,Group Stage,L,Panama,Croatia,0-1,0,1,False,False,False,,,Croatia,Pierre Atcho,BMO Field,Toronto,43036,1-06-23,7:00p
+1035,CUM-26,PAN,ENG,ENG,Mexico/USA/Canada 2026,Group Stage,L,Panama,England,0-2,0,2,False,False,False,,,England,Abdulrahman Al-Jassim,MetLife Stadium,East Rutherford,80663,1-06-27,5:00p
+1036,CUM-26,CRO,GHA,CRO,Mexico/USA/Canada 2026,Group Stage,L,Croatia,Ghana,2-1,2,1,False,False,False,,,Croatia,Drew Fischer,Lincoln Financial Field,Philadelphia,68324,1-06-27,5:00p
+1037,CUM-26,RSA,CAN,CAN,Mexico/USA/Canada 2026,Round of 32,,South Africa,Canada,0-1,0,1,False,False,False,,,Canada,João Pinheiro,SoFi Stadium,Inglewood,69237,1-06-28,12:00
+1038,CUM-26,BRA,JAP,BRA,Mexico/USA/Canada 2026,Round of 32,,Brazil,Japan,2-1,2,1,False,False,False,,,Brazil,Maurizio Mariani,NRG Stadium,Houston,68777,1-06-29,12:00
+1039,CUM-26,GER,PAR,PAR,Mexico/USA/Canada 2026,Round of 32,,Germany,Paraguay,1-1(a.e.t.),1,1,True,False,True,3,4,Paraguay,Jalal Jayed,Gillette Stadium,Foxborough,63945,1-06-29,4:30p
+1040,CUM-26,NET,MOR,MOR,Mexico/USA/Canada 2026,Round of 32,,Netherlands,Morocco,1-1(a.e.t.),1,1,True,False,True,2,3,Morocco,Wilton Sampaio,Estadio BBVA,Guadalupe,51243,1-06-29,7:00p
+1041,CUM-26,IVO,NOR,NOR,Mexico/USA/Canada 2026,Round of 32,,Ivory Coast,Norway,1-2,1,2,False,False,False,,,Norway,Jesús Valenzuela,AT&T Stadium,Arlington,69665,1-06-30,12:00
+1042,CUM-26,FRA,SWE,FRA,Mexico/USA/Canada 2026,Round of 32,,France,Sweden,3-0,3,0,False,False,False,,,France,Danny Makkelie,MetLife Stadium,East Rutherford,80663,1-06-30,5:00p
+1043,CUM-26,MEX,ECU,MEX,Mexico/USA/Canada 2026,Round of 32,,Mexico,Ecuador,2-0,2,0,False,False,False,,,Mexico,Slavko Vinčić,Estadio Azteca,Mexico City,80824,1-06-30,8:00p
+1044,CUM-26,ENG,DR ,ENG,Mexico/USA/Canada 2026,Round of 32,,England,DR Congo,2-1,2,1,False,False,False,,,England,Adham Makhadmeh,Mercedes-Benz Stadium,Atlanta,68239,2026-07-01,12:00
+1045,CUM-26,BEL,SEN,BEL,Mexico/USA/Canada 2026,Round of 32,,Belgium,Senegal,3-2(a.e.t.),3,2,True,False,False,,,Belgium,Saíd Martínez,Lumen Field,Seattle,66925,2026-07-01,1:00p
+1046,CUM-26,USA,BOS,USA,Mexico/USA/Canada 2026,Round of 32,,United States,Bosnia and Herzegovina,2-0,2,0,False,False,False,,,United States,Raphael Claus,Levi's Stadium,Santa Clara,68827,2026-07-01,5:00p
+1047,CUM-26,SPA,AUT,SPA,Mexico/USA/Canada 2026,Round of 32,,Spain,Austria,3-0,3,0,False,False,False,,,Spain,Glenn Nyberg,SoFi Stadium,Inglewood,70492,2026-07-02,12:00
+1048,CUM-26,POR,CRO,POR,Mexico/USA/Canada 2026,Round of 32,,Portugal,Croatia,2-1,2,1,False,False,False,,,Portugal,Espen Eskås,BMO Field,Toronto,43036,2026-07-02,7:00p
+1049,CUM-26,SWI,ALG,SWI,Mexico/USA/Canada 2026,Round of 32,,Switzerland,Algeria,2-0,2,0,False,False,False,,,Switzerland,Yael Falcón,BC Place,Vancouver,52497,2026-07-02,8:00p
+1050,CUM-26,AUS,EGY,EGY,Mexico/USA/Canada 2026,Round of 32,,Australia,Egypt,1-1(a.e.t.),1,1,True,False,True,2,4,Egypt,Gustavo Tejera,AT&T Stadium,Arlington,70244,2026-07-03,1:00p
+1051,CUM-26,ARG,CAP,ARG,Mexico/USA/Canada 2026,Round of 32,,Argentina,Cape Verde,3-2(a.e.t.),3,2,True,False,False,,,Argentina,Drew Fischer,Hard Rock Stadium,Miami Gardens,64478,2026-07-03,6:00p
+1052,CUM-26,COL,GHA,COL,Mexico/USA/Canada 2026,Round of 32,,Colombia,Ghana,1-0,1,0,False,False,False,,,Colombia,Clément Turpin,Arrowhead Stadium,Kansas City,69045,2026-07-03,8:30p
+1053,CUM-26,CAN,MOR,MOR,Mexico/USA/Canada 2026,Round of 16,,Canada,Morocco,0-3,0,3,False,False,False,,,Morocco,Michael Oliver,NRG Stadium,Houston,68777,2026-07-04,12:00
+1054,CUM-26,PAR,FRA,FRA,Mexico/USA/Canada 2026,Round of 16,,Paraguay,France,0-1,0,1,False,False,False,,,France,Ilgiz Tantashev,Lincoln Financial Field,Philadelphia,68324,2026-07-04,5:00p
+1055,CUM-26,BRA,NOR,NOR,Mexico/USA/Canada 2026,Round of 16,,Brazil,Norway,1-2,1,2,False,False,False,,,Norway,Ismail Elfath,MetLife Stadium,East Rutherford,80663,2026-07-05,4:00p
+1056,CUM-26,MEX,ENG,ENG,Mexico/USA/Canada 2026,Round of 16,,Mexico,England,2-3,2,3,False,False,False,,,England,Alireza Faghani,Estadio Azteca,Mexico City,80824,2026-07-05,7:00p
+1057,CUM-26,POR,SPA,SPA,Mexico/USA/Canada 2026,Round of 16,,Portugal,Spain,0-1,0,1,False,False,False,,,Spain,Anthony Taylor,AT&T Stadium,Arlington,70649,2026-07-06,2:00p
+1058,CUM-26,USA,BEL,BEL,Mexico/USA/Canada 2026,Round of 16,,United States,Belgium,1-4,1,4,False,False,False,,,Belgium,Adham Makhadmeh,Lumen Field,Seattle,66925,2026-07-06,5:00p
+1059,CUM-26,ARG,EGY,ARG,Mexico/USA/Canada 2026,Round of 16,,Argentina,Egypt,3-2,3,2,False,False,False,,,Argentina,François Letexier,Mercedes-Benz Stadium,Atlanta,68239,2026-07-07,12:00
+1060,CUM-26,SWI,COL,SWI,Mexico/USA/Canada 2026,Round of 16,,Switzerland,Colombia,0-0(a.e.t.),0,0,True,False,True,4,3,Switzerland,Iván Barton,BC Place,Vancouver,52497,2026-07-07,1:00p
+1061,CUM-26,FRA,MOR,FRA,Mexico/USA/Canada 2026,Quarter-finals,,France,Morocco,2-0,2,0,False,False,False,,,France,Facundo Tello,Gillette Stadium,Foxborough,63811,2026-07-09,4:00p
+1062,CUM-26,SPA,BEL,SPA,Mexico/USA/Canada 2026,Quarter-finals,,Spain,Belgium,2-1,2,1,False,False,False,,,Spain,Michael Oliver,SoFi Stadium,Inglewood,70492,1-07-10,12:00
+1063,CUM-26,NOR,ENG,ENG,Mexico/USA/Canada 2026,Quarter-finals,,Norway,England,1-2(a.e.t.),1,2,True,False,False,,,England,Clément Turpin,Hard Rock Stadium,Miami Gardens,64478,1-07-11,5:00p
+1064,CUM-26,ARG,SWI,ARG,Mexico/USA/Canada 2026,Quarter-finals,,Argentina,Switzerland,3-1(a.e.t.),3,1,True,False,False,,,Argentina,João Pinheiro,Arrowhead Stadium,Kansas City,69045,1-07-11,8:00p
+1065,CUM-26,FRA,SPA,SPA,Mexico/USA/Canada 2026,Semi-finals,,France,Spain,0-2,0,2,False,False,False,,,Spain,Iván Barton,AT&T Stadium,Arlington,70176,1-07-14,2:00p
+1066,CUM-26,ENG,ARG,ARG,Mexico/USA/Canada 2026,Semi-finals,,England,Argentina,1-2,1,2,False,False,False,,,Argentina,Ismail Elfath,Mercedes-Benz Stadium,Atlanta,68239,1-07-15,3:00p
+1067,CUM-26,FRA,ENG,ENG,Mexico/USA/Canada 2026,Thrid Place Match,,France,England,4-6,4,6,False,False,False,,,England,Jesús Valenzuela,Hard Rock Stadium,Miami Gardens,64478,1-07-18,5:00p
+1068,CUM-26,SPA,ARG,SPA,Mexico/USA/Canada 2026,Final,,Spain,Argentina,1-0(a.e.t.),1,0,True,False,False,,,Spain,Slavko Vinčić,MetLife Stadium,East Rutherford,80663,1-07-19,3:00p
