@@ -6,11 +6,18 @@
 **Libraries:** Pandas, BeautifulSoup, Requests, SQLAlchemy, Unidecode\
 **Database:** Microsoft SQL Server
 
-Hosted here is a robust Python-based data pipeline designed extract historical FIFA World Cup data (1930–2022) from the web, structure and normalize the data onto pandas DataFrames, and load it into a relational SQL Server database.
+Hosted here is a modular Python-based data pipeline designed to extract historical FIFA World Cup data (1930–2026) from the web, structure and normalize the data into pandas DataFrames, export clean datasets, and ingest them into a relational SQL Server database.
+
+## Pipeline Architecture
+
+The pipeline is decoupled into two distinct stages to support both local execution and serverless cloud deployment:
+
+1. **Extraction & Transformation (`fifa_wc_scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format—normalizes schemas, and outputs clean CSV datasets.
+2. **Database Ingestion (`fifa_wc_db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
 
 ## Database Schema Architecture
 
-The target database **(FIFAWCDB)** enforces strict relational integrity across 5 core tables, utilizing composite keys to handle tournament-specific entities:
+The target database **(FIFAWCDB)** enforces strict relational integrity across core tables, utilizing composite keys to handle tournament-specific entities:
 
 - **Tournaments_Master**: Historical tournament metadata.
 - **Teams_Master**: Unified catalog of competing nations (including a generated relational anchor for Draw matches).
@@ -34,10 +41,13 @@ git clone https://github.com/vzqz2186/world-cup-pipeline.git
 # install dependencies
 pip install beautifulsoup4 requests pandas sqlalchemy pyodbc
 
-# Run the pipeline
-python fifa_wc_madness.py
+# 1. Run the scraper to extract and export clean CSVs
+python scraper.py
+
+# 2. Load the staged CSVs into SQL Server
+python db_loader.py
 ```
 
 ## Roadmap
-- [ ] **Cloud Migration:** Update pipeline to load cleaned dataframes into **AWS S3** and **Amazon Redshift**.
-- [ ] **2026 Expansion:** Add support for the 48-team tournament format.
+- **Cloud Migration:** Upload cleaned CSV outputs to **AWS S3** with versioning and lifecycle policies.
+- **Serverless Automation & Cloud DB:** Deploy both stages as AWS Lambda functions orchestrated by Amazon EventBridge and S3 event triggers to automate ingestion into an **AWS RDS SQL Server** instance.
