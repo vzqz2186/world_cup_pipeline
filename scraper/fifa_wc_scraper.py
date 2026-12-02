@@ -1,22 +1,28 @@
 """
 FIFA World Cup scraper script
 
-     Author: Daniel Vazquez
+Author: Daniel Vazquez
 
-Description: Automated web scraping and transformation script that extracts
-             historical FIFA World Cup tournament, team, player roster, and
-             match data (1930-2026) from Wikipedia. It cleans encoding
-             artifacts, normalizes player identities using deterministic
-             composite keys, structures the data into relational DataFrames,
-             and exports clean CSV datasets ready for downstream database
-             ingestion.
+Description:
+    Automated web scraping and transformation script that extracts historical
+    FIFA World Cup tournament, team, player roster, and match data (1930-2026)
+    from Wikipedia. It cleans encoding artifacts, normalizes player identities
+    using deterministic composite keys, structures the data into relational
+    DataFrames, and exports clean CSV datasets ready for downstream database
+    ingestion.
 
-Instructions: 1. Ensure Python 3.9 or higher is installed.
-              2. Install required Python packages: pandas, numpy, requests,
-                 beautifulsoup4.
-              3. Run the script using Python 3.9 or higher.
+Instructions:
+    1. Ensure Python 3.9 or higher is installed.
+    2. Install required Python packages: pandas, numpy, requests, 
+       beautifulsoup4, boto3.
+    3. Run the script using Python 3.9 or higher.
+       - If uploading to the cloud, run the following:
+         $env:RUN_MODE="cloud"; python fifa_wc_scraper.py
+       - If running local, run the following:
+         python fifa_wc_scraper.py
 
-      To do: > Build in AWS S3 upload support.
+To do:
+    > Add a Lambda handler for triggered execution by EventBridge.
 """
 
 # -----------------------------------------------------------------------------
@@ -28,8 +34,10 @@ import pandas as pd
 import numpy as np
 import unicodedata
 import requests
+import boto3
 import time
 import re
+import io
 import os
 
 def main():
@@ -72,7 +80,18 @@ def main():
 
     # Export results to csv files ---------------------------------------------
 
-    to_csv(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df) # Save data sets to .csv's
+    # "Switch" that defines what function is run. Local by default.
+    run_mode = os.getenv('RUN_MODE', 'local').lower()
+    # Defines the default bucket to be used.
+    bucket_name = os.getenv('S3_BUCKET_NAME', 'fifa-wc-etl-datalake')
+
+    if run_mode == 'cloud':
+        # Saves csv files in S3 bucket
+        to_s3(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df,
+          bucket_name = bucket_name) 
+    else:
+        # Saves csv files locally
+        to_csv(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df)
 
     # -------------------------------------------------------------------------
 
@@ -110,8 +129,7 @@ def scraper(rosters_ds, groups_ds, matches_ds, years, wc_editions):
 
 def get_data(year, edition): 
 
-    headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36'}
-    
+    headers = {'User-Agent': 'FifaWorldCupETLPipeline/1.0 (https://github.com/vzqz2186/world_cup_pipeline)'}
     print(f'Obtaining {edition} data...')
 
     # Starting session
@@ -119,12 +137,14 @@ def get_data(year, edition):
     session.headers.update(headers)
 
     # Obtain html from squads' webpage
+    time.sleep(1.0) # Timing iterations so that website doesn't get scared
     squads_url = f'https://en.wikipedia.org/wiki/{year}_FIFA_World_Cup_squads'
     page = session.get(squads_url, timeout=(5,15))
     page.raise_for_status()
     squads_soup = bs(page.content, 'html.parser')
 
     # Obtain html from results and groups webpage
+    time.sleep(1.0) # Timing iterations so that website doesn't get scared
     wc_url = f'https://en.wikipedia.org/wiki/{year}_FIFA_World_Cup'
     page2 = session.get(wc_url, timeout=(5,15))
     page2.raise_for_status()
@@ -133,18 +153,18 @@ def get_data(year, edition):
     # For editions from 1998-2026, match information has to be scraped from the groups's dedicated pages.
     # Defining group letters depending on the year.
     gm_soup = []
-    if year in range(1998, 2027, 4):
+    if year in range(1998, 2023, 4):
         if year in range(1998,2023,4):
             groups = ['A','B','C','D','E','F','G','H']
         if year >= 2026:
             groups = ['A','B','C','D','E','F','G','H','I','J','K','L']
         # Obtain html from group matches
         for group in groups:
+            time.sleep(1.0) # Timing iterations so that website doesn't get scared
             gm_url = f'https://en.wikipedia.org/wiki/{year}_FIFA_World_Cup_Group_{group}'
             resp = session.get(gm_url, timeout=(5,15))
             resp.raise_for_status()
             gm_soup.append((group, bs(resp.content, 'html.parser')))
-            time.sleep(0.3) # Timing iterations so that website doesn't get scared
     else: pass
 
     return squads_soup, matches_soup, gm_soup
@@ -874,39 +894,6 @@ def matches_scraper(soup, year, edition, teams16, teams24, teams32, teams48, mat
         print(f"Warning: {len(null_dates)} dates failed to convert in {edition}")
 
     matches_ds.append(df)  # Add df to the data set """
-    
-def to_csv(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df):
-
-    # Define directory to save CSVs to
-    script_dir = os.path.dirname(os.path.abspath(__file__))
-    csv_folder = 'csv_files'
-    csv_path = os.path.join(script_dir, csv_folder)
-
-    print('Saving to csv...')
-
-    # Save full data sets to csv files
-    rosters_ds.to_csv(os.path.join(csv_path,'FIFA_wc_players.csv'),
-                      index = False, encoding = 'utf-8-sig')
-    groups_ds.to_csv(os.path.join(csv_path,'FIFA_wc_groups.csv'),
-                     index = False, encoding = 'utf-8-sig')
-    matches_ds.to_csv(os.path.join(csv_path,'FIFA_wc_matches.csv'),
-                      index = False, encoding = 'utf-8-sig')
-    
-    # Save master tables if they exist
-    if isinstance(tournament_df,list) and not tournament_df: pass
-    else:
-        tournament_df.to_csv(os.path.join(csv_path,'FIFA_wc_tournaments_master.csv'),
-                        index = False, encoding = 'utf-8-sig')
-    if isinstance(teams_df,list) and not teams_df: pass
-    else:
-        teams_df.to_csv(os.path.join(csv_path,'FIFA_wc_teams_master.csv'),
-                        index = False, encoding = 'utf-8-sig')
-    if isinstance(players_df,list) and not players_df: pass
-    else:
-        players_df.to_csv(os.path.join(csv_path,'FIFA_wc_players_master.csv'),
-                        index = False, encoding = 'utf-8-sig')
-        
-    print('Saved')
 
 def build_db_schema(rosters_ds, groups_ds, matches_ds, wc_editions, tournament_df, teams_df, players_df):
 
@@ -1175,5 +1162,82 @@ def strip_accents(text):
     # Normalize to decomposition form and filter out the accent markings
     normalized = unicodedata.normalize('NFKD', text)
     return "".join([c for c in normalized if not unicodedata.combining(c)])
+
+def to_csv(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df):
+
+    # Define directory to save CSVs to
+    script_dir = os.path.dirname(os.path.abspath(__file__))
+    csv_folder = 'csv_files'
+    csv_path = os.path.join(script_dir, csv_folder)
+
+    print('Saving to csv...')
+
+    # Save full data sets to csv files
+    rosters_ds.to_csv(os.path.join(csv_path,'FIFA_wc_players.csv'),
+                      index = False, encoding = 'utf-8-sig')
+    groups_ds.to_csv(os.path.join(csv_path,'FIFA_wc_groups.csv'),
+                     index = False, encoding = 'utf-8-sig')
+    matches_ds.to_csv(os.path.join(csv_path,'FIFA_wc_matches.csv'),
+                      index = False, encoding = 'utf-8-sig')
+    
+    # Save master tables if they exist
+    if isinstance(tournament_df,list) and not tournament_df: pass
+    else:
+        tournament_df.to_csv(os.path.join(csv_path,'FIFA_wc_tournaments_master.csv'),
+                        index = False, encoding = 'utf-8-sig')
+    if isinstance(teams_df,list) and not teams_df: pass
+    else:
+        teams_df.to_csv(os.path.join(csv_path,'FIFA_wc_teams_master.csv'),
+                        index = False, encoding = 'utf-8-sig')
+    if isinstance(players_df,list) and not players_df: pass
+    else:
+        players_df.to_csv(os.path.join(csv_path,'FIFA_wc_players_master.csv'),
+                        index = False, encoding = 'utf-8-sig')
+        
+    print('Saved locally.')
+
+def to_s3(rosters_ds, groups_ds, matches_ds, tournament_df, teams_df, players_df,
+          bucket_name = 'fifa-wc-etl-datalake', prefix = 'processed'):
+
+    s3_client = boto3.client('s3')    # Connecting to the S3 client
+    print(f'Uploading data to s3://{bucket_name}/{prefix}/...')
+
+    # Map filenames to its respective df
+    datasets = [
+        ('FIFA_wc_tournaments_master.csv', tournament_df),
+        ('FIFA_wc_teams_master.csv', teams_df),
+        ('FIFA_wc_players_master.csv', players_df),
+        ('FIFA_wc_players.csv', rosters_ds),
+        ('FIFA_wc_groups.csv', groups_ds),
+        ('FIFA_wc_matches.csv', matches_ds),
+    ]
+
+    for filename, df in datasets:
+        # Skipping a dataset if the df is empty
+        if isinstance(df,list) and not df:
+            print(f'{filename} is empty. Skipping...')
+            continue
+
+        # Creates the temp csv files that will go to the S3 bucket
+        csv_buffer = io.StringIO()
+        df.to_csv(csv_buffer, index=False, encoding='utf-8-sig')
+
+        # Uploading to S3 bucket
+        s3_key = f"{prefix}/{filename}"
+        s3_client.put_object(
+            Bucket=bucket_name, # Where
+            Key=s3_key, # Who
+            Body=csv_buffer.getvalue().encode('utf-8-sig'), # What
+            ContentType='text/csv' # How
+        )
+        print(f'Uploaded -> s3://{bucket_name}/{s3_key}')
+
+    # Checkpoint for RDS loading Lambda
+    s3_client.put_object(
+        Bucket=bucket_name,
+        Key=f"{prefix}/_SUCCESS",
+        Body=b""
+    )
+    print(f'Uploaded -> s3://{bucket_name}/{prefix}/_SUCCESS')
 
 main()

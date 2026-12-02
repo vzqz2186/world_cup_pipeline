@@ -6,7 +6,7 @@
 **Libraries:** Pandas, BeautifulSoup, Requests, SQLAlchemy, Unidecode\
 **Database:** Microsoft SQL Server
 
-Hosted here is a modular Python-based data pipeline designed to extract historical FIFA World Cup data (1930–2026) from the web, structure and normalize the data into pandas DataFrames, export clean datasets, and ingest them into a relational SQL Server database.
+Hosted here is a modular, hybrid local/cloud data pipeline designed to extract historical FIFA World Cup data (1930–2026) from the web, structure and normalize the data into pandas DataFrames, stage clean datasets either locally or directly in an **AWS S3** data lake (`s3://fifa-wc-etl-datalake/processed/`), and ingest them into a relational SQL Server database.
 
 ## Pipeline Architecture
 
@@ -14,6 +14,17 @@ The pipeline is decoupled into two distinct stages to support both local executi
 
 1. **Extraction & Transformation (`fifa_wc_scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format—normalizes schemas, and outputs clean CSV datasets.
 2. **Database Ingestion (`fifa_wc_db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
+
+1. **Extraction, Transformation & Staging (`scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format, and normalizes schemas. Depending on the configured `RUN_MODE`:
+   - **`local` (Default):** Exports the 6 cleaned CSV datasets to local disk.
+   - **`cloud`:** Streams the DataFrames directly from memory via `io.StringIO()` into AWS S3 (`s3://fifa-wc-etl-datalake/processed/`) using `boto3`, writing a 0-byte `_SUCCESS` trigger marker upon completion.
+2. **Infrastructure as Code (`terraform/`):** Provisions the versioned AWS S3 data lake (with public access blocked and a 3-version lifecycle retention rule) alongside least-privilege IAM roles.
+3. **Database Ingestion (`db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
+
+## Execution Proof
+Running the scraper with `RUN_MODE=cloud` streams all six normalized datasets alongside the `_SUCCESS` trigger object directly to S3:
+
+![AWS S3 Processed Bucket Staging](assets/s3_processed_bucket.png)
 
 ## Database Schema Architecture
 
@@ -35,19 +46,32 @@ The target database **(FIFAWCDB)** enforces strict relational integrity across c
 
 ## Usage
 ```
-# Clone the repository
+# 1. Clone the repository
 git clone https://github.com/vzqz2186/world-cup-pipeline.git
 
-# install dependencies
-pip install beautifulsoup4 requests pandas sqlalchemy pyodbc
+# 2. install dependencies
+pip install beautifulsoup4 requests pandas boto3 sqlalchemy pyodbc unidecode
 
-# 1. Run the scraper to extract and export clean CSVs
-python scraper.py
+# 1. Provision AWS Infrastructure
+cd terraform
+terraform init
+terraform apply
+cd ..
 
-# 2. Load the staged CSVs into SQL Server
-python db_loader.py
+# 3. Run the extraction and staging pipeline
+(local mode exports CSVs to local disk. Default)
+python fifa_wc_scraper.py
+
+(cloud mode streams CSVs & _SUCCESS marker directly to S3)
+# Linux / macOS
+export RUN_MODE=cloud; python scraper.py
+
+# Windows PowerShell
+$env:RUN_MODE="cloud"; python scraper.py
+
+# 4. Load the staged data into SQL Server
+python fifa_wc_db_loader.py
 ```
 
 ## Roadmap
-- **Cloud Migration:** Upload cleaned CSV outputs to **AWS S3** with versioning and lifecycle policies.
-- **Serverless Automation & Cloud DB:** Deploy both stages as AWS Lambda functions orchestrated by Amazon EventBridge and S3 event triggers to automate ingestion into an **AWS RDS SQL Server** instance.
+**Serverless Automation & Cloud DB:** Deploy both stages as AWS Lambda functions orchestrated by Amazon EventBridge and S3 event triggers to automate ingestion into an **AWS RDS SQL Server** instance.
