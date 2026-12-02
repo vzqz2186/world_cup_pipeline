@@ -1,7 +1,7 @@
 # FIFA World Cup Data Engineering Pipeline
 
 **Author:** Daniel Vazquez\
-**Status:** Active development\
+**Status:** Active Cloud Migration\
 **Language:** Python\
 **Libraries:** Pandas, BeautifulSoup, Requests, SQLAlchemy, Unidecode\
 **Database:** Microsoft SQL Server
@@ -47,7 +47,7 @@ The target database **(FIFAWCDB)** enforces strict relational integrity across c
 ## Usage
 ```
 # 1. Clone the repository
-git clone https://github.com/vzqz2186/world-cup-pipeline.git
+git clone https://github.com/vzqz2186/world_cup_pipeline.git
 
 # 2. install dependencies
 pip install beautifulsoup4 requests pandas boto3 sqlalchemy pyodbc unidecode
