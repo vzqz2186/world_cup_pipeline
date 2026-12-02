@@ -12,14 +12,11 @@ Hosted here is a modular, hybrid local/cloud data pipeline designed to extract h
 
 The pipeline is decoupled into two distinct stages to support both local execution and serverless cloud deployment:
 
-1. **Extraction & Transformation (`fifa_wc_scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format—normalizes schemas, and outputs clean CSV datasets.
-2. **Database Ingestion (`fifa_wc_db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
-
-1. **Extraction, Transformation & Staging (`scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format, and normalizes schemas. Depending on the configured `RUN_MODE`:
+1. **Extraction, Transformation & Staging (`fifa_wc_scraper.py`):** Scrapes historical tournament, team, player roster, and match data (1930–2026), including multi-page group stages (1998–2026) and the expanded 48-team format, and normalizes schemas. Depending on the configured `RUN_MODE`:
    - **`local` (Default):** Exports the 6 cleaned CSV datasets to local disk.
    - **`cloud`:** Streams the DataFrames directly from memory via `io.StringIO()` into AWS S3 (`s3://fifa-wc-etl-datalake/processed/`) using `boto3`, writing a 0-byte `_SUCCESS` trigger marker upon completion.
 2. **Infrastructure as Code (`terraform/`):** Provisions the versioned AWS S3 data lake (with public access blocked and a 3-version lifecycle retention rule) alongside least-privilege IAM roles.
-3. **Database Ingestion (`db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
+3. **Database Ingestion (`dfifa_wc_db_loader.py`):** Reads the staged CSV exports, provisions missing relational tables via SQLAlchemy, and bulk-loads the data into Microsoft SQL Server in strict foreign-key dependency order.
 
 ## Execution Proof
 Running the scraper with `RUN_MODE=cloud` streams all six normalized datasets alongside the `_SUCCESS` trigger object directly to S3:
