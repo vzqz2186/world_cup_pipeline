@@ -24,7 +24,7 @@ The pipeline is decoupled into two distinct stages to support both local executi
 ## Execution Proof
 Running the scraper with `RUN_MODE=cloud` streams all six normalized datasets alongside the `_SUCCESS` trigger object directly to S3:
 
-![AWS S3 Processed Bucket Staging](assets/s3_processed_bucket.png)
+![AWS S3 Processed Bucket Staging](images/s3_processed_bucket.png)
 
 ## Database Schema Architecture
 
