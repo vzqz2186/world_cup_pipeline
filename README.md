@@ -2,8 +2,8 @@
 
 **Author:** Daniel Vazquez\
 **Status:** Active Cloud Migration\
-**Language:** Python\
-**Libraries:** Pandas, BeautifulSoup, Requests, SQLAlchemy, Unidecode\
+**Language:** Python, HCL (Terraform)\
+**Libraries:** Pandas, BeautifulSoup, Requests, Boto3, SQLAlchemy, Unidecode, Terraform\
 **Database:** Microsoft SQL Server
 
 Hosted here is a modular, hybrid local/cloud data pipeline designed to extract historical FIFA World Cup data (1930–2026) from the web, structure and normalize the data into pandas DataFrames, stage clean datasets either locally or directly in an **AWS S3** data lake (`s3://fifa-wc-etl-datalake/processed/`), and ingest them into a relational SQL Server database.
